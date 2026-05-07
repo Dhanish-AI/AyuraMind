@@ -1,0 +1,7 @@
+wsl.exe -d Ubuntu-24.04
+conda init
+conda activate tf_gpu
+pip install tensorflow[and-cuda]
+TF_XLA_FLAGS="--tf_xla_auto_jit=0" python src/continue_training.
+
+C:\Projects\Brain_Tumour_Detection_latest_updated_folder\Brain_Tumour_Detection (2)\Brain_Tumour_Detection

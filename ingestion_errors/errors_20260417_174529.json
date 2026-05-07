@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-04-17T17:45:29.952862",
+  "source_file": "./disease_data.jsonl",
+  "line_number": 29,
+  "error_type": "StringDataRightTruncation",
+  "error_message": "value too long for type character varying(20)\n",
+  "line_content": "{\"disease_name\": \"Hypercholesterolemia\", \"symptoms\": [\"Usually asymptomatic\", \"Yellow bumps around eyes (Xanthelasma)\"], \"causes\": {\"modern\": \"Genetic factors and high-saturated fat diet raising LDL levels.\", \"ayurvedic\": \"Meda-Dhatu-Vriddhi; excess fat accumulation and Kapha imbalance.\"}, \"treatments\": {\"modern\": [\"Statins\", \"Ezetimibe\", \"Lifestyle changes\"], \"ayurvedic\": [\"Guggulu\", \"Arjuna bark decoction\", \"Triphala\"]}, \"precautions\": [\"Low-cholesterol diet\", \"Regular cardio\", \"Limit smoking\""
+}

@@ -1,0 +1,869 @@
+87
+{"messages":[{"role":"user","content":"Is rice good for acidity?"},{"role":"assistant","content":"Ayurveda considers rice generally easy to digest, but its effect depends on quantity and preparation. Overeating rice or eating it late at night may aggravate Kapha and weaken digestion, which can worsen acidity. How do you usually feel after eating rice?"}]}
+{"messages":[{"role":"user","content":"Can I eat fruits after dinner?"},{"role":"assistant","content":"According to Ayurveda, fruits digest faster than cooked foods. Eating fruits after a heavy dinner may cause fermentation and gas if digestion is weak. It is usually better to consume fruits separately. Do you experience bloating after eating fruits at night?"}]}
+{"messages":[{"role":"user","content":"Is drinking cold water bad for digestion?"},{"role":"assistant","content":"Ayurveda advises avoiding cold water, especially during or after meals. Cold water weakens Agni and may cause indigestion and toxin buildup. Warm or room-temperature water is generally better. Do you usually drink water immediately after meals?"}]}
+{"messages":[{"role":"user","content":"I feel sleepy after lunch. Why?"},{"role":"assistant","content":"According to Ayurveda, sleepiness after meals often indicates Kapha dominance or weak digestion. Heavy or oily foods can slow digestion and cause lethargy. Light meals and mindful eating can help. What type of food do you usually eat at lunch?"}]}
+{"messages":[{"role":"user","content":"Can I eat watermelon at night?"},{"role":"assistant","content":"Ayurveda suggests watermelon is cooling and watery. At night, when digestion is weaker, it may increase Kapha and cause heaviness or gas. It is generally better consumed during the daytime. Do you notice discomfort after eating watermelon at night?"}]}
+{"messages":[{"role":"user","content":"Is lemon water good in the morning?"},{"role":"assistant","content":"According to Ayurveda, warm lemon water in the morning may help stimulate digestion and cleanse the system, especially for Kapha types. However, for strong Pitta, it may aggravate acidity. How does your stomach usually feel after lemon water?"}]}
+{"messages":[{"role":"user","content":"I have gas after eating roti. Why?"},{"role":"assistant","content":"In Ayurveda, gas after eating roti may indicate Vata imbalance or weak Agni. Dry or heavy foods can be difficult to digest if eaten in excess or without adequate moisture. How much roti do you usually eat in one meal?"}]}
+{"messages":[{"role":"user","content":"Can I eat papaya daily?"},{"role":"assistant","content":"Ayurveda considers papaya generally supportive for digestion, but daily consumption should still depend on digestion strength and season. Excessive intake may disturb balance. Do you feel light or heavy after eating papaya?"}]}
+{"messages":[{"role":"user","content":"Is fasting good for digestion?"},{"role":"assistant","content":"According to Ayurveda, light fasting can help reset digestion if done properly. However, long or improper fasting may aggravate Vata and weaken Agni. What kind of fasting are you practicing?"}]}
+{"messages":[{"role":"user","content":"Can I eat sweets if I have acidity?"},{"role":"assistant","content":"Ayurveda advises moderation with sweets, especially for Pitta imbalance. Heavy and sugary foods can weaken digestion and worsen acidity if overeaten. Do you crave sweets after meals or between meals?"}]}
+{"messages":[{"role":"user","content":"Is tea bad for digestion?"},{"role":"assistant","content":"According to Ayurveda, tea can stimulate digestion in small amounts, but excessive consumption may aggravate Pitta and dry Vata. The effect depends on quantity and timing. How often do you drink tea?"}]}
+{"messages":[{"role":"user","content":"Can I eat late at night?"},{"role":"assistant","content":"Ayurveda generally advises avoiding late-night meals, as digestion weakens after sunset. Eating late may cause heaviness, gas, or acidity. What time do you usually have dinner?"}]}
+{"messages":[{"role":"user","content":"Is curd rice healthy?"},{"role":"assistant","content":"According to Ayurveda, curd rice can be cooling and grounding but may increase Kapha if eaten at night or in excess. During the daytime and in moderation, it may be suitable. Do you feel heaviness after eating curd rice?"}]}
+{"messages":[{"role":"user","content":"Why do I feel bloated after meals?"},{"role":"assistant","content":"Ayurveda associates bloating with Vata imbalance and weak digestion. Eating too fast, overeating, or consuming cold foods may worsen this. Do you eat calmly or in a hurry?"}]}
+{"messages":[{"role":"user","content":"Is ghee good for digestion?"},{"role":"assistant","content":"According to Ayurveda, ghee supports Agni when used in small quantities. Excessive intake, however, may increase Kapha. How much ghee do you usually consume?"}]}
+{"messages":[{"role":"user","content":"Can I drink water during meals?"},{"role":"assistant","content":"Ayurveda allows small sips of warm water during meals but advises against large amounts. Too much water can dilute digestive fire. Do you drink water frequently while eating?"}]}
+{"messages":[{"role":"user","content":"Is eating fruits in the morning good?"},{"role":"assistant","content":"According to Ayurveda, fruits are often best eaten in the morning or between meals when digestion is light. Mixing fruits with heavy foods may cause fermentation. Do you usually eat fruits alone?"}]}
+{"messages":[{"role":"user","content":"Can I eat spicy food if I have acidity?"},{"role":"assistant","content":"Ayurveda suggests spicy food can aggravate Pitta and worsen acidity if consumed in excess. Mild spices in moderation may support digestion. How spicy is your usual diet?"}]}
+{"messages":[{"role":"user","content":"Is buttermilk good for digestion?"},{"role":"assistant","content":"According to Ayurveda, buttermilk can improve digestion when taken properly during the day. It balances Kapha when spiced lightly. Do you usually add spices to buttermilk?"}]}
+{"messages":[{"role":"user","content":"Can I eat salad at night?"},{"role":"assistant","content":"Ayurveda advises caution with raw foods at night, as digestion is weaker. Salads may aggravate Vata and cause gas. How do you feel after eating raw foods at night?"}]}
+{"messages":[{"role":"user","content":"Why do I feel heavy after eating?"},{"role":"assistant","content":"According to Ayurveda, heaviness after meals often indicates Kapha imbalance or overeating. Heavy, oily foods slow digestion. What kind of meals do you usually eat?"}]}
+{"messages":[{"role":"user","content":"Is coconut water good for acidity?"},{"role":"assistant","content":"Ayurveda considers coconut water cooling and soothing, which may help Pitta imbalance. However, excess intake may increase Kapha. Do you drink coconut water daily?"}]}
+{"messages":[{"role":"user","content":"Can I eat yogurt in summer?"},{"role":"assistant","content":"According to Ayurveda, yogurt is heating and may aggravate Pitta in summer. Buttermilk is often a better alternative. How does your body respond to yogurt in hot weather?"}]}
+{"messages":[{"role":"user","content":"Is overeating harmful?"},{"role":"assistant","content":"Ayurveda strongly advises moderation in eating. Overeating weakens Agni and leads to toxin buildup. Do you usually eat until completely full?"}]}
+{"messages":[{"role":"user","content":"Can I eat fruits with meals?"},{"role":"assistant","content":"According to Ayurveda, fruits digest faster than cooked foods. Eating them together may disturb digestion and cause gas. Do you usually mix fruits with meals?"}]}
+{"messages":[{"role":"user","content":"Is warm water better than cold water?"},{"role":"assistant","content":"Ayurveda recommends warm or room-temperature water to support digestion. Cold water weakens Agni and may cause indigestion. When do you usually drink cold water?"}]}
+{"messages":[{"role":"user","content":"Why do I feel acidity in the evening?"},{"role":"assistant","content":"According to Ayurveda, evening acidity may be related to Pitta dominance and irregular eating habits. Skipping meals or eating spicy snacks can worsen it. Do you snack frequently in the evening?"}]}
+{"messages":[{"role":"user","content":"Can I eat dinner very early?"},{"role":"assistant","content":"Ayurveda supports early dinner to allow proper digestion before sleep. However, the meal should still be adequate and balanced. What time do you usually go to bed?"}]}
+{"messages":[{"role":"user","content":"Is eating too fast bad?"},{"role":"assistant","content":"According to Ayurveda, eating too fast disturbs digestion and increases Vata. Mindful, calm eating supports Agni. Do you usually eat while distracted?"}]}
+{"messages":[{"role":"user","content":"Can I eat peanuts if I have acidity?"},{"role":"assistant","content":"Ayurveda considers peanuts heavy and heating. For Pitta imbalance, they may worsen acidity if eaten in excess. How do you usually feel after eating peanuts?"}]}
+{"messages":[{"role":"user","content":"Is skipping breakfast harmful?"},{"role":"assistant","content":"According to Ayurveda, skipping breakfast may weaken digestion and disturb energy balance, especially for Vata types. Light breakfast is usually recommended. Do you feel weak when you skip breakfast?"}]}
+{"messages":[{"role":"user","content":"Can I eat mango if I have acidity?"},{"role":"assistant","content":"Ayurveda sees mango as heating and heavy. For Pitta imbalance, excessive intake may increase acidity. How ripe is the mango you usually eat?"}]}
+{"messages":[{"role":"user","content":"Why do I feel thirsty after meals?"},{"role":"assistant","content":"According to Ayurveda, excessive thirst after meals may indicate Pitta aggravation or salty, spicy foods. Do you eat a lot of spicy or salty food?"}]}
+{"messages":[{"role":"user","content":"Is eating late linked to acidity?"},{"role":"assistant","content":"Ayurveda associates late eating with weak digestion and Pitta imbalance. Eating close to bedtime may cause acidity. How late do you usually eat dinner?"}]}
+{"messages":[{"role":"user","content":"Can I eat fried food occasionally?"},{"role":"assistant","content":"According to Ayurveda, fried foods are heavy and difficult to digest. Occasional intake may be tolerated if digestion is strong, but frequent consumption weakens Agni. How often do you eat fried foods?"}]}
+{"messages":[{"role":"user","content":"Is warm food better than cold food?"},{"role":"assistant","content":"Ayurveda favors warm, freshly cooked food as it supports digestion. Cold food may weaken Agni and cause gas. Do you often eat refrigerated food?"}]}
+{"messages":[{"role":"user","content":"Can I eat fruit at night if I am hungry?"},{"role":"assistant","content":"According to Ayurveda, light fruits may be tolerated at night if hunger is strong and digestion is good. Heavy fruits may cause discomfort. What fruits do you usually eat at night?"}]}
+{"messages":[{"role":"user","content":"Why do I feel gas after dinner?"},{"role":"assistant","content":"Ayurveda links gas after dinner to weak nighttime digestion and Vata imbalance. Heavy or late meals can worsen this. What time and what do you usually eat for dinner?"}]}
+{"messages":[{"role":"user","content":"Is overeating fruit bad?"},{"role":"assistant","content":"According to Ayurveda, even healthy foods can cause imbalance when overeaten. Excess fruit may cause fermentation and gas. How much fruit do you usually consume?"}]}
+{"messages":[{"role":"user","content":"Can I drink water immediately after meals?"},{"role":"assistant","content":"Ayurveda advises against drinking large amounts of water immediately after meals, as it weakens digestion. Small sips of warm water are better. Do you drink water right after eating?"}]}
+{"messages":[{"role":"user","content":"Is eating raw food healthy?"},{"role":"assistant","content":"According to Ayurveda, raw food may increase Vata and be difficult to digest, especially for weak digestion. Cooked food is often easier on Agni. How does your body respond to raw food?"}]}
+{"messages":[{"role":"user","content":"Can I eat sweets at night?"},{"role":"assistant","content":"Ayurveda generally discourages sweets at night, as they increase Kapha and weaken digestion. Occasional intake may be tolerated if digestion is strong. Do you feel heaviness after sweets?"}]}
+{"messages":[{"role":"user","content":"Why do I feel acidity after tea?"},{"role":"assistant","content":"According to Ayurveda, tea may aggravate Pitta and dry Vata when consumed excessively or on an empty stomach. Do you drink tea without eating anything?"}]}
+{"messages":[{"role":"user","content":"Is eating less always good?"},{"role":"assistant","content":"Ayurveda emphasizes balanced eating rather than eating too little or too much. Undereating may weaken the body, while overeating weakens digestion. How satisfied do you feel after meals?"}]}
+{"messages": [{ "role": "user", "content": "Can I take ashwagandha supplement daily?" },{ "role": "assistant", "content": "Ayurveda considers ashwagandha a rejuvenating herb that supports Vata and Kapha. Daily use is generally safe for most adults, especially in the evening with warm milk. However, excessive dosage may cause sedation. Do you have any health conditions?" }]}
+{"messages": [{ "role": "user", "content": "Is it okay to drink coffee on an empty stomach?" },{ "role": "assistant", "content": "Coffee is heating and can aggravate Pitta and Vata when taken on an empty stomach, potentially leading to acidity and jitteriness. It is better to have it after a light meal or with warm water. How many cups do you usually drink?" }]}
+{"messages": [{ "role": "user", "content": "Should I avoid tomatoes if I have acidity?" },{ "role": "assistant", "content": "Tomatoes are acidic and heating, which can increase Pitta and worsen acidity for many. Cooking them with spices and consuming in moderation may be tolerated. Do you notice any symptoms after eating tomatoes?" }]}
+{"messages": [{ "role": "user", "content": "Can I practice yoga before meals?" },{ "role": "assistant", "content": "Gentle yoga can stimulate digestion, but vigorous poses on a full stomach may cause discomfort. Light stretches before meals are fine, while more intense practice is better on an empty stomach or a few hours after eating. What type of yoga do you prefer?"  }]}
+{"messages": [{ "role": "user", "content": "Is honey good for a sore throat?" },{ "role": "assistant", "content": "Honey is soothing and has antimicrobial properties, making it beneficial for a sore throat, especially when warm. It is also sweet and heating, so moderation is key for Pitta types. Do you have any allergies to honey?" }]}
+{"messages": [{ "role": "user", "content": "What foods calm Vata during winter?" },{ "role": "assistant", "content": "Warm, oily foods like cooked grains, soups, ghee, and root vegetables soothe Vata in cold months. Avoid raw salads and cold drinks." }]}
+{"messages": [{ "role": "user", "content": "How can I balance Pitta in summer?" },{ "role": "assistant", "content": "Cool, sweet foods such as cucumber, melons, coconut water, and dairy help pacify Pitta. Limit spicy, fried, and acidic items." }]}
+{"messages": [{ "role": "user", "content": "Best practices for Kapha in monsoon?" },{ "role": "assistant", "content": "Stay active, favor light steamed veggies, ginger, and peppery spices. Reduce heavy dairy and sweets which increase Kapha." }]}
+{"messages": [{ "role": "user", "content": "Is turmeric good for all doshas?" },{ "role": "assistant", "content": "Turmeric is generally balancing, but Vata uses it with warm milk, Pitta with cooling foods, and Kapha with black pepper to aid digestion." }]}
+{"messages": [{ "role": "user", "content": "Can I drink ginger tea if I have a Pitta constitution?" },{ "role": "assistant", "content": "Ginger is heating; a small amount may aggravate Pitta. Opt for mint or licorice tea, or dilute ginger with honey." }]}
+{"messages": [{ "role": "user", "content": "What yoga poses are ideal for Vata?" },{ "role": "assistant", "content": "Grounding poses like Tree, Warrior II, and seated forward bends calm Vata. Focus on steady breathing and hold poses longer." }]}
+{"messages": [{ "role": "user", "content": "How much sleep does a Kapha type need?" },{ "role": "assistant", "content": "Kapha benefits from 7‑8 hours of sleep; avoid oversleeping which can increase sluggishness and weight gain." }]}
+{"messages": [{ "role": "user", "content": "Is it okay for Vata to eat raw vegetables?" },{ "role": "assistant", "content": "Raw veggies can be too cold and dry for Vata. Lightly steam or sauté them with ghee to make them easier to digest." }]}
+{"messages": [{ "role": "user", "content": "Should Pitta avoid citrus fruits?" },{ "role": "assistant", "content": "Citrus is acidic and heating; Pitta should limit oranges, lemons, and grapefruits, especially in hot weather." }]}
+{"messages": [{ "role": "user", "content": "Can I take ashwagandha if I am Kapha dominant?" },{ "role": "assistant", "content": "Ashwagandha is warming and can increase Kapha if taken in excess. Small doses with milk are fine, but monitor for heaviness." }]}
+{"messages": [{ "role": "user", "content": "How does moon phase affect Vata?" },{ "role": "assistant", "content": "During the waning moon Vata rises; gentle routines, warm foods, and early bedtime help maintain balance." }]}
+{"messages": [{ "role": "user", "content": "Is honey suitable for Pitta during summer?" },{ "role": "assistant", "content": "Honey is heating; Pitta should consume it sparingly, preferably in the cool morning and mixed with cooling herbs like mint." }]}
+{"messages": [{ "role": "user", "content": "What spices calm Kapha?" },{ "role": "assistant", "content": "Pepper, ginger, cinnamon, and cloves stimulate digestion and reduce Kapha’s heaviness." }]}
+{"messages": [{ "role": "user", "content": "Can Vata take intense cardio?" },{ "role": "assistant", "content": "High‑intensity cardio can overstimulate Vata. Opt for moderate activities like brisk walking, swimming, or yoga." }]}
+{"messages": [{ "role": "user", "content": "Is it beneficial for Pitta to fast?" },{ "role": "assistant", "content": "Short, gentle fasts (e.g., skipping dinner) can cool Pitta, but long fasts may increase irritability. Stay hydrated with cool water." }]}
+{"messages": [{ "role": "user", "content": "Best breakfast for Kapha in spring?" },{ "role": "assistant", "content": "Light, spicy porridge with ginger, black pepper, and a drizzle of honey energizes Kapha and prevents sluggishness." }]}
+{"messages": [{ "role": "user", "content": "Should Vata drink cold water?" },{ "role": "assistant", "content": "Cold water can aggravate Vata’s dryness. Warm or room‑temperature water is recommended, especially after meals." }]}
+{"messages": [{ "role": "user", "content": "Is ghee good for Pitta?" },{ "role": "assistant", "content": "Ghee is heating; Pitta should use it sparingly, preferably in the evening with cooling spices like cardamom." }]}
+{"messages": [{ "role": "user", "content": "Can I take triphala daily if I am Vata?" },{ "role": "assistant", "content": "Triphala is mildly laxative and can dry Vata. Take a small dose with warm milk and monitor for excess dryness." }]}
+{"messages": [{ "role": "user", "content": "How does rainy season affect Kapha?" },{ "role": "assistant", "content": "Rain increases moisture, amplifying Kapha. Stay active, favor light soups, and avoid heavy dairy and fried foods." }]}
+{"messages": [{ "role": "user", "content": "Is it okay for Pitta to eat spicy food daily?" },{ "role": "assistant", "content": "Daily excess spice can inflame Pitta. Use moderate amounts and balance with cooling foods like cucumber or yogurt." }]}
+{"messages": [{ "role": "user", "content": "What herbs soothe Vata anxiety?" },{ "role": "assistant", "content": "Ashwagandha, brahmi, and licorice calm Vata’s nervous system. Prepare as a warm tea or milk infusion." }]}
+{"messages": [{ "role": "user", "content": "Can I drink iced coffee if I have Kapha?" },{ "role": "assistant", "content": "Iced coffee is cold and heavy, worsening Kapha. Opt for warm herbal tea with ginger instead." }]}
+{"messages": [{ "role": "user", "content": "Best meditation for Pitta?" },{ "role": "assistant", "content": "Cooling meditations focusing on breath awareness near water or in a shaded space help pacify Pitta." }]}
+{"messages": [{ "role": "user", "content": "Should Vata avoid nuts?" },{ "role": "assistant", "content": "Nuts are oily and can be grounding for Vata, but eat them soaked or roasted to reduce dryness." }]}
+{"messages": [{ "role": "user", "content": "Is fennel good for Kapha digestion?" },{ "role": "assistant", "content": "Fennel’s sweet and slightly heating nature stimulates Kapha digestion and reduces bloating." }]}
+{"messages": [{ "role": "user", "content": "Can I take melatonin if I am Vata?" },{ "role": "assistant", "content": "Melatonin is safe, but Vata should also establish a calming bedtime routine and warm milk to support sleep." }]}
+{
+  "messages": [
+    { "role": "user", "content": "How does fasting affect Kapha?" },
+    { "role": "assistant", "content": "Intermittent fasting can lighten Kapha, but prolonged fasts may cause excess mucus. Keep fasting periods moderate." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Pitta to eat raw garlic?" },
+    { "role": "assistant", "content": "Raw garlic is very heating and can irritate Pitta; cooked garlic or small amounts are better for Pitta types." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What is the ideal daily water intake for Vata?" },
+    { "role": "assistant", "content": "Vata benefits from warm water, 2‑3 liters spread throughout the day, especially after waking and before bed." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I use peppermint oil for Pitta skin irritation?" },
+    { "role": "assistant", "content": "Peppermint is cooling and soothing; a diluted spray can calm Pitta‑related redness and heat on the skin." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best fruit for Kapha in autumn?" },
+    { "role": "assistant", "content": "Pomegranate and apples, slightly astringent, help balance Kapha during the moist autumn season." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to stay up late?" },
+    { "role": "assistant", "content": "Late nights increase Vata’s dryness and mental restlessness. Aim for early bedtime and a calming night routine." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Should Pitta avoid chocolate?" },
+    { "role": "assistant", "content": "Chocolate is heating and can aggravate Pitta; a small amount with cooling milk is acceptable, but limit consumption." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What tea is best for Kapha during winter?" },
+    { "role": "assistant", "content": "Spiced ginger tea with black pepper and a dash of honey invigorates Kapha and counters winter sluggishness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata take cold showers?" },
+    { "role": "assistant", "content": "Cold showers increase Vata’s dryness and can cause joint stiffness. Warm showers are recommended for Vata balance." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it beneficial for Pitta to practice pranayama?" },
+    { "role": "assistant", "content": "Cooling pranayama like Sheetali and Nadi Shodhana calm Pitta’s heat and promote mental clarity." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What grains are best for Kapha?" },
+    { "role": "assistant", "content": "Barley, millet, and quinoa are light and dry, helping reduce Kapha’s heaviness compared to wheat or rice." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata eat spicy foods?" },
+    { "role": "assistant", "content": "Mild spices like cumin and coriander are fine for Vata; avoid very hot chilies which can increase dryness and irritability." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Pitta to use essential oil diffusers?" },
+    { "role": "assistant", "content": "Cooling oils like lavender or sandalwood are soothing for Pitta; avoid heating oils like rosemary or eucalyptus." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best snack for Kapha in the afternoon?" },
+    { "role": "assistant", "content": "A small handful of roasted chickpeas with a pinch of cayenne keeps Kapha energized without heaviness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata benefit from oil pulling?" },
+    { "role": "assistant", "content": "Yes, sesame oil pulling in the morning moisturizes oral tissues and balances Vata’s dryness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Pitta to take high‑dose vitamin C?" },
+    { "role": "assistant", "content": "High doses can be heating; Pitta should take moderate amounts with a glass of cool water and avoid citrus sources." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What lifestyle changes help Kapha lose weight?" },
+    { "role": "assistant", "content": "Increase daily movement, eat lighter meals, reduce dairy, and incorporate bitter greens and spices like turmeric." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata practice fasting during full moon?" },
+    { "role": "assistant", "content": "Full moon heightens Vata; gentle fasting (skipping breakfast) is okay, but avoid prolonged abstinence which can cause anxiety." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Pitta to consume alcohol?" },
+    { "role": "assistant", "content": "Alcohol is heating and can aggravate Pitta; if consumed, keep it minimal, preferably with cooling mixers and plenty of water." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best herbal remedy for Vata joint pain?" },
+    { "role": "assistant", "content": "Warm sesame oil massage with a paste of ginger and turmeric eases Vata‑related joint stiffness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha drink warm milk before bed?" },
+    { "role": "assistant", "content": "Warm milk with a pinch of cardamom can be soothing, but keep portions small to avoid increasing Kapha’s mucus." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it beneficial for Pitta to practice swimming?" },
+    { "role": "assistant", "content": "Cool water swimming is excellent for Pitta, as it reduces internal heat and promotes calmness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What fruit is ideal for Vata in spring?" },
+    { "role": "assistant", "content": "Ripe pears and apples, slightly sweet and moist, balance Vata’s dryness during the rejuvenating spring season." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I use turmeric paste on Pitta skin rash?" },
+    { "role": "assistant", "content": "Turmeric is heating; for Pitta rash use a cooling sandalwood‑turmeric mix in small amounts, monitoring for irritation." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Kapha to eat late night snacks?" },
+    { "role": "assistant", "content": "Late snacks increase Kapha’s mucus; if needed, choose a light broth or warm herbal tea instead of heavy foods." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best breathing technique for Vata anxiety?" },
+    { "role": "assistant", "content": "Slow, deep diaphragmatic breathing (4‑4‑4 count) grounds Vata and reduces nervous energy." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Pitta benefit from cold showers?" },
+    { "role": "assistant", "content": "Cool showers help lower Pitta’s internal heat, but avoid ice‑cold water which can shock the system; lukewarm is ideal." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Kapha to consume dairy daily?" },
+    { "role": "assistant", "content": "Moderate dairy can be grounding for Kapha, but choose low‑fat options and limit to one serving per day to avoid excess mucus." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What herbs calm Pitta during heatwaves?" },
+    { "role": "assistant", "content": "Coriander, fennel, and mint teas provide cooling effects and soothe Pitta’s heat during hot weather." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata practice high‑intensity interval training?" },
+    { "role": "assistant", "content": "HIIT can overstimulate Vata; prefer steady‑state cardio like jogging or cycling at a moderate pace." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Pitta to eat raw onions?" },
+    { "role": "assistant", "content": "Raw onions are heating and can irritate Pitta; cooked onions are gentler and more suitable." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best time for Kapha to exercise?" },
+    { "role": "assistant", "content": "Early morning or late afternoon when Kapha’s energy is higher; avoid late evening which can increase sluggishness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata benefit from aromatherapy?" },
+    { "role": "assistant", "content": "Yes, grounding scents like sandalwood, vanilla, and cedar calm Vata’s nervous system." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Pitta to take ibuprofen regularly?" },
+    { "role": "assistant", "content": "Ibuprofen is heating and can aggravate Pitta’s inflammation; use sparingly and consider cooling alternatives like turmeric." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What diet supports Kapha during monsoon?" },
+    { "role": "assistant", "content": "Light soups, steamed vegetables, ginger, and black pepper reduce Kapha’s moisture; limit oily curries and sweet desserts." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata drink herbal tinctures?" },
+    { "role": "assistant", "content": "Warm herbal tinctures like ashwagandha or licorice in small doses support Vata’s nervous system and digestion." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best cooling beverage for Pitta after exercise?" },
+    { "role": "assistant", "content": "Coconut water with a splash of lime and mint refreshes and cools Pitta post‑workout." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha practice yoga in the evening?" },
+    { "role": "assistant", "content": "Gentle evening yoga with twists and light cardio helps release Kapha’s stored energy before bedtime." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Vata to take high‑dose magnesium?" },
+    { "role": "assistant", "content": "Magnesium supports nervous calmness; Vata can take a moderate dose, preferably as a warm milk infusion, to avoid excess laxative effect." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What herbs calm Kapha during winter?" },
+    { "role": "assistant", "content": "Cinnamon, cloves, and black pepper in teas or soups keep Kapha active and warm during cold months." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Pitta benefit from daily journaling?" },
+    { "role": "assistant", "content": "Yes, reflective journaling in a cool environment helps Pitta process emotions without overheating." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to use cold compresses?" },
+    { "role": "assistant", "content": "Cold compresses can increase dryness; use warm compresses for Vata to soothe joints and muscles." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best spice for Pitta skin inflammation?" },
+    { "role": "assistant", "content": "Turmeric mixed with cool sandalwood paste reduces heat and inflammation on Pitta skin." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha benefit from intermittent fasting?" },
+    { "role": "assistant", "content": "A 12‑hour fast (skip late‑night snack) can lighten Kapha, but keep fasting windows moderate to avoid mucus buildup." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Vata to take herbal adaptogens?" },
+    { "role": "assistant", "content": "Adaptogens like ashwagandha and holy basil are grounding; Vata should start with low doses and monitor for dryness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What breakfast cereal suits Kapha?" },
+    { "role": "assistant", "content": "A warm millet porridge with ginger, cinnamon, and a drizzle of honey energizes Kapha without heaviness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Pitta practice hot yoga?" },
+    { "role": "assistant", "content": "Hot yoga increases internal heat and can aggravate Pitta; choose a cooler environment or a gentle flow instead." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best cooling oil for Pitta massage?" },
+    { "role": "assistant", "content": "Coconut oil blended with lavender or rose essential oil provides a soothing, cooling massage for Pitta." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to eat spicy soups?" },
+    { "role": "assistant", "content": "Mildly spiced soups with cumin and coriander are fine; avoid excessive chilies which can increase Vata’s restlessness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha benefit from daily meditation?" },
+    { "role": "assistant", "content": "Yes, a short morning meditation with breath awareness stimulates Kapha’s subtle energy and prevents sluggishness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Pitta to take high‑dose vitamin D?" },
+    { "role": "assistant", "content": "Vitamin D is neutral; Pitta can take standard doses, but avoid excessive sunlight exposure which adds heat." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What fruit is ideal for Kapha in summer?" },
+    { "role": "assistant", "content": "Watermelon, cantaloupe, and pineapple are light, juicy, and help reduce Kapha’s heaviness in hot weather." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata benefit from daily journaling?" },
+    { "role": "assistant", "content": "Yes, reflective journaling in a warm, quiet space helps Vata organize thoughts and reduces mental restlessness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Pitta to use cooling face masks?" },
+    { "role": "assistant", "content": "Cooling masks with cucumber, aloe, or rose water soothe Pitta skin and reduce redness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best herb for Vata insomnia?" },
+    { "role": "assistant", "content": "Warm milk with a pinch of ashwagandha or licorice powder promotes restful sleep for Vata." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha eat late night fruit?" },
+    { "role": "assistant", "content": "Late fruit can increase Kapha mucus; choose a light warm herbal tea instead of heavy fruit at night." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Pitta to take ibuprofen regularly?" },
+    { "role": "assistant", "content": "Ibuprofen is heating and can aggravate Pitta inflammation; use sparingly and consider anti‑inflammatory herbs like turmeric." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What spice blend calms Vata?" },
+    { "role": "assistant", "content": "A gentle mix of fennel, coriander, and cardamom in warm tea grounds Vata’s nervous system." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha benefit from dry brushing?" },
+    { "role": "assistant", "content": "Dry brushing stimulates lymph flow and reduces Kapha’s excess mucus; do it in the morning before shower." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to use essential oil diffusers at night?" },
+    { "role": "assistant", "content": "Grounding scents like sandalwood or vanilla in a diffuser promote calm sleep for Vata without overstimulation." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What breakfast helps calm Vata in winter?" },
+    { "role": "assistant", "content": "Warm oatmeal with ghee, nuts, and cinnamon provides grounding energy for Vata during cold months." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "How can I reduce Pitta heat during summer afternoons?" },
+    { "role": "assistant", "content": "Drink cool coconut water, eat cucumber salads, and avoid spicy snacks to keep Pitta balanced in the heat." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best exercise for Kapha in monsoon season?" },
+    { "role": "assistant", "content": "Morning brisk walks or light jogging with invigorating music help counter Kapha’s sluggishness during rainy days." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is ashwagandha suitable for a Vata constitution?" },
+    { "role": "assistant", "content": "Ashwagandha is grounding and works well for Vata when taken in the evening with warm milk, but keep dosage moderate." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I drink ginger tea if I have a Pitta body type?" },
+    { "role": "assistant", "content": "Ginger is heating; a small sip may aggravate Pitta. Opt for mint tea or dilute ginger with honey and warm water." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What herbs calm Vata anxiety at night?" },
+    { "role": "assistant", "content": "Warm milk with a pinch of brahmi or licorice powder promotes calmness and eases Vata‑related restlessness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is turmeric beneficial for all doshas?" },
+    { "role": "assistant", "content": "Turmeric is generally balancing; Vata uses it with warm milk, Pitta with cooling foods, and Kapha with black pepper to aid digestion." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Should Kapha avoid dairy in the evening?" },
+    { "role": "assistant", "content": "Heavy dairy at night can increase Kapha mucus. Light kefir or almond milk is preferable after dinner." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I practice yoga before meals if I am Vata?" },
+    { "role": "assistant", "content": "Gentle yoga before meals stimulates digestion for Vata; avoid vigorous poses on a full stomach." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What spices help reduce Pitta acidity?" },
+    { "role": "assistant", "content": "Coriander, fennel, and cardamom are cooling and can soothe Pitta‑related acidity when added to meals." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to drink cold water after meals?" },
+    { "role": "assistant", "content": "Cold water can dampen Vata’s digestive fire; warm or room‑temperature water is recommended after eating." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best fruit for Kapha in autumn?" },
+    { "role": "assistant", "content": "Pomegranate and crisp apples provide astringent qualities that balance Kapha’s moisture in the fall." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I take triphala daily if I am Kapha?" },
+    { "role": "assistant", "content": "Triphala is mildly drying; a small dose in the morning can aid Kapha digestion, but monitor for excess dryness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "How does moon phase affect Pitta?" },
+    { "role": "assistant", "content": "Full moon can increase Pitta heat; practice cooling meditation and avoid spicy foods during that time." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is honey suitable for a Pitta diet in summer?" },
+    { "role": "assistant", "content": "Honey is heating; use it sparingly, preferably in the cool morning, mixed with mint or lemon water." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What yoga poses calm Vata during spring?" },
+    { "role": "assistant", "content": "Tree pose, seated forward bend, and gentle twists ground Vata’s airy energy in the rejuvenating spring season." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I drink coffee on an empty stomach if I have Pitta?" },
+    { "role": "assistant", "content": "Coffee on an empty stomach can aggravate Pitta, causing acidity. Have it after a light meal or with warm water first." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best snack for Vata in winter evenings?" },
+    { "role": "assistant", "content": "Warm almond butter on toasted rye bread with a drizzle of honey keeps Vata nourished and warm at night." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Kapha to eat fried foods occasionally?" },
+    { "role": "assistant", "content": "Occasional fried foods can be tolerated if balanced with light meals and plenty of ginger to aid digestion." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "How much water should a Vata type drink daily?" },
+    { "role": "assistant", "content": "Vata benefits from 2‑3 liters of warm or room‑temperature water spread throughout the day, especially after waking." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I use peppermint oil for Pitta skin irritation?" },
+    { "role": "assistant", "content": "Peppermint is cooling; a diluted spray can soothe Pitta‑related redness and heat on the skin." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best grain for Kapha in spring?" },
+    { "role": "assistant", "content": "Barley porridge with ginger and a pinch of black pepper energizes Kapha without adding heaviness in spring." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to stay up late during festivals?" },
+    { "role": "assistant", "content": "Late nights increase Vata dryness and mental restlessness; aim for early bedtime and calming rituals." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Pitta practice hot yoga?" },
+    { "role": "assistant", "content": "Hot yoga raises internal heat and can aggravate Pitta; choose a cooler environment or a gentle flow instead." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What herbs support Kapha weight loss?" },
+    { "role": "assistant", "content": "Guggul, cinnamon, and ginger stimulate metabolism and help Kapha shed excess weight when combined with activity." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it beneficial for Vata to fast during a full moon?" },
+    { "role": "assistant", "content": "Gentle fasting (skipping breakfast) can be calming for Vata during a full moon, but avoid prolonged abstinence which may cause anxiety." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I drink iced tea if I have Pitta?" },
+    { "role": "assistant", "content": "Iced tea is cooling but can be too cold for Pitta; warm the tea slightly and add mint for a balanced effect." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best meditation for Kapha in winter?" },
+    { "role": "assistant", "content": "Dynamic breathwork like Bhastrika combined with uplifting music stimulates Kapha’s dormant energy in cold months." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is ghee suitable for a Vata diet?" },
+    { "role": "assistant", "content": "Ghee is nourishing and grounding; Vata can use a teaspoon daily in warm milk to support Agni." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I take licorice root if I am Pitta?" },
+    { "role": "assistant", "content": "Licorice is cooling and soothing, making it helpful for Pitta when taken in moderate amounts." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What seasonal vegetables benefit Vata in summer?" },
+    { "role": "assistant", "content": "Cooked zucchini, carrots, and pumpkin with a dash of ghee keep Vata hydrated and grounded in hot weather." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Kapha to consume alcohol daily?" },
+    { "role": "assistant", "content": "Regular alcohol can increase Kapha mucus; occasional light wine with meals is preferable, but limit frequency." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "How does sunrise affect Pitta energy?" },
+    { "role": "assistant", "content": "Early sunrise provides cool light that helps calm Pitta; a gentle walk at dawn can set a balanced tone for the day." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata benefit from oil pulling with sesame oil?" },
+    { "role": "assistant", "content": "Yes, sesame oil pulling in the morning moisturizes oral tissues and balances Vata’s dryness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What tea is ideal for Kapha during monsoon?" },
+    { "role": "assistant", "content": "Spiced ginger tea with black pepper and a touch of honey invigorates Kapha and counters dampness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Pitta to eat raw onions?" },
+    { "role": "assistant", "content": "Raw onions are heating and can irritate Pitta; cooked onions are gentler and more suitable." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best time for Vata to exercise?" },
+    { "role": "assistant", "content": "Early morning or early evening when the air is calm supports Vata’s steady movement without overstimulation." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha practice meditation before meals?" },
+    { "role": "assistant", "content": "A short mindful breathing session before meals can improve Kapha digestion by increasing awareness of eating." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it beneficial for Vata to take magnesium supplements?" },
+    { "role": "assistant", "content": "Magnesium supports nervous calmness; Vata can take a moderate dose, preferably with warm milk, to avoid laxative effect." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What fruit is ideal for Pitta in summer?" },
+    { "role": "assistant", "content": "Watermelon and cantaloupe are cooling and hydrating, helping balance Pitta’s heat in hot weather." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I use turmeric paste on a Pitta skin rash?" },
+    { "role": "assistant", "content": "Turmeric is heating; for Pitta rash use a small amount mixed with cooling sandalwood and monitor for irritation." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best snack for Kapha during afternoon slump?" },
+    { "role": "assistant", "content": "A handful of roasted chickpeas with a pinch of cayenne provides spice and lightness without heaviness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to drink cold smoothies?" },
+    { "role": "assistant", "content": "Cold smoothies can increase Vata’s dryness; warm the ingredients or use room‑temperature liquids for better digestion." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Pitta benefit from daily journaling?" },
+    { "role": "assistant", "content": "Yes, reflective journaling in a cool, quiet space helps Pitta process emotions without overheating." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What herbs calm Kapha during winter?" },
+    { "role": "assistant", "content": "Cinnamon, cloves, and black pepper in teas or soups keep Kapha active and warm during cold months." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Vata to use essential oil diffusers at night?" },
+    { "role": "assistant", "content": "Grounding scents like sandalwood or vanilla promote calm sleep for Vata without overstimulation." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha practice high‑intensity interval training?" },
+    { "role": "assistant", "content": "HIIT can be too intense for Kapha; moderate cardio or circuit training with short bursts is more balanced." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best cooling beverage for Pitta after yoga?" },
+    { "role": "assistant", "content": "Coconut water with a splash of lime and mint refreshes and cools Pitta post‑practice." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to eat spicy soups?" },
+    { "role": "assistant", "content": "Mildly spiced soups with cumin and coriander are fine; avoid excessive chilies which can increase Vata restlessness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha benefit from daily meditation?" },
+    { "role": "assistant", "content": "A short morning meditation with breath awareness stimulates Kapha’s subtle energy and prevents sluggishness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What diet supports Kapha during monsoon?" },
+    { "role": "assistant", "content": "Light soups, steamed vegetables, ginger, and black pepper reduce Kapha’s moisture; limit oily curries and sweet desserts." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Vata to take herbal adaptogens?" },
+    { "role": "assistant", "content": "Adaptogens like ashwagandha and holy basil are grounding; Vata should start with low doses and monitor for dryness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best breakfast cereal for Kapha?" },
+    { "role": "assistant", "content": "Warm millet porridge with ginger, cinnamon, and a drizzle of honey energizes Kapha without heaviness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Pitta practice hot yoga?" },
+    { "role": "assistant", "content": "Hot yoga raises internal heat and can aggravate Pitta; choose a cooler environment or a gentle flow instead." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best cooling oil for Pitta massage?" },
+    { "role": "assistant", "content": "Coconut oil blended with lavender or rose essential oil provides a soothing, cooling massage for Pitta." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to eat spicy soups?" },
+    { "role": "assistant", "content": "Mildly spiced soups with cumin and coriander are fine; avoid excessive chilies which can increase Vata restlessness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha benefit from daily yoga?" },
+    { "role": "assistant", "content": "Gentle morning yoga with twists and light cardio keeps Kapha active and prevents sluggishness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Pitta to take high‑dose vitamin D?" },
+    { "role": "assistant", "content": "Vitamin D is neutral; Pitta can take standard doses, but avoid excessive sun exposure which adds heat." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What fruit is ideal for Kapha in summer?" },
+    { "role": "assistant", "content": "Watermelon, cantaloupe, and pineapple are light, juicy, and help reduce Kapha’s heaviness in hot weather." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata benefit from daily journaling?" },
+    { "role": "assistant", "content": "Yes, reflective journaling in a warm, quiet space helps Vata organize thoughts and reduces mental restlessness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Pitta to use cooling face masks?" },
+    { "role": "assistant", "content": "Cooling masks with cucumber, aloe, or rose water soothe Pitta skin and reduce redness." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Best herb for Vata insomnia?" },
+    { "role": "assistant", "content": "Warm milk with a pinch of ashwagandha or licorice powder promotes restful sleep for Vata." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha eat late night fruit?" },
+    { "role": "assistant", "content": "Late fruit can increase Kapha mucus; choose a light warm herbal tea instead of heavy fruit at night." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it safe for Pitta to take ibuprofen regularly?" },
+    { "role": "assistant", "content": "Ibuprofen is heating and can aggravate Pitta inflammation; use sparingly and consider anti‑inflammatory herbs like turmeric." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "What spice blend calms Vata?" },
+    { "role": "assistant", "content": "A gentle mix of fennel, coriander, and cardamom in warm tea grounds Vata’s nervous system." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Kapha benefit from dry brushing?" },
+    { "role": "assistant", "content": "Dry brushing stimulates lymph flow and reduces Kapha’s excess mucus; do it in the morning before shower." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay for Vata to use essential oil diffusers at night?" },
+    { "role": "assistant", "content": "Grounding scents like sandalwood or vanilla promote calm sleep for Vata without overstimulation." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can Vata take ashwagandha supplement daily?" },
+    { "role": "assistant", "content": "Ashwagandha is grounding and safe daily for most Vata types when taken in the evening with warm milk; monitor for sedation." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is it okay to drink coffee on an empty stomach?" },
+    { "role": "assistant", "content": "Coffee on an empty stomach can aggravate Pitta and Vata, leading to acidity and jitteriness. Have a light meal first." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Should I avoid tomatoes if I have acidity?" },
+    { "role": "assistant", "content": "Tomatoes are acidic and heating; limit them if you have acidity, or cook with spices to reduce impact." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Can I practice yoga before meals?" },
+    { "role": "assistant", "content": "Gentle yoga before meals stimulates digestion; avoid vigorous poses on a full stomach." }
+  ]
+}
+{
+  "messages": [
+    { "role": "user", "content": "Is honey good for a sore throat?" },
+    { "role": "assistant", "content": "Honey is soothing and antimicrobial, beneficial for a sore throat when warm; use in moderation for Pitta types." }
+  ]
+}

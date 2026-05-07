@@ -1,0 +1,4146 @@
+{
+    
+    "diseases": [
+      {
+        "disease_name": "Common Cold",
+        "category": "Respiratory",
+        "description": "A mild viral infection affecting the upper respiratory tract.",
+        "symptoms": ["runny nose", "sneezing", "sore throat", "mild fever", "congestion"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Kapha", "Vata"],
+          "cause": "Exposure to cold, weak digestion (Agni), accumulation of Ama",
+          "samprapti": "Aggravated Kapha accumulates in respiratory channels causing blockage and mucus formation"
+        },
+        "remedies": {
+          "herbal_remedies": ["Tulsi leaves", "Ginger", "Black pepper", "Licorice (Yashtimadhu)"],
+          "classical_formulations": ["Sitopaladi Churna", "Talisadi Churna", "Trikatu Churna"],
+          "home_remedies": ["Tulsi ginger tea", "Steam inhalation with eucalyptus oil", "Warm salt water gargle"]
+        },
+        "diet": {
+          "recommended_foods": ["warm soups", "herbal teas", "light khichdi"],
+          "foods_to_avoid": ["cold drinks", "dairy", "fried foods"]
+        },
+        "lifestyle": ["rest", "avoid cold exposure", "keep warm"],
+        "yoga_pranayama": ["Anulom Vilom", "Bhramari"],
+        "precautions": ["avoid cold weather", "maintain hygiene"],
+        "contraindications": ["avoid excessive dairy", "avoid cold foods"],
+        "when_to_consult_doctor": ["persistent fever >3 days", "breathing difficulty"],
+        "herb_drug_interactions": ["licorice may interact with blood pressure medications"],
+        "modern_correlation": "Viral upper respiratory infection"
+      },
+      {
+        "disease_name": "Fever",
+        "category": "General",
+        "description": "Elevated body temperature due to infection or inflammation.",
+        "symptoms": ["high temperature", "chills", "body ache", "fatigue"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Pitta", "Vata"],
+          "cause": "Ama accumulation and infection",
+          "samprapti": "Agni disturbance leads to toxin accumulation causing fever"
+        },
+        "remedies": {
+          "herbal_remedies": ["Guduchi", "Tulsi", "Neem"],
+          "classical_formulations": ["Sudarshan Churna", "Tribhuvan Kirti Rasa"],
+          "home_remedies": ["Tulsi decoction", "coriander water"]
+        },
+        "diet": {
+          "recommended_foods": ["light soups", "rice gruel"],
+          "foods_to_avoid": ["heavy meals", "spicy food"]
+        },
+        "lifestyle": ["rest", "stay hydrated"],
+        "yoga_pranayama": ["deep breathing"],
+        "precautions": ["monitor temperature"],
+        "contraindications": ["avoid heavy foods"],
+        "when_to_consult_doctor": ["high fever >102°F", "persistent fever"],
+        "herb_drug_interactions": ["Neem may interact with diabetes medications"],
+        "modern_correlation": "Fever due to infection"
+      },
+      {
+        "disease_name": "Cough",
+        "category": "Respiratory",
+        "description": "Reflex action to clear airway.",
+        "symptoms": ["dry cough", "productive cough", "irritation"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Kapha", "Vata"],
+          "cause": "Kapha accumulation",
+          "samprapti": "Kapha blocks respiratory channels"
+        },
+        "remedies": {
+          "herbal_remedies": ["Vasaka", "Licorice", "Pippali"],
+          "classical_formulations": ["Sitopaladi Churna", "Kantakari Avaleha"],
+          "home_remedies": ["honey with ginger", "turmeric milk"]
+        },
+        "diet": {
+          "recommended_foods": ["warm liquids"],
+          "foods_to_avoid": ["cold foods"]
+        },
+        "lifestyle": ["avoid dust", "stay warm"],
+        "yoga_pranayama": ["Bhramari"],
+        "precautions": ["avoid allergens"],
+        "contraindications": ["avoid cold exposure"],
+        "when_to_consult_doctor": ["persistent cough >2 weeks"],
+        "herb_drug_interactions": ["licorice with BP meds"],
+        "modern_correlation": "Respiratory cough"
+      },
+      {
+        "disease_name": "Indigestion",
+        "category": "Digestive",
+        "description": "Impaired digestion causing discomfort.",
+        "symptoms": ["bloating", "gas", "nausea"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Vata", "Pitta"],
+          "cause": "Weak Agni",
+          "samprapti": "Improper digestion leads to Ama formation"
+        },
+        "remedies": {
+          "herbal_remedies": ["Ginger", "Ajwain", "Fennel"],
+          "classical_formulations": ["Hingvastak Churna"],
+          "home_remedies": ["ginger tea", "ajwain water"]
+        },
+        "diet": {
+          "recommended_foods": ["light food"],
+          "foods_to_avoid": ["oily food"]
+        },
+        "lifestyle": ["regular meals"],
+        "yoga_pranayama": ["Pavanamuktasana"],
+        "precautions": ["avoid overeating"],
+        "contraindications": ["avoid junk food"],
+        "when_to_consult_doctor": ["persistent symptoms"],
+        "herb_drug_interactions": ["ginger with blood thinners"],
+        "modern_correlation": "Dyspepsia"
+      },
+      {
+        "disease_name": "Acidity",
+        "category": "Digestive",
+        "description": "Excess stomach acid causing burning sensation.",
+        "symptoms": ["heartburn", "sour belching"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Pitta"],
+          "cause": "Excess heat",
+          "samprapti": "Pitta aggravation increases acid secretion"
+        },
+        "remedies": {
+          "herbal_remedies": ["Amla", "Licorice"],
+          "classical_formulations": ["Avipattikar Churna"],
+          "home_remedies": ["cold milk", "coriander water"]
+        },
+        "diet": {
+          "recommended_foods": ["cooling foods"],
+          "foods_to_avoid": ["spicy food"]
+        },
+        "lifestyle": ["avoid stress"],
+        "yoga_pranayama": ["Sheetali"],
+        "precautions": ["avoid late meals"],
+        "contraindications": ["avoid alcohol"],
+        "when_to_consult_doctor": ["severe pain"],
+        "herb_drug_interactions": ["licorice with BP meds"],
+        "modern_correlation": "GERD"
+      },
+      {
+        "disease_name": "Headache",
+        "category": "Neurological",
+        "description": "Pain in head region.",
+        "symptoms": ["pain", "pressure"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Vata", "Pitta"],
+          "cause": "stress",
+          "samprapti": "dosha imbalance affects nerves"
+        },
+        "remedies": {
+          "herbal_remedies": ["Brahmi", "Peppermint"],
+          "classical_formulations": ["Pathyadi Kwath"],
+          "home_remedies": ["oil massage"]
+        },
+        "diet": {
+          "recommended_foods": ["light food"],
+          "foods_to_avoid": ["caffeine"]
+        },
+        "lifestyle": ["rest"],
+        "yoga_pranayama": ["Anulom Vilom"],
+        "precautions": ["avoid stress"],
+        "contraindications": ["avoid dehydration"],
+        "when_to_consult_doctor": ["severe headache"],
+        "herb_drug_interactions": ["Brahmi with sedatives"],
+        "modern_correlation": "Tension headache"
+      },
+      {
+        "disease_name": "Constipation",
+        "category": "Digestive",
+        "description": "Difficulty in bowel movement.",
+        "symptoms": ["hard stools", "infrequent bowel"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Vata"],
+          "cause": "dryness",
+          "samprapti": "Vata causes dryness in colon"
+        },
+        "remedies": {
+          "herbal_remedies": ["Triphala"],
+          "classical_formulations": ["Triphala Churna"],
+          "home_remedies": ["warm water"]
+        },
+        "diet": {
+          "recommended_foods": ["fiber foods"],
+          "foods_to_avoid": ["junk"]
+        },
+        "lifestyle": ["exercise"],
+        "yoga_pranayama": ["Pavanamuktasana"],
+        "precautions": ["drink water"],
+        "contraindications": ["avoid dehydration"],
+        "when_to_consult_doctor": ["chronic constipation"],
+        "herb_drug_interactions": ["Triphala with laxatives"],
+        "modern_correlation": "Constipation"
+      },
+      {
+        "disease_name": "Diarrhea",
+        "category": "Digestive",
+        "description": "Frequent loose stools.",
+        "symptoms": ["loose motion", "dehydration"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Pitta"],
+          "cause": "infection",
+          "samprapti": "Pitta aggravation affects intestines"
+        },
+        "remedies": {
+          "herbal_remedies": ["Bael", "Nutmeg"],
+          "classical_formulations": ["Kutajarishta"],
+          "home_remedies": ["rice water"]
+        },
+        "diet": {
+          "recommended_foods": ["light foods"],
+          "foods_to_avoid": ["spicy"]
+        },
+        "lifestyle": ["rest"],
+        "yoga_pranayama": ["deep breathing"],
+        "precautions": ["hydration"],
+        "contraindications": ["avoid heavy food"],
+        "when_to_consult_doctor": ["severe dehydration"],
+        "herb_drug_interactions": ["Nutmeg high doses unsafe"],
+        "modern_correlation": "Diarrhea"
+      },
+      {
+        "disease_name": "Allergies",
+        "category": "Immune",
+        "description": "Hypersensitive immune response.",
+        "symptoms": ["sneezing", "rash"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Kapha", "Pitta"],
+          "cause": "immune imbalance",
+          "samprapti": "Ama accumulation triggers reaction"
+        },
+        "remedies": {
+          "herbal_remedies": ["Neem", "Turmeric"],
+          "classical_formulations": ["Haridra Khanda"],
+          "home_remedies": ["turmeric milk"]
+        },
+        "diet": {
+          "recommended_foods": ["light food"],
+          "foods_to_avoid": ["allergens"]
+        },
+        "lifestyle": ["clean environment"],
+        "yoga_pranayama": ["Anulom Vilom"],
+        "precautions": ["avoid triggers"],
+        "contraindications": ["avoid allergen"],
+        "when_to_consult_doctor": ["severe reaction"],
+        "herb_drug_interactions": ["turmeric with blood thinners"],
+        "modern_correlation": "Allergic reaction"
+      },
+      {
+        "disease_name": "Fatigue",
+        "category": "General",
+        "description": "Persistent tiredness.",
+        "symptoms": ["low energy"],
+        "ayurveda_perspective": {
+          "dosha_imbalance": ["Vata"],
+          "cause": "stress",
+          "samprapti": "Vata imbalance drains energy"
+        },
+        "remedies": {
+          "herbal_remedies": ["Ashwagandha"],
+          "classical_formulations": ["Chyawanprash"],
+          "home_remedies": ["milk with herbs"]
+        },
+        "diet": {
+          "recommended_foods": ["nutritious food"],
+          "foods_to_avoid": ["junk"]
+        },
+        "lifestyle": ["rest", "sleep"],
+        "yoga_pranayama": ["Yoga Nidra"],
+        "precautions": ["avoid overwork"],
+        "contraindications": ["avoid stress"],
+        "when_to_consult_doctor": ["chronic fatigue"],
+        "herb_drug_interactions": ["Ashwagandha with sedatives"],
+        "modern_correlation": "Fatigue syndrome"
+      }
+    ]
+  }
+
+  
+    {
+      "disease_name": "Diabetes Mellitus",
+      "category": "Chronic",
+      "description": "A metabolic disorder characterized by high blood sugar levels over a prolonged period.",
+      "symptoms": ["frequent urination", "increased thirst", "fatigue", "blurred vision"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "Excessive intake of sweet foods, sedentary lifestyle, weak digestion",
+        "samprapti": "Kapha aggravation leads to impaired metabolism and accumulation of sugar in blood (Madhumeha)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Gudmar", "Neem", "Karela", "Turmeric"],
+        "classical_formulations": ["Nishamalaki Churna", "Chandraprabha Vati"],
+        "home_remedies": ["Karela juice", "Fenugreek seeds soaked overnight"]
+      },
+      "diet": {
+        "recommended_foods": ["whole grains", "bitter vegetables", "green leafy vegetables"],
+        "foods_to_avoid": ["sugar", "refined carbs", "fried foods"]
+      },
+      "lifestyle": ["daily exercise", "weight management"],
+      "yoga_pranayama": ["Surya Namaskar", "Kapalbhati"],
+      "precautions": ["monitor blood sugar regularly"],
+      "contraindications": ["avoid excess sweets"],
+      "when_to_consult_doctor": ["uncontrolled sugar levels", "frequent complications"],
+      "herb_drug_interactions": ["bitter gourd may enhance effect of antidiabetic drugs"],
+      "modern_correlation": "Type 2 Diabetes"
+    },
+    {
+      "disease_name": "Hypertension",
+      "category": "Chronic",
+      "description": "A condition with persistently elevated blood pressure.",
+      "symptoms": ["headache", "dizziness", "shortness of breath"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Vata"],
+        "cause": "stress, improper diet",
+        "samprapti": "Pitta aggravation increases pressure in blood vessels"
+      },
+      "remedies": {
+        "herbal_remedies": ["Arjuna", "Ashwagandha", "Brahmi"],
+        "classical_formulations": ["Sarpagandha Vati"],
+        "home_remedies": ["garlic intake", "warm water with lemon"]
+      },
+      "diet": {
+        "recommended_foods": ["low salt diet", "fruits"],
+        "foods_to_avoid": ["salt", "processed food"]
+      },
+      "lifestyle": ["stress management", "exercise"],
+      "yoga_pranayama": ["Anulom Vilom", "Meditation"],
+      "precautions": ["monitor BP"],
+      "contraindications": ["avoid stress"],
+      "when_to_consult_doctor": ["high BP readings"],
+      "herb_drug_interactions": ["Sarpagandha may interact with antihypertensive drugs"],
+      "modern_correlation": "High blood pressure"
+    },
+    {
+      "disease_name": "Arthritis",
+      "category": "Chronic",
+      "description": "Inflammation of joints causing pain and stiffness.",
+      "symptoms": ["joint pain", "swelling", "stiffness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "aging, dry diet",
+        "samprapti": "Vata accumulates in joints causing pain (Sandhivata)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guggulu", "Ashwagandha", "Shallaki"],
+        "classical_formulations": ["Yograj Guggulu", "Mahayograj Guggulu"],
+        "home_remedies": ["warm oil massage", "turmeric milk"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods", "ghee"],
+        "foods_to_avoid": ["cold food", "dry food"]
+      },
+      "lifestyle": ["regular movement", "avoid cold exposure"],
+      "yoga_pranayama": ["Vrikshasana", "Trikonasana"],
+      "precautions": ["avoid strain"],
+      "contraindications": ["avoid cold weather"],
+      "when_to_consult_doctor": ["severe joint damage"],
+      "herb_drug_interactions": ["Guggulu may interact with lipid-lowering drugs"],
+      "modern_correlation": "Osteoarthritis"
+    },
+    {
+      "disease_name": "Asthma",
+      "category": "Respiratory",
+      "description": "A chronic condition affecting airways causing breathing difficulty.",
+      "symptoms": ["shortness of breath", "wheezing", "cough"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "allergens, cold exposure",
+        "samprapti": "Kapha blocks airways leading to breathlessness (Tamaka Shwasa)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Vasaka", "Tulsi", "Pippali"],
+        "classical_formulations": ["Talisadi Churna", "Sitopaladi Churna"],
+        "home_remedies": ["steam inhalation", "honey with pepper"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods", "dairy"]
+      },
+      "lifestyle": ["avoid allergens"],
+      "yoga_pranayama": ["Bhastrika", "Anulom Vilom"],
+      "precautions": ["avoid dust"],
+      "contraindications": ["avoid cold exposure"],
+      "when_to_consult_doctor": ["severe breathing difficulty"],
+      "herb_drug_interactions": ["Pippali may interact with respiratory drugs"],
+      "modern_correlation": "Bronchial asthma"
+    },
+    {
+      "disease_name": "Hypothyroidism",
+      "category": "Endocrine",
+      "description": "Underactive thyroid gland leading to slow metabolism.",
+      "symptoms": ["weight gain", "fatigue", "cold intolerance"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "low metabolism",
+        "samprapti": "Kapha dominance slows metabolic processes"
+      },
+      "remedies": {
+        "herbal_remedies": ["Kanchanar", "Guggulu"],
+        "classical_formulations": ["Kanchanar Guggulu"],
+        "home_remedies": ["warm water with ginger"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["heavy foods"]
+      },
+      "lifestyle": ["exercise"],
+      "yoga_pranayama": ["Sarvangasana"],
+      "precautions": ["regular monitoring"],
+      "contraindications": ["avoid inactivity"],
+      "when_to_consult_doctor": ["hormone imbalance persists"],
+      "herb_drug_interactions": ["Guggulu may interact with thyroid meds"],
+      "modern_correlation": "Hypothyroidism"
+    },
+    {
+      "disease_name": "Hyperthyroidism",
+      "category": "Endocrine",
+      "description": "Overactive thyroid gland causing high metabolism.",
+      "symptoms": ["weight loss", "anxiety", "palpitations"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "excess heat",
+        "samprapti": "Pitta aggravation increases metabolic rate"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Shatavari"],
+        "classical_formulations": ["Praval Pishti"],
+        "home_remedies": ["cooling drinks"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["stress reduction"],
+      "yoga_pranayama": ["Sheetali"],
+      "precautions": ["avoid heat"],
+      "contraindications": ["avoid stimulants"],
+      "when_to_consult_doctor": ["severe symptoms"],
+      "herb_drug_interactions": ["Brahmi with sedatives"],
+      "modern_correlation": "Hyperthyroidism"
+    },
+    {
+      "disease_name": "Obesity",
+      "category": "Lifestyle",
+      "description": "Excess body fat accumulation affecting health.",
+      "symptoms": ["weight gain", "fatigue"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "overeating, inactivity",
+        "samprapti": "Kapha accumulation leads to fat deposition (Medoroga)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Triphala", "Guggulu"],
+        "classical_formulations": ["Medohar Guggulu"],
+        "home_remedies": ["honey with warm water"]
+      },
+      "diet": {
+        "recommended_foods": ["low calorie foods"],
+        "foods_to_avoid": ["fried foods"]
+      },
+      "lifestyle": ["exercise", "active lifestyle"],
+      "yoga_pranayama": ["Surya Namaskar"],
+      "precautions": ["control diet"],
+      "contraindications": ["avoid overeating"],
+      "when_to_consult_doctor": ["severe obesity"],
+      "herb_drug_interactions": ["Guggulu with lipid meds"],
+      "modern_correlation": "Obesity"
+    },
+    {
+      "disease_name": "Anemia",
+      "category": "Blood",
+      "description": "Low hemoglobin levels causing weakness.",
+      "symptoms": ["fatigue", "pale skin"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "nutritional deficiency",
+        "samprapti": "Rakta dhatu deficiency"
+      },
+      "remedies": {
+        "herbal_remedies": ["Punarnava", "Amla"],
+        "classical_formulations": ["Punarnavadi Mandur"],
+        "home_remedies": ["beetroot juice"]
+      },
+      "diet": {
+        "recommended_foods": ["iron rich foods"],
+        "foods_to_avoid": ["junk"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["deep breathing"],
+      "precautions": ["balanced diet"],
+      "contraindications": ["avoid poor diet"],
+      "when_to_consult_doctor": ["severe anemia"],
+      "herb_drug_interactions": ["iron supplements interaction"],
+      "modern_correlation": "Anemia"
+    },
+    {
+      "disease_name": "Insomnia",
+      "category": "Mental Health",
+      "description": "Difficulty in falling or staying asleep.",
+      "symptoms": ["poor sleep", "fatigue"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "stress",
+        "samprapti": "Vata disturbance affects mind"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Brahmi"],
+        "classical_formulations": ["Saraswatarishta"],
+        "home_remedies": ["warm milk"]
+      },
+      "diet": {
+        "recommended_foods": ["light dinner"],
+        "foods_to_avoid": ["caffeine"]
+      },
+      "lifestyle": ["sleep routine"],
+      "yoga_pranayama": ["Yoga Nidra"],
+      "precautions": ["avoid screen time"],
+      "contraindications": ["avoid stimulants"],
+      "when_to_consult_doctor": ["chronic insomnia"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Sleep disorder"
+    },
+    {
+      "disease_name": "Anxiety",
+      "category": "Mental Health",
+      "description": "Excessive worry or fear affecting daily life.",
+      "symptoms": ["restlessness", "palpitations"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "stress",
+        "samprapti": "Vata imbalance affects nervous system"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Ashwagandha"],
+        "classical_formulations": ["Manasamitra Vatakam"],
+        "home_remedies": ["herbal tea"]
+      },
+      "diet": {
+        "recommended_foods": ["warm nourishing foods"],
+        "foods_to_avoid": ["caffeine"]
+      },
+      "lifestyle": ["meditation"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["stress management"],
+      "contraindications": ["avoid stimulants"],
+      "when_to_consult_doctor": ["severe anxiety"],
+      "herb_drug_interactions": ["Brahmi with sedatives"],
+      "modern_correlation": "Anxiety disorder"
+    }
+  ]
+  [
+    {
+      "disease_name": "Depression",
+      "category": "Mental Health",
+      "description": "A mood disorder causing persistent sadness and loss of interest.",
+      "symptoms": ["low mood", "loss of interest", "fatigue", "sleep disturbances"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "emotional stress, imbalance in mental doshas",
+        "samprapti": "Disturbance in Manovaha srotas leading to mental dullness"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Brahmi", "Shankhpushpi"],
+        "classical_formulations": ["Manasamitra Vatakam", "Saraswatarishta"],
+        "home_remedies": ["warm herbal teas", "sun exposure"]
+      },
+      "diet": {
+        "recommended_foods": ["fresh fruits", "ghee", "nuts"],
+        "foods_to_avoid": ["processed foods", "alcohol"]
+      },
+      "lifestyle": ["regular routine", "social interaction"],
+      "yoga_pranayama": ["Meditation", "Anulom Vilom"],
+      "precautions": ["avoid isolation"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["persistent sadness", "suicidal thoughts"],
+      "herb_drug_interactions": ["Ashwagandha may interact with antidepressants"],
+      "modern_correlation": "Major depressive disorder"
+    },
+    {
+      "disease_name": "Migraine",
+      "category": "Neurological",
+      "description": "A neurological condition characterized by intense headaches.",
+      "symptoms": ["throbbing headache", "nausea", "sensitivity to light"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Vata"],
+        "cause": "stress, irregular meals",
+        "samprapti": "Pitta aggravation affects head region causing pain"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Shankhpushpi"],
+        "classical_formulations": ["Pathyadi Kwath"],
+        "home_remedies": ["cold compress", "ghee intake"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy food", "caffeine"]
+      },
+      "lifestyle": ["regular sleep"],
+      "yoga_pranayama": ["Shavasana"],
+      "precautions": ["avoid triggers"],
+      "contraindications": ["avoid fasting"],
+      "when_to_consult_doctor": ["frequent migraines"],
+      "herb_drug_interactions": ["Brahmi with sedatives"],
+      "modern_correlation": "Migraine headache"
+    },
+    {
+      "disease_name": "PCOS (Polycystic Ovary Syndrome)",
+      "category": "Women Health",
+      "description": "A hormonal disorder causing enlarged ovaries with cysts.",
+      "symptoms": ["irregular periods", "weight gain", "acne"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "hormonal imbalance, sedentary lifestyle",
+        "samprapti": "Kapha accumulation blocks reproductive channels"
+      },
+      "remedies": {
+        "herbal_remedies": ["Shatavari", "Ashoka", "Lodhra"],
+        "classical_formulations": ["Kanchanar Guggulu", "Ashokarishta"],
+        "home_remedies": ["cinnamon water", "fenugreek seeds"]
+      },
+      "diet": {
+        "recommended_foods": ["fiber-rich foods", "vegetables"],
+        "foods_to_avoid": ["sugar", "processed foods"]
+      },
+      "lifestyle": ["exercise", "weight management"],
+      "yoga_pranayama": ["Baddha Konasana", "Surya Namaskar"],
+      "precautions": ["maintain healthy weight"],
+      "contraindications": ["avoid sedentary lifestyle"],
+      "when_to_consult_doctor": ["irregular cycles persist"],
+      "herb_drug_interactions": ["Guggulu may interact with hormonal medications"],
+      "modern_correlation": "PCOS"
+    },
+    {
+      "disease_name": "Menstrual Cramps",
+      "category": "Women Health",
+      "description": "Painful menstruation affecting lower abdomen.",
+      "symptoms": ["lower abdominal pain", "back pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "obstructed flow",
+        "samprapti": "Vata causes spasmodic pain"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashoka", "Ginger"],
+        "classical_formulations": ["Dashmoolarishta"],
+        "home_remedies": ["hot water bag", "ginger tea"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["Bhujangasana"],
+      "precautions": ["avoid stress"],
+      "contraindications": ["avoid cold exposure"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Ginger with blood thinners"],
+      "modern_correlation": "Dysmenorrhea"
+    },
+    {
+      "disease_name": "Menopause Symptoms",
+      "category": "Women Health",
+      "description": "Natural decline in reproductive hormones causing symptoms.",
+      "symptoms": ["hot flashes", "mood swings", "sleep issues"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "aging",
+        "samprapti": "Decline in hormones affects dosha balance"
+      },
+      "remedies": {
+        "herbal_remedies": ["Shatavari", "Ashwagandha"],
+        "classical_formulations": ["Shatavari Kalpa"],
+        "home_remedies": ["cooling drinks"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["stress management"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["balanced lifestyle"],
+      "contraindications": ["avoid heat exposure"],
+      "when_to_consult_doctor": ["severe symptoms"],
+      "herb_drug_interactions": ["Shatavari with estrogen therapy"],
+      "modern_correlation": "Menopause"
+    },
+    {
+      "disease_name": "Urinary Tract Infection (UTI)",
+      "category": "Urinary",
+      "description": "Infection in urinary system causing discomfort.",
+      "symptoms": ["burning urination", "frequent urge", "pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "infection, heat",
+        "samprapti": "Pitta aggravation causes inflammation in urinary tract"
+      },
+      "remedies": {
+        "herbal_remedies": ["Gokshura", "Coriander"],
+        "classical_formulations": ["Chandraprabha Vati"],
+        "home_remedies": ["coconut water", "barley water"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling fluids"],
+        "foods_to_avoid": ["spicy food"]
+      },
+      "lifestyle": ["hydration"],
+      "yoga_pranayama": ["deep breathing"],
+      "precautions": ["maintain hygiene"],
+      "contraindications": ["avoid dehydration"],
+      "when_to_consult_doctor": ["persistent infection"],
+      "herb_drug_interactions": ["Gokshura with diuretics"],
+      "modern_correlation": "UTI"
+    },
+    {
+      "disease_name": "Kidney Stones",
+      "category": "Urinary",
+      "description": "Hard mineral deposits in kidneys.",
+      "symptoms": ["severe pain", "blood in urine"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "dehydration",
+        "samprapti": "Crystallization due to dosha imbalance"
+      },
+      "remedies": {
+        "herbal_remedies": ["Pashanbheda", "Gokshura"],
+        "classical_formulations": ["Varunadi Kwath"],
+        "home_remedies": ["lemon water"]
+      },
+      "diet": {
+        "recommended_foods": ["hydrating foods"],
+        "foods_to_avoid": ["oxalate-rich foods"]
+      },
+      "lifestyle": ["drink water"],
+      "yoga_pranayama": ["light yoga"],
+      "precautions": ["hydration"],
+      "contraindications": ["avoid dehydration"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["diuretics interaction"],
+      "modern_correlation": "Renal calculi"
+    },
+    {
+      "disease_name": "Liver Disorders",
+      "category": "Digestive",
+      "description": "Conditions affecting liver function.",
+      "symptoms": ["fatigue", "jaundice"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "toxins, alcohol",
+        "samprapti": "Pitta aggravation damages liver"
+      },
+      "remedies": {
+        "herbal_remedies": ["Kutki", "Bhumyamalaki"],
+        "classical_formulations": ["Arogyavardhini Vati"],
+        "home_remedies": ["aloe vera juice"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["alcohol"]
+      },
+      "lifestyle": ["detox practices"],
+      "yoga_pranayama": ["Kapalbhati"],
+      "precautions": ["avoid toxins"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["severe liver damage"],
+      "herb_drug_interactions": ["Kutki with liver meds"],
+      "modern_correlation": "Liver disease"
+    },
+    {
+      "disease_name": "Hemorrhoids (Piles)",
+      "category": "Digestive",
+      "description": "Swollen veins in rectum causing discomfort.",
+      "symptoms": ["pain", "bleeding"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "constipation",
+        "samprapti": "Pressure in rectal veins"
+      },
+      "remedies": {
+        "herbal_remedies": ["Triphala", "Neem"],
+        "classical_formulations": ["Arshoghni Vati"],
+        "home_remedies": ["warm sitz bath"]
+      },
+      "diet": {
+        "recommended_foods": ["fiber-rich foods"],
+        "foods_to_avoid": ["spicy food"]
+      },
+      "lifestyle": ["avoid straining"],
+      "yoga_pranayama": ["Malasana"],
+      "precautions": ["hydration"],
+      "contraindications": ["avoid constipation"],
+      "when_to_consult_doctor": ["heavy bleeding"],
+      "herb_drug_interactions": ["Triphala with laxatives"],
+      "modern_correlation": "Hemorrhoids"
+    },
+    {
+      "disease_name": "Skin Acne",
+      "category": "Skin",
+      "description": "Inflammatory skin condition causing pimples.",
+      "symptoms": ["pimples", "oily skin"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "hormonal imbalance, toxins",
+        "samprapti": "Pitta causes inflammation, Kapha causes blockage"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Turmeric", "Manjistha"],
+        "classical_formulations": ["Khadirarishta"],
+        "home_remedies": ["neem paste", "turmeric application"]
+      },
+      "diet": {
+        "recommended_foods": ["fresh fruits"],
+        "foods_to_avoid": ["oily foods"]
+      },
+      "lifestyle": ["skin hygiene"],
+      "yoga_pranayama": ["Pranayama"],
+      "precautions": ["avoid oily cosmetics"],
+      "contraindications": ["avoid junk food"],
+      "when_to_consult_doctor": ["severe acne"],
+      "herb_drug_interactions": ["Neem with diabetes meds"],
+      "modern_correlation": "Acne vulgaris"
+    }
+  ]
+  [
+    {
+      "disease_name": "Eczema",
+      "category": "Skin",
+      "description": "A chronic inflammatory skin condition causing itching and redness.",
+      "symptoms": ["itching", "red patches", "dry skin", "blisters"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "toxins in blood, improper diet",
+        "samprapti": "Vitiated Pitta and Kapha affect skin tissues causing inflammation"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Manjistha", "Turmeric"],
+        "classical_formulations": ["Khadirarishta", "Mahamanjisthadi Kwath"],
+        "home_remedies": ["neem oil application", "turmeric paste"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods", "fresh vegetables"],
+        "foods_to_avoid": ["spicy foods", "processed foods"]
+      },
+      "lifestyle": ["maintain skin hygiene", "avoid allergens"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["avoid scratching"],
+      "contraindications": ["avoid hot environments"],
+      "when_to_consult_doctor": ["severe inflammation", "infection"],
+      "herb_drug_interactions": ["Neem may interact with antidiabetic drugs"],
+      "modern_correlation": "Atopic dermatitis"
+    },
+    {
+      "disease_name": "Psoriasis",
+      "category": "Skin",
+      "description": "An autoimmune skin disease causing red scaly patches.",
+      "symptoms": ["red patches", "scaling", "itching"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "autoimmune imbalance, toxins",
+        "samprapti": "Vata and Kapha imbalance leads to dry, scaly skin (Kitibha Kushta)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Khadira", "Bakuchi"],
+        "classical_formulations": ["Khadirarishta", "Arogyavardhini Vati"],
+        "home_remedies": ["aloe vera application", "neem bath"]
+      },
+      "diet": {
+        "recommended_foods": ["light diet"],
+        "foods_to_avoid": ["non-veg", "spicy foods"]
+      },
+      "lifestyle": ["stress management"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["avoid triggers"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["severe flare-ups"],
+      "herb_drug_interactions": ["Bakuchi may increase photosensitivity"],
+      "modern_correlation": "Psoriasis"
+    },
+    {
+      "disease_name": "Hair Loss",
+      "category": "Hair",
+      "description": "Excessive loss of hair from scalp.",
+      "symptoms": ["hair thinning", "hair fall"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Vata"],
+        "cause": "stress, poor nutrition",
+        "samprapti": "Pitta damages hair roots"
+      },
+      "remedies": {
+        "herbal_remedies": ["Bhringraj", "Amla", "Brahmi"],
+        "classical_formulations": ["Bhringraj Taila"],
+        "home_remedies": ["oil massage", "amla juice"]
+      },
+      "diet": {
+        "recommended_foods": ["protein-rich foods"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["stress reduction"],
+      "yoga_pranayama": ["Shirshasana"],
+      "precautions": ["avoid harsh chemicals"],
+      "contraindications": ["avoid excessive heat"],
+      "when_to_consult_doctor": ["sudden severe hair loss"],
+      "herb_drug_interactions": ["Amla with anticoagulants"],
+      "modern_correlation": "Alopecia"
+    },
+    {
+      "disease_name": "Dandruff",
+      "category": "Hair",
+      "description": "Flaky scalp condition.",
+      "symptoms": ["itching", "white flakes"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "dryness or fungal growth",
+        "samprapti": "Vata causes dryness, Kapha causes flakes"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Tea tree oil"],
+        "classical_formulations": ["Nimbadi Taila"],
+        "home_remedies": ["neem water rinse", "oil massage"]
+      },
+      "diet": {
+        "recommended_foods": ["balanced diet"],
+        "foods_to_avoid": ["oily foods"]
+      },
+      "lifestyle": ["scalp hygiene"],
+      "yoga_pranayama": ["Pranayama"],
+      "precautions": ["keep scalp clean"],
+      "contraindications": ["avoid harsh shampoos"],
+      "when_to_consult_doctor": ["severe dandruff"],
+      "herb_drug_interactions": ["Tea tree oil with sensitive skin"],
+      "modern_correlation": "Seborrheic dermatitis"
+    },
+    {
+      "disease_name": "Eye Strain",
+      "category": "Eye",
+      "description": "Discomfort due to prolonged screen exposure.",
+      "symptoms": ["dry eyes", "blurred vision", "headache"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "excess screen time",
+        "samprapti": "Pitta aggravation affects vision"
+      },
+      "remedies": {
+        "herbal_remedies": ["Triphala", "Rose water"],
+        "classical_formulations": ["Triphala Ghrita"],
+        "home_remedies": ["eye wash", "cold compress"]
+      },
+      "diet": {
+        "recommended_foods": ["ghee", "carrots"],
+        "foods_to_avoid": ["spicy food"]
+      },
+      "lifestyle": ["20-20-20 rule"],
+      "yoga_pranayama": ["Trataka"],
+      "precautions": ["limit screen time"],
+      "contraindications": ["avoid strain"],
+      "when_to_consult_doctor": ["persistent vision issues"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Digital eye strain"
+    },
+    {
+      "disease_name": "Conjunctivitis",
+      "category": "Eye",
+      "description": "Inflammation of the eye conjunctiva.",
+      "symptoms": ["redness", "itching", "discharge"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "infection",
+        "samprapti": "Pitta causes inflammation in eyes"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Triphala"],
+        "classical_formulations": ["Triphala Kashayam"],
+        "home_remedies": ["rose water wash"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["eye hygiene"],
+      "yoga_pranayama": ["Palming"],
+      "precautions": ["avoid touching eyes"],
+      "contraindications": ["avoid sharing towels"],
+      "when_to_consult_doctor": ["severe infection"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Pink eye"
+    },
+    {
+      "disease_name": "Sinusitis",
+      "category": "Respiratory",
+      "description": "Inflammation of sinuses causing congestion.",
+      "symptoms": ["headache", "nasal blockage", "facial pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "cold exposure",
+        "samprapti": "Kapha accumulation blocks sinus channels"
+      },
+      "remedies": {
+        "herbal_remedies": ["Tulsi", "Ginger"],
+        "classical_formulations": ["Anu Taila", "Trikatu Churna"],
+        "home_remedies": ["steam inhalation"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["avoid cold"],
+      "yoga_pranayama": ["Jal Neti"],
+      "precautions": ["keep warm"],
+      "contraindications": ["avoid cold drinks"],
+      "when_to_consult_doctor": ["chronic sinusitis"],
+      "herb_drug_interactions": ["ginger with blood thinners"],
+      "modern_correlation": "Sinus infection"
+    },
+    {
+      "disease_name": "Bronchitis",
+      "category": "Respiratory",
+      "description": "Inflammation of bronchial tubes.",
+      "symptoms": ["cough", "mucus", "fatigue"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "infection",
+        "samprapti": "Kapha accumulation in lungs"
+      },
+      "remedies": {
+        "herbal_remedies": ["Vasaka", "Licorice"],
+        "classical_formulations": ["Sitopaladi Churna"],
+        "home_remedies": ["honey with ginger"]
+      },
+      "diet": {
+        "recommended_foods": ["warm fluids"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["Bhastrika"],
+      "precautions": ["avoid smoke"],
+      "contraindications": ["avoid cold exposure"],
+      "when_to_consult_doctor": ["persistent cough"],
+      "herb_drug_interactions": ["licorice with BP meds"],
+      "modern_correlation": "Bronchitis"
+    },
+    {
+      "disease_name": "Pneumonia",
+      "category": "Respiratory",
+      "description": "Infection causing inflammation in air sacs of lungs.",
+      "symptoms": ["fever", "chills", "breathing difficulty"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Pitta"],
+        "cause": "infection",
+        "samprapti": "Kapha accumulation and Pitta inflammation in lungs"
+      },
+      "remedies": {
+        "herbal_remedies": ["Tulsi", "Pippali"],
+        "classical_formulations": ["Talisadi Churna"],
+        "home_remedies": ["herbal decoctions"]
+      },
+      "diet": {
+        "recommended_foods": ["light warm food"],
+        "foods_to_avoid": ["heavy foods"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["deep breathing"],
+      "precautions": ["medical supervision"],
+      "contraindications": ["avoid cold"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Pippali with antibiotics"],
+      "modern_correlation": "Pneumonia"
+    },
+    {
+      "disease_name": "Back Pain",
+      "category": "Musculoskeletal",
+      "description": "Pain in lower or upper back.",
+      "symptoms": ["stiffness", "pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "poor posture",
+        "samprapti": "Vata causes dryness and pain"
+      },
+      "remedies": {
+        "herbal_remedies": ["Dashmoola", "Guggulu"],
+        "classical_formulations": ["Mahayograj Guggulu"],
+        "home_remedies": ["oil massage"]
+      },
+      "diet": {
+        "recommended_foods": ["warm nourishing food"],
+        "foods_to_avoid": ["dry food"]
+      },
+      "lifestyle": ["correct posture"],
+      "yoga_pranayama": ["Bhujangasana", "Cat-Cow"],
+      "precautions": ["avoid heavy lifting"],
+      "contraindications": ["avoid strain"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Guggulu with lipid meds"],
+      "modern_correlation": "Back pain"
+    }
+  ]
+  [
+    {
+      "disease_name": "Gastritis",
+      "category": "Digestive",
+      "description": "Inflammation of the stomach lining causing discomfort and pain.",
+      "symptoms": ["burning stomach pain", "nausea", "vomiting", "bloating"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "excess spicy food, alcohol, stress",
+        "samprapti": "Aggravated Pitta leads to inflammation of gastric mucosa"
+      },
+      "remedies": {
+        "herbal_remedies": ["Amla", "Licorice", "Guduchi"],
+        "classical_formulations": ["Kamadudha Rasa", "Avipattikar Churna"],
+        "home_remedies": ["cold milk", "coriander water"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods", "rice", "ghee"],
+        "foods_to_avoid": ["spicy food", "alcohol", "fried food"]
+      },
+      "lifestyle": ["stress management", "regular meals"],
+      "yoga_pranayama": ["Sheetali", "Sheetkari"],
+      "precautions": ["avoid fasting"],
+      "contraindications": ["avoid hot and spicy foods"],
+      "when_to_consult_doctor": ["persistent vomiting", "blood in vomit"],
+      "herb_drug_interactions": ["Licorice may interact with corticosteroids"],
+      "modern_correlation": "Gastritis"
+    },
+    {
+      "disease_name": "Irritable Bowel Syndrome (IBS)",
+      "category": "Digestive",
+      "description": "A disorder affecting bowel habits with abdominal discomfort.",
+      "symptoms": ["abdominal pain", "bloating", "diarrhea or constipation"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "irregular eating, stress",
+        "samprapti": "Vata imbalance disrupts intestinal movement (Grahani)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Bilva", "Fennel", "Ginger"],
+        "classical_formulations": ["Kutajarishta", "Bilvadi Churna"],
+        "home_remedies": ["buttermilk with cumin", "fennel tea"]
+      },
+      "diet": {
+        "recommended_foods": ["light digestible foods"],
+        "foods_to_avoid": ["junk food", "dairy (if intolerant)"]
+      },
+      "lifestyle": ["regular routine", "stress control"],
+      "yoga_pranayama": ["Pavanamuktasana", "Anulom Vilom"],
+      "precautions": ["avoid irregular eating"],
+      "contraindications": ["avoid processed foods"],
+      "when_to_consult_doctor": ["persistent symptoms"],
+      "herb_drug_interactions": ["Ginger may interact with blood thinners"],
+      "modern_correlation": "IBS"
+    },
+    {
+      "disease_name": "Gallstones",
+      "category": "Digestive",
+      "description": "Formation of stones in the gallbladder.",
+      "symptoms": ["abdominal pain", "nausea", "vomiting"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "fatty diet, sluggish metabolism",
+        "samprapti": "Pitta and Kapha imbalance leads to bile crystallization"
+      },
+      "remedies": {
+        "herbal_remedies": ["Kutki", "Turmeric"],
+        "classical_formulations": ["Arogyavardhini Vati"],
+        "home_remedies": ["lemon juice with warm water"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["fatty foods"]
+      },
+      "lifestyle": ["maintain weight"],
+      "yoga_pranayama": ["Bhujangasana"],
+      "precautions": ["avoid heavy meals"],
+      "contraindications": ["avoid oily foods"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Turmeric may interact with anticoagulants"],
+      "modern_correlation": "Cholelithiasis"
+    },
+    {
+      "disease_name": "Peptic Ulcer",
+      "category": "Digestive",
+      "description": "Sores in the stomach lining or duodenum.",
+      "symptoms": ["burning pain", "indigestion", "nausea"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "excess acid, stress",
+        "samprapti": "Pitta aggravation damages mucosal lining"
+      },
+      "remedies": {
+        "herbal_remedies": ["Licorice", "Shatavari"],
+        "classical_formulations": ["Kamadudha Rasa"],
+        "home_remedies": ["banana", "milk"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling diet"],
+        "foods_to_avoid": ["spicy food", "coffee"]
+      },
+      "lifestyle": ["stress reduction"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["avoid NSAIDs"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["bleeding ulcers"],
+      "herb_drug_interactions": ["Licorice with BP meds"],
+      "modern_correlation": "Peptic ulcer disease"
+    },
+    {
+      "disease_name": "Varicose Veins",
+      "category": "Circulatory",
+      "description": "Swollen, twisted veins visible under the skin.",
+      "symptoms": ["leg pain", "swelling", "visible veins"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "prolonged standing",
+        "samprapti": "Vata causes weakness in veins"
+      },
+      "remedies": {
+        "herbal_remedies": ["Gotu Kola", "Guggulu"],
+        "classical_formulations": ["Kaishore Guggulu"],
+        "home_remedies": ["leg elevation"]
+      },
+      "diet": {
+        "recommended_foods": ["fiber-rich foods"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["avoid long standing"],
+      "yoga_pranayama": ["Viparita Karani"],
+      "precautions": ["use compression stockings"],
+      "contraindications": ["avoid prolonged sitting"],
+      "when_to_consult_doctor": ["severe swelling"],
+      "herb_drug_interactions": ["Guggulu with blood thinners"],
+      "modern_correlation": "Varicose veins"
+    },
+    {
+      "disease_name": "High Cholesterol",
+      "category": "Cardiovascular",
+      "description": "Elevated cholesterol levels in blood.",
+      "symptoms": ["often asymptomatic"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "fatty diet, inactivity",
+        "samprapti": "Kapha accumulation leads to lipid buildup"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guggulu", "Garlic"],
+        "classical_formulations": ["Triphala Guggulu"],
+        "home_remedies": ["garlic consumption"]
+      },
+      "diet": {
+        "recommended_foods": ["fiber-rich foods"],
+        "foods_to_avoid": ["fatty foods"]
+      },
+      "lifestyle": ["exercise"],
+      "yoga_pranayama": ["Surya Namaskar"],
+      "precautions": ["monitor lipid levels"],
+      "contraindications": ["avoid fried food"],
+      "when_to_consult_doctor": ["very high levels"],
+      "herb_drug_interactions": ["Guggulu with statins"],
+      "modern_correlation": "Hyperlipidemia"
+    },
+    {
+      "disease_name": "Heartburn",
+      "category": "Digestive",
+      "description": "Burning sensation in chest due to acid reflux.",
+      "symptoms": ["chest burning", "sour taste"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "acid reflux",
+        "samprapti": "Pitta aggravation causes acid backflow"
+      },
+      "remedies": {
+        "herbal_remedies": ["Amla", "Licorice"],
+        "classical_formulations": ["Avipattikar Churna"],
+        "home_remedies": ["cold milk"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["avoid lying after meals"],
+      "yoga_pranayama": ["Sheetali"],
+      "precautions": ["eat small meals"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["frequent symptoms"],
+      "herb_drug_interactions": ["Licorice with BP meds"],
+      "modern_correlation": "Acid reflux"
+    },
+    {
+      "disease_name": "Vertigo",
+      "category": "Neurological",
+      "description": "A sensation of spinning or dizziness.",
+      "symptoms": ["dizziness", "loss of balance"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "inner ear imbalance",
+        "samprapti": "Vata disturbance affects balance"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Ashwagandha"],
+        "classical_formulations": ["Saraswatarishta"],
+        "home_remedies": ["ginger tea"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["caffeine"]
+      },
+      "lifestyle": ["avoid sudden movements"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["rest"],
+      "contraindications": ["avoid driving during episodes"],
+      "when_to_consult_doctor": ["frequent dizziness"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Vertigo"
+    },
+    {
+      "disease_name": "Epilepsy",
+      "category": "Neurological",
+      "description": "A disorder characterized by recurrent seizures.",
+      "symptoms": ["seizures", "loss of consciousness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "neurological imbalance",
+        "samprapti": "Vata disturbance affects brain function (Apasmara)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Vacha"],
+        "classical_formulations": ["Smritisagar Rasa"],
+        "home_remedies": ["meditation"]
+      },
+      "diet": {
+        "recommended_foods": ["sattvic diet"],
+        "foods_to_avoid": ["alcohol"]
+      },
+      "lifestyle": ["stress management"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["regular medication"],
+      "contraindications": ["avoid sleep deprivation"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Brahmi with anticonvulsants"],
+      "modern_correlation": "Epilepsy"
+    },
+    {
+      "disease_name": "Parkinson’s Disease",
+      "category": "Neurological",
+      "description": "A progressive disorder affecting movement.",
+      "symptoms": ["tremors", "rigidity", "slow movement"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "degeneration of nervous system",
+        "samprapti": "Vata aggravation leads to neuromuscular impairment (Kampavata)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Mucuna Pruriens"],
+        "classical_formulations": ["Kapikacchu Churna"],
+        "home_remedies": ["oil massage"]
+      },
+      "diet": {
+        "recommended_foods": ["nourishing foods"],
+        "foods_to_avoid": ["dry foods"]
+      },
+      "lifestyle": ["regular exercise"],
+      "yoga_pranayama": ["Yoga therapy"],
+      "precautions": ["medical supervision"],
+      "contraindications": ["avoid stress"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Mucuna with dopamine drugs"],
+      "modern_correlation": "Parkinson’s disease"
+    }
+  ]
+  [
+  {
+    "disease_name": "Tuberculosis",
+    "category": "Infectious",
+    "description": "A bacterial infection primarily affecting the lungs.",
+    "symptoms": ["chronic cough", "weight loss", "fever", "night sweats"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Vata", "Pitta"],
+      "cause": "weak immunity, infection",
+      "samprapti": "Dhatu depletion and aggravated Vata lead to tissue wasting (Rajayakshma)"
+    },
+    "remedies": {
+      "herbal_remedies": ["Ashwagandha", "Guduchi", "Pippali"],
+      "classical_formulations": ["Chyawanprash", "Sitopaladi Churna"],
+      "home_remedies": ["milk with turmeric", "nutritive herbal tonics"]
+    },
+    "diet": {
+      "recommended_foods": ["nutrient-rich foods", "milk", "ghee"],
+      "foods_to_avoid": ["junk food", "cold foods"]
+    },
+    "lifestyle": ["adequate rest", "avoid exertion"],
+    "yoga_pranayama": ["gentle breathing exercises"],
+    "precautions": ["strict medical treatment required"],
+    "contraindications": ["avoid untreated progression"],
+    "when_to_consult_doctor": ["immediately required"],
+    "herb_drug_interactions": ["Pippali may interact with anti-TB drugs"],
+    "modern_correlation": "Tuberculosis"
+  },
+  {
+    "disease_name": "Dengue Fever",
+    "category": "Infectious",
+    "description": "A mosquito-borne viral infection causing high fever.",
+    "symptoms": ["high fever", "joint pain", "rash", "low platelets"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Pitta"],
+      "cause": "viral infection",
+      "samprapti": "Pitta aggravation leads to high fever and blood involvement"
+    },
+    "remedies": {
+      "herbal_remedies": ["Guduchi", "Papaya leaf", "Neem"],
+      "classical_formulations": ["Amritarishta"],
+      "home_remedies": ["papaya leaf juice", "coconut water"]
+    },
+    "diet": {
+      "recommended_foods": ["fluids", "light foods"],
+      "foods_to_avoid": ["spicy foods"]
+    },
+    "lifestyle": ["rest", "hydration"],
+    "yoga_pranayama": ["deep breathing"],
+    "precautions": ["monitor platelets"],
+    "contraindications": ["avoid dehydration"],
+    "when_to_consult_doctor": ["always required"],
+    "herb_drug_interactions": ["Papaya leaf may interact with anticoagulants"],
+    "modern_correlation": "Dengue"
+  },
+  {
+    "disease_name": "Malaria",
+    "category": "Infectious",
+    "description": "A parasitic infection transmitted by mosquitoes.",
+    "symptoms": ["fever with chills", "sweating", "headache"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Pitta", "Kapha"],
+      "cause": "parasite infection",
+      "samprapti": "Pitta causes fever cycles, Kapha causes heaviness"
+    },
+    "remedies": {
+      "herbal_remedies": ["Neem", "Guduchi", "Tulsi"],
+      "classical_formulations": ["Sudarshan Churna"],
+      "home_remedies": ["herbal decoctions"]
+    },
+    "diet": {
+      "recommended_foods": ["light foods"],
+      "foods_to_avoid": ["heavy meals"]
+    },
+    "lifestyle": ["rest"],
+    "yoga_pranayama": ["gentle breathing"],
+    "precautions": ["mosquito protection"],
+    "contraindications": ["avoid untreated infection"],
+    "when_to_consult_doctor": ["immediate treatment needed"],
+    "herb_drug_interactions": ["Neem with antidiabetic drugs"],
+    "modern_correlation": "Malaria"
+  },
+  {
+    "disease_name": "Typhoid",
+    "category": "Infectious",
+    "description": "A bacterial infection causing prolonged fever.",
+    "symptoms": ["high fever", "weakness", "abdominal pain"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Pitta"],
+      "cause": "contaminated food/water",
+      "samprapti": "Pitta aggravation affects digestive tract"
+    },
+    "remedies": {
+      "herbal_remedies": ["Guduchi", "Neem"],
+      "classical_formulations": ["Sudarshan Churna"],
+      "home_remedies": ["rice gruel", "boiled water"]
+    },
+    "diet": {
+      "recommended_foods": ["light diet"],
+      "foods_to_avoid": ["spicy foods"]
+    },
+    "lifestyle": ["rest"],
+    "yoga_pranayama": ["gentle breathing"],
+    "precautions": ["safe drinking water"],
+    "contraindications": ["avoid heavy food"],
+    "when_to_consult_doctor": ["always required"],
+    "herb_drug_interactions": ["Neem with antidiabetic meds"],
+    "modern_correlation": "Typhoid fever"
+  },
+  {
+    "disease_name": "COVID-19",
+    "category": "Infectious",
+    "description": "A viral respiratory illness caused by coronavirus.",
+    "symptoms": ["fever", "cough", "loss of taste", "breathing difficulty"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Kapha", "Vata"],
+      "cause": "viral infection",
+      "samprapti": "Kapha blocks respiratory channels, Vata causes breath issues"
+    },
+    "remedies": {
+      "herbal_remedies": ["Tulsi", "Guduchi", "Ashwagandha"],
+      "classical_formulations": ["Ayush Kwath"],
+      "home_remedies": ["steam inhalation", "herbal tea"]
+    },
+    "diet": {
+      "recommended_foods": ["warm fluids"],
+      "foods_to_avoid": ["cold foods"]
+    },
+    "lifestyle": ["isolation", "rest"],
+    "yoga_pranayama": ["Anulom Vilom"],
+    "precautions": ["mask", "hygiene"],
+    "contraindications": ["avoid exposure"],
+    "when_to_consult_doctor": ["breathing difficulty"],
+    "herb_drug_interactions": ["Ashwagandha with sedatives"],
+    "modern_correlation": "COVID-19"
+  },
+  {
+    "disease_name": "Cancer (Supportive Care)",
+    "category": "Severe",
+    "description": "A group of diseases involving abnormal cell growth.",
+    "symptoms": ["weight loss", "fatigue", "lumps"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Tridosha"],
+      "cause": "cellular mutation, toxins",
+      "samprapti": "Imbalance leads to abnormal tissue growth (Arbuda)"
+    },
+    "remedies": {
+      "herbal_remedies": ["Turmeric", "Ashwagandha", "Guduchi"],
+      "classical_formulations": ["Kanchanar Guggulu"],
+      "home_remedies": ["antioxidant-rich diet"]
+    },
+    "diet": {
+      "recommended_foods": ["fresh fruits", "vegetables"],
+      "foods_to_avoid": ["processed foods"]
+    },
+    "lifestyle": ["stress management"],
+    "yoga_pranayama": ["Meditation"],
+    "precautions": ["only supportive, not replacement"],
+    "contraindications": ["avoid delaying treatment"],
+    "when_to_consult_doctor": ["always required"],
+    "herb_drug_interactions": ["Turmeric with chemotherapy drugs"],
+    "modern_correlation": "Cancer"
+  },
+  {
+    "disease_name": "Chronic Kidney Disease",
+    "category": "Severe",
+    "description": "Gradual loss of kidney function.",
+    "symptoms": ["swelling", "fatigue", "urine changes"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Kapha", "Vata"],
+      "cause": "long-term disease",
+      "samprapti": "Kapha blocks channels, Vata degenerates tissues"
+    },
+    "remedies": {
+      "herbal_remedies": ["Punarnava", "Gokshura"],
+      "classical_formulations": ["Punarnavadi Kwath"],
+      "home_remedies": ["barley water"]
+    },
+    "diet": {
+      "recommended_foods": ["low protein diet"],
+      "foods_to_avoid": ["salt"]
+    },
+    "lifestyle": ["monitor fluids"],
+    "yoga_pranayama": ["gentle breathing"],
+    "precautions": ["medical supervision"],
+    "contraindications": ["avoid self-medication"],
+    "when_to_consult_doctor": ["always required"],
+    "herb_drug_interactions": ["Gokshura with diuretics"],
+    "modern_correlation": "CKD"
+  },
+  {
+    "disease_name": "Stroke",
+    "category": "Neurological",
+    "description": "Interruption of blood supply to the brain.",
+    "symptoms": ["weakness", "speech difficulty", "paralysis"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Vata"],
+      "cause": "blocked vessels",
+      "samprapti": "Vata imbalance leads to loss of motor function (Pakshaghata)"
+    },
+    "remedies": {
+      "herbal_remedies": ["Ashwagandha", "Bala"],
+      "classical_formulations": ["Mahayograj Guggulu"],
+      "home_remedies": ["oil massage therapy"]
+    },
+    "diet": {
+      "recommended_foods": ["nourishing foods"],
+      "foods_to_avoid": ["fatty foods"]
+    },
+    "lifestyle": ["rehabilitation therapy"],
+    "yoga_pranayama": ["guided breathing"],
+    "precautions": ["urgent medical care"],
+    "contraindications": ["avoid delay"],
+    "when_to_consult_doctor": ["immediate emergency"],
+    "herb_drug_interactions": ["Guggulu with blood thinners"],
+    "modern_correlation": "Stroke"
+  },
+  {
+    "disease_name": "Alzheimer’s Disease",
+    "category": "Neurological",
+    "description": "Progressive memory loss disorder.",
+    "symptoms": ["memory loss", "confusion"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Vata"],
+      "cause": "degeneration",
+      "samprapti": "Vata imbalance affects brain tissues"
+    },
+    "remedies": {
+      "herbal_remedies": ["Brahmi", "Shankhpushpi"],
+      "classical_formulations": ["Brahmi Ghrita"],
+      "home_remedies": ["mental exercises"]
+    },
+    "diet": {
+      "recommended_foods": ["brain nourishing foods"],
+      "foods_to_avoid": ["junk food"]
+    },
+    "lifestyle": ["mental stimulation"],
+    "yoga_pranayama": ["Meditation"],
+    "precautions": ["early intervention"],
+    "contraindications": ["avoid isolation"],
+    "when_to_consult_doctor": ["progressive symptoms"],
+    "herb_drug_interactions": ["Brahmi with sedatives"],
+    "modern_correlation": "Alzheimer’s disease"
+  },
+  {
+    "disease_name": "Infertility",
+    "category": "Reproductive",
+    "description": "Inability to conceive after prolonged attempts.",
+    "symptoms": ["failure to conceive"],
+    "ayurveda_perspective": {
+      "dosha_imbalance": ["Vata", "Kapha"],
+      "cause": "hormonal imbalance, stress",
+      "samprapti": "Dosha imbalance affects reproductive tissues"
+    },
+    "remedies": {
+      "herbal_remedies": ["Shatavari", "Ashwagandha"],
+      "classical_formulations": ["Phala Ghrita"],
+      "home_remedies": ["milk with herbs"]
+    },
+    "diet": {
+      "recommended_foods": ["nutritious foods"],
+      "foods_to_avoid": ["junk food"]
+    },
+    "lifestyle": ["stress reduction"],
+    "yoga_pranayama": ["Baddha Konasana"],
+    "precautions": ["healthy lifestyle"],
+    "contraindications": ["avoid stress"],
+    "when_to_consult_doctor": ["prolonged infertility"],
+    "herb_drug_interactions": ["Shatavari with hormonal therapy"],
+    "modern_correlation": "Infertility"
+  }
+]
+[
+    {
+      "disease_name": "Rheumatoid Arthritis",
+      "category": "Autoimmune",
+      "description": "A chronic inflammatory autoimmune disorder affecting joints.",
+      "symptoms": ["joint pain", "swelling", "morning stiffness", "fatigue"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "Ama accumulation, weak digestion",
+        "samprapti": "Ama combines with Vata and deposits in joints causing inflammation (Amavata)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guggulu", "Shunthi", "Guduchi"],
+        "classical_formulations": ["Simhanada Guggulu", "Mahayograj Guggulu"],
+        "home_remedies": ["dry ginger decoction", "castor oil intake (under guidance)"]
+      },
+      "diet": {
+        "recommended_foods": ["warm, light food"],
+        "foods_to_avoid": ["cold food", "curd", "heavy meals"]
+      },
+      "lifestyle": ["avoid cold exposure", "gentle exercise"],
+      "yoga_pranayama": ["Vrikshasana", "Anulom Vilom"],
+      "precautions": ["avoid Ama-forming foods"],
+      "contraindications": ["avoid cold and damp conditions"],
+      "when_to_consult_doctor": ["severe inflammation"],
+      "herb_drug_interactions": ["Guggulu with anti-inflammatory drugs"],
+      "modern_correlation": "Rheumatoid arthritis"
+    },
+    {
+      "disease_name": "Gout",
+      "category": "Metabolic",
+      "description": "A form of arthritis caused by uric acid crystal deposition.",
+      "symptoms": ["severe joint pain", "redness", "swelling"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "improper metabolism",
+        "samprapti": "Vata carries vitiated Rakta leading to joint inflammation (Vatarakta)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guduchi", "Neem", "Triphala"],
+        "classical_formulations": ["Kaishore Guggulu"],
+        "home_remedies": ["cherry juice", "hydration"]
+      },
+      "diet": {
+        "recommended_foods": ["alkaline foods", "fruits"],
+        "foods_to_avoid": ["red meat", "alcohol"]
+      },
+      "lifestyle": ["regular hydration"],
+      "yoga_pranayama": ["gentle stretching"],
+      "precautions": ["monitor uric acid"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["frequent attacks"],
+      "herb_drug_interactions": ["Guduchi with immunosuppressants"],
+      "modern_correlation": "Gout"
+    },
+    {
+      "disease_name": "Osteoporosis",
+      "category": "Bone",
+      "description": "A condition where bones become weak and brittle.",
+      "symptoms": ["bone pain", "fractures", "loss of height"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "aging, nutritional deficiency",
+        "samprapti": "Vata aggravation leads to bone tissue depletion (Asthi Kshaya)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Arjuna", "Shatavari"],
+        "classical_formulations": ["Lakshadi Guggulu"],
+        "home_remedies": ["milk with sesame seeds"]
+      },
+      "diet": {
+        "recommended_foods": ["calcium-rich foods", "milk"],
+        "foods_to_avoid": ["carbonated drinks"]
+      },
+      "lifestyle": ["weight-bearing exercise"],
+      "yoga_pranayama": ["Vrikshasana"],
+      "precautions": ["prevent falls"],
+      "contraindications": ["avoid excessive exertion"],
+      "when_to_consult_doctor": ["fractures occur"],
+      "herb_drug_interactions": ["Calcium supplements interaction"],
+      "modern_correlation": "Osteoporosis"
+    },
+    {
+      "disease_name": "Spondylosis",
+      "category": "Musculoskeletal",
+      "description": "Degeneration of spinal discs causing pain.",
+      "symptoms": ["neck pain", "stiffness", "radiating pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "aging, poor posture",
+        "samprapti": "Vata causes degeneration of spinal tissues"
+      },
+      "remedies": {
+        "herbal_remedies": ["Dashmoola", "Guggulu"],
+        "classical_formulations": ["Yograj Guggulu"],
+        "home_remedies": ["oil massage", "heat therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["dry foods"]
+      },
+      "lifestyle": ["posture correction"],
+      "yoga_pranayama": ["Bhujangasana"],
+      "precautions": ["avoid strain"],
+      "contraindications": ["avoid heavy lifting"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Guggulu with NSAIDs"],
+      "modern_correlation": "Cervical/lumbar spondylosis"
+    },
+    {
+      "disease_name": "Frozen Shoulder",
+      "category": "Musculoskeletal",
+      "description": "Stiffness and pain in shoulder joint.",
+      "symptoms": ["restricted movement", "pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "immobility",
+        "samprapti": "Vata causes stiffness (Avabahuka)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Nirgundi", "Dashmoola"],
+        "classical_formulations": ["Mahanarayana Taila"],
+        "home_remedies": ["oil massage", "heat therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["warm nourishing food"],
+        "foods_to_avoid": ["cold food"]
+      },
+      "lifestyle": ["physiotherapy"],
+      "yoga_pranayama": ["shoulder exercises"],
+      "precautions": ["regular movement"],
+      "contraindications": ["avoid immobility"],
+      "when_to_consult_doctor": ["severe restriction"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Adhesive capsulitis"
+    },
+    {
+      "disease_name": "Sciatica",
+      "category": "Neurological",
+      "description": "Pain radiating along the sciatic nerve.",
+      "symptoms": ["leg pain", "numbness", "tingling"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "nerve compression",
+        "samprapti": "Vata aggravation affects nerve pathways (Gridhrasi)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Eranda", "Dashmoola"],
+        "classical_formulations": ["Yograj Guggulu"],
+        "home_remedies": ["oil massage", "heat therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["dry foods"]
+      },
+      "lifestyle": ["avoid prolonged sitting"],
+      "yoga_pranayama": ["Pavanamuktasana"],
+      "precautions": ["correct posture"],
+      "contraindications": ["avoid heavy lifting"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["castor oil with laxatives"],
+      "modern_correlation": "Sciatica"
+    },
+    {
+      "disease_name": "Multiple Sclerosis (Supportive)",
+      "category": "Neurological",
+      "description": "An autoimmune disease affecting the central nervous system.",
+      "symptoms": ["weakness", "vision problems", "coordination issues"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "autoimmune degeneration",
+        "samprapti": "Vata affects nerve conduction"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Bala"],
+        "classical_formulations": ["Balarishta"],
+        "home_remedies": ["nutritive diet"]
+      },
+      "diet": {
+        "recommended_foods": ["nourishing foods"],
+        "foods_to_avoid": ["processed foods"]
+      },
+      "lifestyle": ["stress reduction"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["medical supervision"],
+      "contraindications": ["avoid overexertion"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Ashwagandha with immunosuppressants"],
+      "modern_correlation": "Multiple sclerosis"
+    },
+    {
+      "disease_name": "Chronic Fatigue Syndrome",
+      "category": "General",
+      "description": "Persistent fatigue not relieved by rest.",
+      "symptoms": ["extreme tiredness", "poor concentration"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "stress, overwork",
+        "samprapti": "Vata imbalance depletes energy"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Shatavari"],
+        "classical_formulations": ["Chyawanprash"],
+        "home_remedies": ["milk with herbs"]
+      },
+      "diet": {
+        "recommended_foods": ["nutritious foods"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["adequate rest"],
+      "yoga_pranayama": ["Yoga Nidra"],
+      "precautions": ["avoid overwork"],
+      "contraindications": ["avoid stress"],
+      "when_to_consult_doctor": ["persistent fatigue"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "CFS"
+    },
+    {
+      "disease_name": "Loss of Appetite",
+      "category": "Digestive",
+      "description": "Reduced desire to eat food.",
+      "symptoms": ["low hunger", "weakness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "weak digestion",
+        "samprapti": "Agni imbalance reduces appetite"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ginger", "Black pepper"],
+        "classical_formulations": ["Hingvastak Churna"],
+        "home_remedies": ["ginger with salt"]
+      },
+      "diet": {
+        "recommended_foods": ["light food"],
+        "foods_to_avoid": ["heavy food"]
+      },
+      "lifestyle": ["regular meals"],
+      "yoga_pranayama": ["Pavanamuktasana"],
+      "precautions": ["avoid overeating"],
+      "contraindications": ["avoid junk food"],
+      "when_to_consult_doctor": ["persistent loss"],
+      "herb_drug_interactions": ["ginger with blood thinners"],
+      "modern_correlation": "Anorexia (non-psychiatric)"
+    },
+    {
+      "disease_name": "Motion Sickness",
+      "category": "Neurological",
+      "description": "Nausea caused by motion during travel.",
+      "symptoms": ["nausea", "vomiting", "dizziness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "movement imbalance",
+        "samprapti": "Vata disturbance affects inner ear balance"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ginger", "Peppermint"],
+        "classical_formulations": ["Eladi Vati"],
+        "home_remedies": ["ginger tea"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["heavy meals"]
+      },
+      "lifestyle": ["avoid reading while traveling"],
+      "yoga_pranayama": ["deep breathing"],
+      "precautions": ["sit facing forward"],
+      "contraindications": ["avoid heavy food before travel"],
+      "when_to_consult_doctor": ["severe symptoms"],
+      "herb_drug_interactions": ["ginger with anticoagulants"],
+      "modern_correlation": "Motion sickness"
+    }
+  ]
+  [
+    {
+      "disease_name": "GERD (Gastroesophageal Reflux Disease)",
+      "category": "Digestive",
+      "description": "Chronic condition where stomach acid flows back into the esophagus.",
+      "symptoms": ["heartburn", "acid regurgitation", "chest discomfort"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Vata"],
+        "cause": "improper diet, stress",
+        "samprapti": "Aggravated Pitta with Vata causes upward movement of acid (Urdhwaga Amlapitta)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Amla", "Licorice", "Shatavari"],
+        "classical_formulations": ["Avipattikar Churna", "Kamadudha Rasa"],
+        "home_remedies": ["cold milk", "coconut water"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods", "rice", "ghee"],
+        "foods_to_avoid": ["spicy food", "coffee", "alcohol"]
+      },
+      "lifestyle": ["avoid lying down after meals", "eat small meals"],
+      "yoga_pranayama": ["Sheetali", "Anulom Vilom"],
+      "precautions": ["avoid overeating"],
+      "contraindications": ["avoid late-night meals"],
+      "when_to_consult_doctor": ["chronic symptoms"],
+      "herb_drug_interactions": ["Licorice with antihypertensive drugs"],
+      "modern_correlation": "GERD"
+    },
+    {
+      "disease_name": "Food Poisoning",
+      "category": "Digestive",
+      "description": "Illness caused by consuming contaminated food.",
+      "symptoms": ["vomiting", "diarrhea", "abdominal cramps"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "contaminated food",
+        "samprapti": "Ama formation leading to digestive disturbance"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ginger", "Coriander", "Mint"],
+        "classical_formulations": ["Kutajarishta"],
+        "home_remedies": ["ORS", "ginger tea"]
+      },
+      "diet": {
+        "recommended_foods": ["light diet", "rice gruel"],
+        "foods_to_avoid": ["heavy food"]
+      },
+      "lifestyle": ["rest", "hydration"],
+      "yoga_pranayama": ["deep breathing"],
+      "precautions": ["safe food practices"],
+      "contraindications": ["avoid dehydration"],
+      "when_to_consult_doctor": ["severe dehydration"],
+      "herb_drug_interactions": ["Ginger with blood thinners"],
+      "modern_correlation": "Foodborne illness"
+    },
+    {
+      "disease_name": "Dehydration",
+      "category": "General",
+      "description": "Loss of body fluids affecting normal function.",
+      "symptoms": ["thirst", "dry mouth", "weakness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "fluid loss",
+        "samprapti": "Vata dryness and Pitta heat increase fluid depletion"
+      },
+      "remedies": {
+        "herbal_remedies": ["Coriander", "Fennel"],
+        "classical_formulations": ["Shadanga Paniya"],
+        "home_remedies": ["ORS", "coconut water"]
+      },
+      "diet": {
+        "recommended_foods": ["fluid-rich foods"],
+        "foods_to_avoid": ["salty foods"]
+      },
+      "lifestyle": ["stay hydrated"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["drink fluids regularly"],
+      "contraindications": ["avoid excessive heat"],
+      "when_to_consult_doctor": ["severe dehydration"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Dehydration"
+    },
+    {
+      "disease_name": "Heat Stroke",
+      "category": "Environmental",
+      "description": "A serious condition caused by excessive heat exposure.",
+      "symptoms": ["high body temperature", "confusion", "dizziness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "excess heat exposure",
+        "samprapti": "Pitta aggravation leads to overheating"
+      },
+      "remedies": {
+        "herbal_remedies": ["Amla", "Sandalwood"],
+        "classical_formulations": ["Praval Pishti"],
+        "home_remedies": ["buttermilk", "cool water"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["avoid sun exposure"],
+      "yoga_pranayama": ["Sheetali"],
+      "precautions": ["stay cool"],
+      "contraindications": ["avoid heat"],
+      "when_to_consult_doctor": ["emergency"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Heat stroke"
+    },
+    {
+      "disease_name": "Sunburn",
+      "category": "Skin",
+      "description": "Skin damage caused by excessive sun exposure.",
+      "symptoms": ["redness", "pain", "blisters"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "UV exposure",
+        "samprapti": "Pitta causes skin inflammation"
+      },
+      "remedies": {
+        "herbal_remedies": ["Aloe vera", "Sandalwood"],
+        "classical_formulations": ["Chandanadi Taila"],
+        "home_remedies": ["aloe vera gel"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy food"]
+      },
+      "lifestyle": ["avoid sun"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["use protection"],
+      "contraindications": ["avoid sun exposure"],
+      "when_to_consult_doctor": ["severe burns"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Sunburn"
+    },
+    {
+      "disease_name": "Hypoglycemia",
+      "category": "Endocrine",
+      "description": "Low blood sugar levels causing weakness.",
+      "symptoms": ["dizziness", "sweating", "confusion"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "low glucose",
+        "samprapti": "Vata imbalance leads to energy depletion"
+      },
+      "remedies": {
+        "herbal_remedies": ["Licorice", "Ashwagandha"],
+        "classical_formulations": ["Chyawanprash"],
+        "home_remedies": ["sugar intake immediately"]
+      },
+      "diet": {
+        "recommended_foods": ["frequent small meals"],
+        "foods_to_avoid": ["skipping meals"]
+      },
+      "lifestyle": ["regular eating"],
+      "yoga_pranayama": ["gentle breathing"],
+      "precautions": ["monitor sugar levels"],
+      "contraindications": ["avoid fasting"],
+      "when_to_consult_doctor": ["frequent episodes"],
+      "herb_drug_interactions": ["Licorice with insulin"],
+      "modern_correlation": "Hypoglycemia"
+    },
+    {
+      "disease_name": "Hyperacidity",
+      "category": "Digestive",
+      "description": "Excess acid production in stomach.",
+      "symptoms": ["burning sensation", "sour belching"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "spicy diet",
+        "samprapti": "Pitta aggravation increases acid"
+      },
+      "remedies": {
+        "herbal_remedies": ["Amla", "Fennel"],
+        "classical_formulations": ["Avipattikar Churna"],
+        "home_remedies": ["fennel water"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["avoid stress"],
+      "yoga_pranayama": ["Sheetali"],
+      "precautions": ["avoid overeating"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["persistent symptoms"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Hyperacidity"
+    },
+    {
+      "disease_name": "Nausea",
+      "category": "General",
+      "description": "Sensation of unease and urge to vomit.",
+      "symptoms": ["queasiness", "vomiting"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Pitta"],
+        "cause": "digestive disturbance",
+        "samprapti": "Kapha and Pitta disturb stomach function"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ginger", "Mint"],
+        "classical_formulations": ["Eladi Vati"],
+        "home_remedies": ["ginger tea"]
+      },
+      "diet": {
+        "recommended_foods": ["light food"],
+        "foods_to_avoid": ["heavy food"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["deep breathing"],
+      "precautions": ["avoid triggers"],
+      "contraindications": ["avoid oily food"],
+      "when_to_consult_doctor": ["persistent vomiting"],
+      "herb_drug_interactions": ["ginger with anticoagulants"],
+      "modern_correlation": "Nausea"
+    },
+    {
+      "disease_name": "Vomiting",
+      "category": "General",
+      "description": "Forceful expulsion of stomach contents.",
+      "symptoms": ["vomiting", "dehydration"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "infection, toxins",
+        "samprapti": "Pitta aggravation causes upward movement"
+      },
+      "remedies": {
+        "herbal_remedies": ["Coriander", "Cardamom"],
+        "classical_formulations": ["Sutshekhar Rasa"],
+        "home_remedies": ["coriander water"]
+      },
+      "diet": {
+        "recommended_foods": ["liquids"],
+        "foods_to_avoid": ["solid food"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["hydration"],
+      "contraindications": ["avoid dehydration"],
+      "when_to_consult_doctor": ["severe vomiting"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Vomiting"
+    },
+    {
+      "disease_name": "Hiccups",
+      "category": "General",
+      "description": "Involuntary contractions of diaphragm.",
+      "symptoms": ["hiccups"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "irritation",
+        "samprapti": "Vata disturbance causes spasms (Hikka)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ginger", "Cardamom"],
+        "classical_formulations": ["Eladi Vati"],
+        "home_remedies": ["holding breath", "drinking water"]
+      },
+      "diet": {
+        "recommended_foods": ["light food"],
+        "foods_to_avoid": ["carbonated drinks"]
+      },
+      "lifestyle": ["slow eating"],
+      "yoga_pranayama": ["controlled breathing"],
+      "precautions": ["avoid overeating"],
+      "contraindications": ["avoid aerated drinks"],
+      "when_to_consult_doctor": ["persistent hiccups"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Hiccups"
+    }
+  ]
+  [
+    {
+      "disease_name": "Tonsillitis",
+      "category": "Respiratory",
+      "description": "Inflammation of the tonsils due to infection.",
+      "symptoms": ["sore throat", "difficulty swallowing", "fever", "swollen tonsils"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Pitta"],
+        "cause": "infection, cold exposure",
+        "samprapti": "Kapha accumulation and Pitta inflammation affect throat region"
+      },
+      "remedies": {
+        "herbal_remedies": ["Turmeric", "Licorice", "Tulsi"],
+        "classical_formulations": ["Talisadi Churna", "Sitopaladi Churna"],
+        "home_remedies": ["warm salt water gargle", "turmeric milk"]
+      },
+      "diet": {
+        "recommended_foods": ["warm liquids", "soups"],
+        "foods_to_avoid": ["cold foods", "fried foods"]
+      },
+      "lifestyle": ["rest", "avoid cold exposure"],
+      "yoga_pranayama": ["Bhramari"],
+      "precautions": ["maintain oral hygiene"],
+      "contraindications": ["avoid cold drinks"],
+      "when_to_consult_doctor": ["severe pain or persistent fever"],
+      "herb_drug_interactions": ["Licorice with antihypertensive drugs"],
+      "modern_correlation": "Tonsillitis"
+    },
+    {
+      "disease_name": "Laryngitis",
+      "category": "Respiratory",
+      "description": "Inflammation of the voice box causing hoarseness.",
+      "symptoms": ["hoarse voice", "dry throat", "cough"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "voice strain, infection",
+        "samprapti": "Vata dryness and Pitta inflammation affect vocal cords"
+      },
+      "remedies": {
+        "herbal_remedies": ["Licorice", "Tulsi"],
+        "classical_formulations": ["Yashtimadhu Churna"],
+        "home_remedies": ["honey with warm water"]
+      },
+      "diet": {
+        "recommended_foods": ["warm fluids"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["voice rest"],
+      "yoga_pranayama": ["Bhramari"],
+      "precautions": ["avoid shouting"],
+      "contraindications": ["avoid cold drinks"],
+      "when_to_consult_doctor": ["persistent hoarseness"],
+      "herb_drug_interactions": ["Licorice with BP meds"],
+      "modern_correlation": "Laryngitis"
+    },
+    {
+      "disease_name": "Pharyngitis",
+      "category": "Respiratory",
+      "description": "Inflammation of the pharynx causing sore throat.",
+      "symptoms": ["throat pain", "difficulty swallowing"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "infection",
+        "samprapti": "Pitta causes inflammation, Kapha causes mucus"
+      },
+      "remedies": {
+        "herbal_remedies": ["Turmeric", "Tulsi"],
+        "classical_formulations": ["Talisadi Churna"],
+        "home_remedies": ["salt water gargle"]
+      },
+      "diet": {
+        "recommended_foods": ["warm liquids"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["Bhramari"],
+      "precautions": ["avoid irritants"],
+      "contraindications": ["avoid cold drinks"],
+      "when_to_consult_doctor": ["persistent symptoms"],
+      "herb_drug_interactions": ["Turmeric with anticoagulants"],
+      "modern_correlation": "Pharyngitis"
+    },
+    {
+      "disease_name": "Ear Infection",
+      "category": "ENT",
+      "description": "Infection in the ear causing pain and discomfort.",
+      "symptoms": ["ear pain", "hearing loss", "discharge"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "infection",
+        "samprapti": "Kapha blockage and Vata pain affect ear (Karna Roga)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Garlic", "Neem"],
+        "classical_formulations": ["Bilwadi Taila"],
+        "home_remedies": ["warm garlic oil drops"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["avoid water entry in ear"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["ear hygiene"],
+      "contraindications": ["avoid inserting objects"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Otitis"
+    },
+    {
+      "disease_name": "Hearing Loss",
+      "category": "ENT",
+      "description": "Partial or complete inability to hear.",
+      "symptoms": ["reduced hearing"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "aging, nerve damage",
+        "samprapti": "Vata affects auditory nerves"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Bala"],
+        "classical_formulations": ["Ashwagandharishta"],
+        "home_remedies": ["oil therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["nourishing foods"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["avoid loud noise"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["protect ears"],
+      "contraindications": ["avoid loud sounds"],
+      "when_to_consult_doctor": ["progressive loss"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Hearing impairment"
+    },
+    {
+      "disease_name": "Nasal Polyps",
+      "category": "ENT",
+      "description": "Soft growths inside nasal passages.",
+      "symptoms": ["nasal blockage", "loss of smell"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "chronic inflammation",
+        "samprapti": "Kapha accumulation leads to growths"
+      },
+      "remedies": {
+        "herbal_remedies": ["Turmeric", "Neem"],
+        "classical_formulations": ["Trikatu Churna"],
+        "home_remedies": ["steam inhalation"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["dairy"]
+      },
+      "lifestyle": ["avoid allergens"],
+      "yoga_pranayama": ["Jal Neti"],
+      "precautions": ["nasal hygiene"],
+      "contraindications": ["avoid cold exposure"],
+      "when_to_consult_doctor": ["breathing difficulty"],
+      "herb_drug_interactions": ["Turmeric with blood thinners"],
+      "modern_correlation": "Nasal polyps"
+    },
+    {
+      "disease_name": "Bad Breath (Halitosis)",
+      "category": "Oral",
+      "description": "Unpleasant odor from mouth.",
+      "symptoms": ["bad odor"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "poor oral hygiene, digestion issues",
+        "samprapti": "Kapha accumulation causes odor"
+      },
+      "remedies": {
+        "herbal_remedies": ["Clove", "Cardamom"],
+        "classical_formulations": ["Triphala Churna"],
+        "home_remedies": ["oil pulling"]
+      },
+      "diet": {
+        "recommended_foods": ["fresh foods"],
+        "foods_to_avoid": ["onion", "garlic (excess)"]
+      },
+      "lifestyle": ["oral hygiene"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["brush regularly"],
+      "contraindications": ["avoid poor hygiene"],
+      "when_to_consult_doctor": ["persistent odor"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Halitosis"
+    },
+    {
+      "disease_name": "Gingivitis",
+      "category": "Oral",
+      "description": "Inflammation of gums.",
+      "symptoms": ["bleeding gums", "swelling"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "poor oral hygiene",
+        "samprapti": "Pitta inflammation and Kapha accumulation affect gums"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Turmeric"],
+        "classical_formulations": ["Irimedadi Taila"],
+        "home_remedies": ["oil pulling"]
+      },
+      "diet": {
+        "recommended_foods": ["vitamin C foods"],
+        "foods_to_avoid": ["sugary foods"]
+      },
+      "lifestyle": ["oral hygiene"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["regular brushing"],
+      "contraindications": ["avoid tobacco"],
+      "when_to_consult_doctor": ["persistent bleeding"],
+      "herb_drug_interactions": ["Neem with antidiabetic drugs"],
+      "modern_correlation": "Gingivitis"
+    },
+    {
+      "disease_name": "Tooth Decay",
+      "category": "Oral",
+      "description": "Damage to tooth enamel due to bacteria.",
+      "symptoms": ["tooth pain", "sensitivity"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "sugar, poor hygiene",
+        "samprapti": "Kapha causes bacterial growth"
+      },
+      "remedies": {
+        "herbal_remedies": ["Clove", "Neem"],
+        "classical_formulations": ["Lavangadi Vati"],
+        "home_remedies": ["clove oil application"]
+      },
+      "diet": {
+        "recommended_foods": ["calcium-rich foods"],
+        "foods_to_avoid": ["sugary foods"]
+      },
+      "lifestyle": ["oral hygiene"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["regular brushing"],
+      "contraindications": ["avoid sweets"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Dental caries"
+    },
+    {
+      "disease_name": "Mouth Ulcers",
+      "category": "Oral",
+      "description": "Painful sores inside the mouth.",
+      "symptoms": ["painful ulcers", "burning sensation"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "heat, stress",
+        "samprapti": "Pitta causes ulceration in oral mucosa"
+      },
+      "remedies": {
+        "herbal_remedies": ["Licorice", "Amla"],
+        "classical_formulations": ["Kamadudha Rasa"],
+        "home_remedies": ["honey application"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["stress reduction"],
+      "yoga_pranayama": ["Sheetali"],
+      "precautions": ["avoid irritants"],
+      "contraindications": ["avoid spicy food"],
+      "when_to_consult_doctor": ["persistent ulcers"],
+      "herb_drug_interactions": ["Licorice with BP meds"],
+      "modern_correlation": "Aphthous ulcers"
+    }
+  ]
+
+  [
+    {
+      "disease_name": "Migraine",
+      "category": "Neurological",
+      "description": "A severe headache often accompanied by nausea and sensitivity to light.",
+      "symptoms": ["throbbing headache", "nausea", "sensitivity to light", "vomiting"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "stress, irregular routine, dietary triggers",
+        "samprapti": "Aggravated Vata and Pitta affect head channels causing Ardhavabhedaka"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Shankhpushpi", "Ashwagandha", "Jatamansi", "Guduchi"],
+        "classical_formulations": ["Pathyadi Kwath", "Sootshekhar Rasa", "Godanti Bhasma"],
+        "home_remedies": ["apply sandalwood paste on forehead", "ginger paste application", "coriander seed infusion", "nasya with medicated oils"],
+        "therapies": ["Shirodhara", "Nasya therapy", "Abhyanga (oil massage)"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods", "fresh fruits", "ghee"],
+        "foods_to_avoid": ["spicy foods", "caffeine", "processed foods"]
+      },
+      "lifestyle": ["maintain regular sleep", "avoid stress triggers"],
+      "yoga_pranayama": ["Anulom Vilom", "Bhramari", "Meditation"],
+      "precautions": ["avoid fasting", "identify triggers"],
+      "contraindications": ["avoid excessive screen time"],
+      "when_to_consult_doctor": ["frequent severe headaches"],
+      "herb_drug_interactions": ["Brahmi with sedatives", "Ashwagandha with CNS depressants"],
+      "modern_correlation": "Migraine"
+    },
+    {
+      "disease_name": "Depression",
+      "category": "Mental Health",
+      "description": "A mood disorder characterized by persistent sadness and loss of interest.",
+      "symptoms": ["low mood", "fatigue", "loss of interest", "sleep disturbances"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "stress, trauma, imbalance in mind",
+        "samprapti": "Imbalance in Manovaha srotas affecting mental stability"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Brahmi", "Shankhpushpi", "Jatamansi", "Vacha"],
+        "classical_formulations": ["Saraswatarishta", "Manasamitra Vatakam"],
+        "home_remedies": ["daily meditation", "sunlight exposure", "aromatherapy with essential oils"],
+        "therapies": ["Shirodhara", "Abhyanga", "Satvavajaya therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["sattvic diet", "fresh fruits", "milk"],
+        "foods_to_avoid": ["processed foods", "alcohol"]
+      },
+      "lifestyle": ["regular exercise", "social interaction"],
+      "yoga_pranayama": ["Meditation", "Anulom Vilom", "Bhramari"],
+      "precautions": ["maintain routine"],
+      "contraindications": ["avoid isolation"],
+      "when_to_consult_doctor": ["severe depression or suicidal thoughts"],
+      "herb_drug_interactions": ["Ashwagandha with antidepressants"],
+      "modern_correlation": "Depression"
+    },
+    {
+      "disease_name": "Anxiety Disorder",
+      "category": "Mental Health",
+      "description": "Excessive worry and fear affecting daily life.",
+      "symptoms": ["restlessness", "rapid heartbeat", "sweating", "fear"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "stress, irregular lifestyle",
+        "samprapti": "Vata aggravation disturbs mind stability"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Brahmi", "Tagara", "Jatamansi", "Shankhpushpi"],
+        "classical_formulations": ["Saraswatarishta", "Ashwagandharishta"],
+        "home_remedies": ["warm milk at night", "herbal teas", "self-oil massage"],
+        "therapies": ["Shirodhara", "Abhyanga", "Nasya"]
+      },
+      "diet": {
+        "recommended_foods": ["warm, nourishing foods"],
+        "foods_to_avoid": ["caffeine", "cold foods"]
+      },
+      "lifestyle": ["consistent routine", "adequate sleep"],
+      "yoga_pranayama": ["Anulom Vilom", "Bhramari", "Yoga Nidra"],
+      "precautions": ["avoid overstimulation"],
+      "contraindications": ["avoid irregular sleep"],
+      "when_to_consult_doctor": ["persistent anxiety"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Generalized anxiety disorder"
+    },
+    {
+      "disease_name": "Insomnia",
+      "category": "Sleep Disorder",
+      "description": "Difficulty in falling or staying asleep.",
+      "symptoms": ["difficulty sleeping", "daytime fatigue"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "stress, irregular routine",
+        "samprapti": "Vata disturbance and Pitta aggravation affect sleep cycle"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Tagara", "Brahmi", "Jatamansi", "Shankhpushpi"],
+        "classical_formulations": ["Saraswatarishta", "Manasamitra Vatakam"],
+        "home_remedies": ["warm milk with nutmeg", "oil massage on feet", "bedtime herbal tea"],
+        "therapies": ["Shirodhara", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["warm milk", "ghee"],
+        "foods_to_avoid": ["caffeine", "spicy food at night"]
+      },
+      "lifestyle": ["regular sleep schedule"],
+      "yoga_pranayama": ["Yoga Nidra", "Anulom Vilom"],
+      "precautions": ["avoid screen time before bed"],
+      "contraindications": ["avoid late-night activities"],
+      "when_to_consult_doctor": ["chronic insomnia"],
+      "herb_drug_interactions": ["Tagara with sedatives"],
+      "modern_correlation": "Insomnia"
+    },
+    {
+      "disease_name": "Obesity",
+      "category": "Metabolic",
+      "description": "Excess accumulation of body fat.",
+      "symptoms": ["weight gain", "fatigue", "breathlessness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "overeating, sedentary lifestyle",
+        "samprapti": "Kapha accumulation leads to Meda dhatu increase"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guggulu", "Triphala", "Garcinia", "Musta", "Guduchi"],
+        "classical_formulations": ["Triphala Guggulu", "Medohar Vati"],
+        "home_remedies": ["honey with warm water", "lemon water", "dry ginger powder"],
+        "therapies": ["Udvartana (powder massage)", "Virechana"]
+      },
+      "diet": {
+        "recommended_foods": ["low-calorie foods", "fiber-rich diet"],
+        "foods_to_avoid": ["fried foods", "sweets"]
+      },
+      "lifestyle": ["regular exercise"],
+      "yoga_pranayama": ["Surya Namaskar", "Kapalbhati"],
+      "precautions": ["avoid overeating"],
+      "contraindications": ["avoid sedentary lifestyle"],
+      "when_to_consult_doctor": ["severe obesity"],
+      "herb_drug_interactions": ["Guggulu with statins"],
+      "modern_correlation": "Obesity"
+    },
+    {
+      "disease_name": "Hypothyroidism",
+      "category": "Endocrine",
+      "description": "Underactive thyroid gland leading to slow metabolism.",
+      "symptoms": ["weight gain", "fatigue", "cold intolerance"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "metabolic slowdown",
+        "samprapti": "Kapha accumulation reduces metabolic fire"
+      },
+      "remedies": {
+        "herbal_remedies": ["Kanchanar", "Guggulu", "Ashwagandha", "Triphala", "Punarnava"],
+        "classical_formulations": ["Kanchanar Guggulu"],
+        "home_remedies": ["warm water with ginger", "regular detox drinks"],
+        "therapies": ["Virechana", "Udvartana"]
+      },
+      "diet": {
+        "recommended_foods": ["iodine-rich foods", "light diet"],
+        "foods_to_avoid": ["cold foods", "processed foods"]
+      },
+      "lifestyle": ["regular exercise"],
+      "yoga_pranayama": ["Sarvangasana", "Ujjayi breathing"],
+      "precautions": ["monitor thyroid levels"],
+      "contraindications": ["avoid inactivity"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Guggulu with thyroid medications"],
+      "modern_correlation": "Hypothyroidism"
+    },
+    {
+      "disease_name": "Hyperthyroidism",
+      "category": "Endocrine",
+      "description": "Overactive thyroid gland increasing metabolism.",
+      "symptoms": ["weight loss", "anxiety", "palpitations"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Vata"],
+        "cause": "overactive metabolism",
+        "samprapti": "Pitta aggravation increases metabolic activity"
+      },
+      "remedies": {
+        "herbal_remedies": ["Bugleweed", "Brahmi", "Shatavari", "Guduchi", "Jatamansi"],
+        "classical_formulations": ["Praval Pishti"],
+        "home_remedies": ["cooling drinks", "coconut water"],
+        "therapies": ["Shirodhara", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["stress reduction"],
+      "yoga_pranayama": ["Sheetali", "Chandra Bhedana"],
+      "precautions": ["avoid stimulants"],
+      "contraindications": ["avoid caffeine"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Brahmi with sedatives"],
+      "modern_correlation": "Hyperthyroidism"
+    },
+    {
+      "disease_name": "PCOS (Polycystic Ovary Syndrome)",
+      "category": "Women’s Health",
+      "description": "Hormonal disorder causing irregular periods and cysts.",
+      "symptoms": ["irregular periods", "weight gain", "acne", "hair growth"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "hormonal imbalance, sedentary lifestyle",
+        "samprapti": "Kapha blocks channels, Vata disrupts menstrual flow"
+      },
+      "remedies": {
+        "herbal_remedies": ["Shatavari", "Ashoka", "Lodhra", "Guduchi", "Aloe Vera"],
+        "classical_formulations": ["Kanchanar Guggulu", "Ashokarishta"],
+        "home_remedies": ["cinnamon tea", "fenugreek seeds", "aloe vera juice"],
+        "therapies": ["Udvartana", "Virechana"]
+      },
+      "diet": {
+        "recommended_foods": ["low glycemic foods"],
+        "foods_to_avoid": ["sugar", "processed foods"]
+      },
+      "lifestyle": ["regular exercise"],
+      "yoga_pranayama": ["Baddha Konasana", "Surya Namaskar"],
+      "precautions": ["maintain weight"],
+      "contraindications": ["avoid junk food"],
+      "when_to_consult_doctor": ["persistent irregular cycles"],
+      "herb_drug_interactions": ["Shatavari with hormonal therapy"],
+      "modern_correlation": "PCOS"
+    },
+    {
+      "disease_name": "Menstrual Cramps (Dysmenorrhea)",
+      "category": "Women’s Health",
+      "description": "Painful menstruation affecting daily activities.",
+      "symptoms": ["lower abdominal pain", "back pain", "nausea"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "obstructed menstrual flow",
+        "samprapti": "Vata causes spasmodic pain"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashoka", "Shatavari", "Ginger", "Fennel", "Dashmoola"],
+        "classical_formulations": ["Ashokarishta", "Dashmoolarishta"],
+        "home_remedies": ["hot water bag", "ginger tea", "fennel water"],
+        "therapies": ["Abhyanga", "Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["rest during periods"],
+      "yoga_pranayama": ["Supta Baddha Konasana"],
+      "precautions": ["avoid cold exposure"],
+      "contraindications": ["avoid stress"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Ginger with anticoagulants"],
+      "modern_correlation": "Dysmenorrhea"
+    },
+    {
+      "disease_name": "Menopause Symptoms",
+      "category": "Women’s Health",
+      "description": "Natural decline in reproductive hormones causing various symptoms.",
+      "symptoms": ["hot flashes", "mood swings", "sleep disturbances"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "hormonal changes",
+        "samprapti": "Vata and Pitta imbalance during aging"
+      },
+      "remedies": {
+        "herbal_remedies": ["Shatavari", "Ashwagandha", "Brahmi", "Guduchi", "Yashtimadhu"],
+        "classical_formulations": ["Shatavari Kalpa"],
+        "home_remedies": ["cooling drinks", "milk with herbs"],
+        "therapies": ["Abhyanga", "Shirodhara"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling and nourishing foods"],
+        "foods_to_avoid": ["spicy foods"]
+      },
+      "lifestyle": ["stress management"],
+      "yoga_pranayama": ["Meditation", "Sheetali"],
+      "precautions": ["maintain hydration"],
+      "contraindications": ["avoid overheating"],
+      "when_to_consult_doctor": ["severe symptoms"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Menopause"
+    }
+  ]
+
+  [
+    {
+      "disease_name": "Psoriasis",
+      "category": "Skin",
+      "description": "A chronic autoimmune condition causing rapid skin cell buildup.",
+      "symptoms": ["red patches", "scaly skin", "itching", "dryness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha", "Pitta"],
+        "cause": "toxins (Ama), poor diet, stress",
+        "samprapti": "Tridosha imbalance affects skin tissues leading to Ekakushtha"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Turmeric", "Guduchi", "Manjistha", "Aloe Vera", "Khadira"],
+        "classical_formulations": ["Arogyavardhini Vati", "Mahamanjisthadi Kwath", "Khadirarishta"],
+        "home_remedies": ["apply aloe vera gel", "turmeric paste", "neem water bath", "coconut oil application"],
+        "therapies": ["Virechana", "Raktamokshana", "Abhyanga", "Takradhara"]
+      },
+      "diet": {
+        "recommended_foods": ["light, detoxifying foods", "green vegetables"],
+        "foods_to_avoid": ["spicy foods", "non-vegetarian food", "alcohol"]
+      },
+      "lifestyle": ["stress management", "regular detox"],
+      "yoga_pranayama": ["Anulom Vilom", "Meditation"],
+      "precautions": ["avoid triggers"],
+      "contraindications": ["avoid incompatible foods (Viruddha Ahara)"],
+      "when_to_consult_doctor": ["severe flare-ups"],
+      "herb_drug_interactions": ["Turmeric with anticoagulants"],
+      "modern_correlation": "Psoriasis"
+    },
+    {
+      "disease_name": "Eczema",
+      "category": "Skin",
+      "description": "Inflammatory skin condition causing itching and redness.",
+      "symptoms": ["itching", "redness", "dry skin"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "allergens, toxins",
+        "samprapti": "Pitta causes inflammation, Kapha causes oozing (Vicharchika)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Turmeric", "Manjistha", "Aloe Vera", "Haridra", "Guduchi"],
+        "classical_formulations": ["Khadirarishta", "Mahamanjisthadi Kwath"],
+        "home_remedies": ["coconut oil application", "oatmeal bath", "aloe vera gel", "turmeric paste"],
+        "therapies": ["Abhyanga", "Virechana", "Raktamokshana"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods", "fresh fruits"],
+        "foods_to_avoid": ["spicy food", "dairy", "allergens"]
+      },
+      "lifestyle": ["avoid irritants", "maintain hygiene"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["avoid scratching"],
+      "contraindications": ["avoid harsh soaps"],
+      "when_to_consult_doctor": ["severe itching"],
+      "herb_drug_interactions": ["Neem with antidiabetic drugs"],
+      "modern_correlation": "Eczema"
+    },
+    {
+      "disease_name": "Acne",
+      "category": "Skin",
+      "description": "A skin condition causing pimples due to clogged pores.",
+      "symptoms": ["pimples", "blackheads", "oily skin"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "hormonal imbalance, oily food",
+        "samprapti": "Pitta causes inflammation, Kapha blocks pores (Yauvan Pidika)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Turmeric", "Manjistha", "Aloe Vera", "Triphala", "Tulsi"],
+        "classical_formulations": ["Arogyavardhini Vati", "Khadirarishta"],
+        "home_remedies": ["multani mitti face pack", "turmeric paste", "neem paste", "rose water"],
+        "therapies": ["Virechana", "Raktamokshana"]
+      },
+      "diet": {
+        "recommended_foods": ["fresh fruits", "vegetables"],
+        "foods_to_avoid": ["oily food", "junk food"]
+      },
+      "lifestyle": ["proper skin care"],
+      "yoga_pranayama": ["Kapalbhati"],
+      "precautions": ["avoid squeezing pimples"],
+      "contraindications": ["avoid oily cosmetics"],
+      "when_to_consult_doctor": ["severe acne"],
+      "herb_drug_interactions": ["Turmeric with anticoagulants"],
+      "modern_correlation": "Acne vulgaris"
+    },
+    {
+      "disease_name": "Hair Loss (Alopecia)",
+      "category": "Hair",
+      "description": "Excessive hair fall or thinning.",
+      "symptoms": ["hair fall", "bald patches"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Vata"],
+        "cause": "stress, poor nutrition",
+        "samprapti": "Pitta damages hair follicles, Vata causes dryness (Khalitya)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Bhringraj", "Amla", "Brahmi", "Neem", "Ashwagandha", "Jatamansi"],
+        "classical_formulations": ["Bhringraj Taila", "Narasimha Rasayana"],
+        "home_remedies": ["onion juice application", "coconut oil massage", "amla juice"],
+        "therapies": ["Shirodhara", "Nasya", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["protein-rich foods", "fruits"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["stress management"],
+      "yoga_pranayama": ["Pranayama", "Meditation"],
+      "precautions": ["avoid harsh chemicals"],
+      "contraindications": ["avoid excessive heat styling"],
+      "when_to_consult_doctor": ["rapid hair loss"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Alopecia"
+    },
+    {
+      "disease_name": "Dandruff",
+      "category": "Hair",
+      "description": "Flaking of scalp skin.",
+      "symptoms": ["itching scalp", "white flakes"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "dry scalp, fungal growth",
+        "samprapti": "Vata dryness and Kapha accumulation affect scalp (Darunaka)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Amla", "Bhringraj", "Tea Tree", "Triphala"],
+        "classical_formulations": ["Nimbadi Taila"],
+        "home_remedies": ["lemon juice application", "curd pack", "coconut oil"],
+        "therapies": ["Shiro Abhyanga", "Nasya"]
+      },
+      "diet": {
+        "recommended_foods": ["balanced diet"],
+        "foods_to_avoid": ["oily food"]
+      },
+      "lifestyle": ["maintain scalp hygiene"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["regular hair wash"],
+      "contraindications": ["avoid chemical shampoos"],
+      "when_to_consult_doctor": ["severe dandruff"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Dandruff"
+    },
+    {
+      "disease_name": "Urticaria (Hives)",
+      "category": "Skin",
+      "description": "Allergic skin reaction causing itchy welts.",
+      "symptoms": ["itchy bumps", "red patches"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "allergens",
+        "samprapti": "Pitta causes inflammation, Kapha causes swelling (Sheetapitta)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Guduchi", "Haridra", "Amla", "Manjistha"],
+        "classical_formulations": ["Haridrakhand"],
+        "home_remedies": ["cold compress", "aloe vera gel", "coconut oil"],
+        "therapies": ["Virechana", "Raktamokshana"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling foods"],
+        "foods_to_avoid": ["spicy foods", "allergens"]
+      },
+      "lifestyle": ["avoid triggers"],
+      "yoga_pranayama": ["Sheetali"],
+      "precautions": ["identify allergens"],
+      "contraindications": ["avoid heat exposure"],
+      "when_to_consult_doctor": ["severe allergic reaction"],
+      "herb_drug_interactions": ["Turmeric with anticoagulants"],
+      "modern_correlation": "Urticaria"
+    },
+    {
+      "disease_name": "Vitiligo",
+      "category": "Skin",
+      "description": "Loss of skin pigmentation in patches.",
+      "symptoms": ["white patches on skin"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta"],
+        "cause": "autoimmune, toxins",
+        "samprapti": "Pitta imbalance affects skin pigmentation (Shwitra)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Bakuchi", "Neem", "Manjistha", "Khadira", "Amla"],
+        "classical_formulations": ["Bakuchi Churna", "Arogyavardhini Vati"],
+        "home_remedies": ["bakuchi oil application", "sun exposure therapy"],
+        "therapies": ["Raktamokshana", "Virechana"]
+      },
+      "diet": {
+        "recommended_foods": ["balanced diet"],
+        "foods_to_avoid": ["incompatible foods"]
+      },
+      "lifestyle": ["stress reduction"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["avoid chemical exposure"],
+      "contraindications": ["avoid incompatible food combinations"],
+      "when_to_consult_doctor": ["progressive spread"],
+      "herb_drug_interactions": ["Bakuchi may increase photosensitivity"],
+      "modern_correlation": "Vitiligo"
+    },
+    {
+      "disease_name": "Fungal Infection",
+      "category": "Skin",
+      "description": "Infection caused by fungi affecting skin.",
+      "symptoms": ["itching", "redness", "ring-shaped rash"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Pitta"],
+        "cause": "moist environment",
+        "samprapti": "Kapha causes moisture, Pitta causes inflammation"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Turmeric", "Karanja", "Tulsi", "Garlic"],
+        "classical_formulations": ["Gandhak Rasayan"],
+        "home_remedies": ["neem paste", "turmeric paste", "apple cider vinegar"],
+        "therapies": ["Raktamokshana"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["sugar", "yeast foods"]
+      },
+      "lifestyle": ["keep skin dry"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["maintain hygiene"],
+      "contraindications": ["avoid damp environment"],
+      "when_to_consult_doctor": ["persistent infection"],
+      "herb_drug_interactions": ["Garlic with anticoagulants"],
+      "modern_correlation": "Dermatophytosis"
+    },
+    {
+      "disease_name": "Boils (Furuncles)",
+      "category": "Skin",
+      "description": "Painful pus-filled bumps caused by infection.",
+      "symptoms": ["painful swelling", "pus formation"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "infection, toxins",
+        "samprapti": "Pitta causes inflammation, Kapha causes pus (Vidradhi)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Turmeric", "Neem", "Manjistha", "Aloe Vera", "Triphala"],
+        "classical_formulations": ["Gandhak Rasayan"],
+        "home_remedies": ["turmeric paste", "warm compress", "neem leaves paste"],
+        "therapies": ["Raktamokshana", "Virechana"]
+      },
+      "diet": {
+        "recommended_foods": ["light detox foods"],
+        "foods_to_avoid": ["oily foods"]
+      },
+      "lifestyle": ["maintain hygiene"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["avoid squeezing boils"],
+      "contraindications": ["avoid oily foods"],
+      "when_to_consult_doctor": ["large or painful boils"],
+      "herb_drug_interactions": ["Turmeric with anticoagulants"],
+      "modern_correlation": "Furuncles"
+    },
+    {
+      "disease_name": "Warts",
+      "category": "Skin",
+      "description": "Small benign growths caused by viral infection.",
+      "symptoms": ["small rough growths"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "viral infection",
+        "samprapti": "Kapha causes abnormal skin growth (Charmakeela)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Karanja", "Neem", "Garlic", "Turmeric"],
+        "classical_formulations": ["Kshara Karma"],
+        "home_remedies": ["garlic paste application", "banana peel rub", "apple cider vinegar"],
+        "therapies": ["Kshara application", "Agnikarma"]
+      },
+      "diet": {
+        "recommended_foods": ["immune-boosting foods"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["maintain hygiene"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["avoid spreading"],
+      "contraindications": ["avoid picking"],
+      "when_to_consult_doctor": ["persistent warts"],
+      "herb_drug_interactions": ["Garlic with anticoagulants"],
+      "modern_correlation": "Warts"
+    }
+  ]
+  [
+    {
+      "disease_name": "Chronic Kidney Disease (Supportive Care)",
+      "category": "Renal",
+      "description": "Progressive loss of kidney function over time.",
+      "symptoms": ["fatigue", "swelling", "reduced urine output", "nausea"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "long-term metabolic disorders, toxin accumulation",
+        "samprapti": "Kapha blocks urinary channels and Vata causes degeneration (Mutravaha srotas dushti)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Punarnava", "Gokshura", "Varuna", "Guduchi", "Palasha", "Shilajit"],
+        "classical_formulations": ["Punarnavadi Kwath", "Gokshuradi Guggulu", "Chandraprabha Vati"],
+        "home_remedies": ["barley water", "coriander water", "coconut water in moderation"],
+        "therapies": ["Basti therapy", "Virechana (under supervision)"]
+      },
+      "diet": {
+        "recommended_foods": ["low-salt diet", "light foods"],
+        "foods_to_avoid": ["high protein excess", "salty foods"]
+      },
+      "lifestyle": ["regular monitoring", "avoid dehydration"],
+      "yoga_pranayama": ["Anulom Vilom", "Meditation"],
+      "precautions": ["strict medical supervision required"],
+      "contraindications": ["avoid self-medication"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Punarnava with diuretics"],
+      "modern_correlation": "Chronic kidney disease"
+    },
+    {
+      "disease_name": "Urinary Tract Infection (UTI)",
+      "category": "Renal",
+      "description": "Infection in the urinary system.",
+      "symptoms": ["burning urination", "frequent urination", "lower abdominal pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Kapha"],
+        "cause": "bacterial infection, poor hygiene",
+        "samprapti": "Pitta causes burning and Kapha causes obstruction (Mutrakrichra)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Gokshura", "Punarnava", "Chandana", "Coriander", "Guduchi", "Varuna"],
+        "classical_formulations": ["Chandraprabha Vati", "Gokshuradi Guggulu", "Punarnavarishta"],
+        "home_remedies": ["coconut water", "barley water", "coriander seed water", "cranberry juice"],
+        "therapies": ["Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["hydrating foods", "fruits"],
+        "foods_to_avoid": ["spicy food", "caffeine"]
+      },
+      "lifestyle": ["maintain hygiene", "drink plenty of water"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["do not hold urine"],
+      "contraindications": ["avoid dehydration"],
+      "when_to_consult_doctor": ["fever or severe pain"],
+      "herb_drug_interactions": ["Gokshura with diuretics"],
+      "modern_correlation": "UTI"
+    },
+    {
+      "disease_name": "Kidney Stones",
+      "category": "Renal",
+      "description": "Hard deposits formed in kidneys causing pain.",
+      "symptoms": ["severe flank pain", "blood in urine", "nausea"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "mineral imbalance",
+        "samprapti": "Kapha solidifies and Vata causes pain (Ashmari)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Pashanabheda", "Gokshura", "Varuna", "Punarnava", "Kulatha"],
+        "classical_formulations": ["Chandraprabha Vati", "Gokshuradi Guggulu"],
+        "home_remedies": ["lemon water", "barley water", "horse gram soup"],
+        "therapies": ["Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["hydrating foods"],
+        "foods_to_avoid": ["oxalate-rich foods"]
+      },
+      "lifestyle": ["increase water intake"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["stay hydrated"],
+      "contraindications": ["avoid dehydration"],
+      "when_to_consult_doctor": ["severe pain or obstruction"],
+      "herb_drug_interactions": ["diuretic herbs with medications"],
+      "modern_correlation": "Kidney stones"
+    },
+    {
+      "disease_name": "Prostatitis",
+      "category": "Male Health",
+      "description": "Inflammation of the prostate gland.",
+      "symptoms": ["pelvic pain", "difficulty urinating", "painful urination"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "infection, stagnation",
+        "samprapti": "Kapha obstruction and Vata pain affect prostate"
+      },
+      "remedies": {
+        "herbal_remedies": ["Gokshura", "Varuna", "Punarnava", "Shilajit", "Guduchi"],
+        "classical_formulations": ["Chandraprabha Vati", "Gokshuradi Guggulu"],
+        "home_remedies": ["warm sitz bath", "hydration"],
+        "therapies": ["Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["light diet"],
+        "foods_to_avoid": ["spicy food"]
+      },
+      "lifestyle": ["avoid prolonged sitting"],
+      "yoga_pranayama": ["Ashwini Mudra"],
+      "precautions": ["maintain hygiene"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["persistent symptoms"],
+      "herb_drug_interactions": ["Gokshura with diuretics"],
+      "modern_correlation": "Prostatitis"
+    },
+    {
+      "disease_name": "Erectile Dysfunction",
+      "category": "Male Health",
+      "description": "Inability to achieve or maintain an erection.",
+      "symptoms": ["reduced sexual performance"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "stress, weakness",
+        "samprapti": "Vata affects reproductive tissue (Shukra dhatu kshaya)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Shilajit", "Safed Musli", "Kapikacchu", "Gokshura"],
+        "classical_formulations": ["Ashwagandharishta", "Vrihani Gutika"],
+        "home_remedies": ["milk with herbs", "dry fruits"],
+        "therapies": ["Vajikarana therapy", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["nutritious foods", "milk"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["stress reduction", "exercise"],
+      "yoga_pranayama": ["Moola Bandha", "Meditation"],
+      "precautions": ["avoid stress"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["persistent ED"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Erectile dysfunction"
+    },
+    {
+      "disease_name": "Infertility (Male)",
+      "category": "Male Health",
+      "description": "Inability to conceive due to male factors.",
+      "symptoms": ["low sperm count", "poor motility"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "weak reproductive tissue",
+        "samprapti": "Shukra dhatu depletion"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Shilajit", "Kapikacchu", "Gokshura", "Safed Musli"],
+        "classical_formulations": ["Vrihani Gutika", "Ashwagandharishta"],
+        "home_remedies": ["milk with almonds", "dates"],
+        "therapies": ["Vajikarana therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["nutritious diet"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["healthy lifestyle"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["avoid toxins"],
+      "contraindications": ["avoid smoking"],
+      "when_to_consult_doctor": ["prolonged infertility"],
+      "herb_drug_interactions": ["Shilajit with antihypertensives"],
+      "modern_correlation": "Male infertility"
+    },
+    {
+      "disease_name": "Varicocele",
+      "category": "Male Health",
+      "description": "Enlargement of veins in the scrotum.",
+      "symptoms": ["scrotal swelling", "pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "improper blood flow",
+        "samprapti": "Vata affects vascular flow"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guggulu", "Ashwagandha", "Punarnava", "Gokshura"],
+        "classical_formulations": ["Kaishore Guggulu"],
+        "home_remedies": ["supportive underwear", "cold compress"],
+        "therapies": ["Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["balanced diet"],
+        "foods_to_avoid": ["heavy food"]
+      },
+      "lifestyle": ["avoid prolonged standing"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["avoid strain"],
+      "contraindications": ["avoid heavy lifting"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Guggulu with statins"],
+      "modern_correlation": "Varicocele"
+    },
+    {
+      "disease_name": "Hemorrhoids (Piles)",
+      "category": "Digestive",
+      "description": "Swollen veins in rectum causing discomfort.",
+      "symptoms": ["rectal bleeding", "pain", "itching"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "constipation, strain",
+        "samprapti": "Vata causes dryness and Pitta inflammation (Arsha)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Triphala", "Nagkesar", "Haritaki", "Aloe Vera", "Neem"],
+        "classical_formulations": ["Arshoghni Vati", "Abhayarishta"],
+        "home_remedies": ["warm sitz bath", "fiber intake", "aloe vera juice"],
+        "therapies": ["Kshara Sutra", "Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["fiber-rich diet"],
+        "foods_to_avoid": ["spicy food"]
+      },
+      "lifestyle": ["avoid straining"],
+      "yoga_pranayama": ["Pavanamuktasana"],
+      "precautions": ["prevent constipation"],
+      "contraindications": ["avoid sitting long"],
+      "when_to_consult_doctor": ["bleeding piles"],
+      "herb_drug_interactions": ["Triphala with laxatives"],
+      "modern_correlation": "Hemorrhoids"
+    },
+    {
+      "disease_name": "Fissure",
+      "category": "Digestive",
+      "description": "Small tear in the anal lining.",
+      "symptoms": ["pain during bowel movement", "bleeding"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "constipation",
+        "samprapti": "Vata dryness causes tearing (Parikartika)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Triphala", "Haritaki", "Aloe Vera", "Ghee"],
+        "classical_formulations": ["Abhayarishta"],
+        "home_remedies": ["warm sitz bath", "ghee application", "fiber intake"],
+        "therapies": ["Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["fiber-rich foods"],
+        "foods_to_avoid": ["dry foods"]
+      },
+      "lifestyle": ["avoid constipation"],
+      "yoga_pranayama": ["Pavanamuktasana"],
+      "precautions": ["hydration"],
+      "contraindications": ["avoid straining"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Triphala with laxatives"],
+      "modern_correlation": "Anal fissure"
+    },
+    {
+      "disease_name": "Fistula",
+      "category": "Digestive",
+      "description": "Abnormal connection between anal canal and skin.",
+      "symptoms": ["pain", "discharge", "swelling"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Tridosha"],
+        "cause": "chronic infection",
+        "samprapti": "Tridosha vitiation leads to fistula formation (Bhagandara)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Neem", "Turmeric", "Triphala", "Guggulu", "Haridra"],
+        "classical_formulations": ["Kanchanar Guggulu", "Triphala Guggulu"],
+        "home_remedies": ["warm sitz bath", "turmeric milk"],
+        "therapies": ["Kshara Sutra therapy", "Raktamokshana"]
+      },
+      "diet": {
+        "recommended_foods": ["light diet"],
+        "foods_to_avoid": ["spicy food"]
+      },
+      "lifestyle": ["maintain hygiene"],
+      "yoga_pranayama": ["none specific"],
+      "precautions": ["early treatment"],
+      "contraindications": ["avoid delay in treatment"],
+      "when_to_consult_doctor": ["immediately required"],
+      "herb_drug_interactions": ["Turmeric with anticoagulants"],
+      "modern_correlation": "Anal fistula"
+    }
+  ]
+  [
+    {
+      "disease_name": "Parkinson’s Disease (Supportive Care)",
+      "category": "Neurological",
+      "description": "A progressive neurological disorder affecting movement.",
+      "symptoms": ["tremors", "stiffness", "slow movement", "balance issues"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "degeneration of nervous system",
+        "samprapti": "Vata aggravation leads to Kampa Vata affecting motor functions"
+      },
+      "remedies": {
+        "herbal_remedies": ["Kapikacchu", "Ashwagandha", "Bala", "Brahmi", "Guduchi", "Jatamansi"],
+        "classical_formulations": ["Mahayograj Guggulu", "Ashwagandharishta", "Balarishta"],
+        "home_remedies": ["regular oil massage", "nutritive diet with ghee", "herbal milk"],
+        "therapies": ["Abhyanga", "Shirodhara", "Basti therapy", "Nasya"]
+      },
+      "diet": {
+        "recommended_foods": ["warm nourishing foods", "milk", "ghee"],
+        "foods_to_avoid": ["dry foods", "processed foods"]
+      },
+      "lifestyle": ["regular physiotherapy", "stress reduction"],
+      "yoga_pranayama": ["Anulom Vilom", "Meditation"],
+      "precautions": ["requires long-term care"],
+      "contraindications": ["avoid overexertion"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Kapikacchu with dopamine medications"],
+      "modern_correlation": "Parkinson’s disease"
+    },
+    {
+      "disease_name": "Alzheimer’s Disease (Supportive Care)",
+      "category": "Neurological",
+      "description": "A progressive disorder causing memory loss and cognitive decline.",
+      "symptoms": ["memory loss", "confusion", "difficulty thinking"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "aging, degeneration",
+        "samprapti": "Vata imbalance affects brain tissues (Smriti Bhramsha)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Shankhpushpi", "Ashwagandha", "Guduchi", "Mandukaparni", "Jatamansi"],
+        "classical_formulations": ["Saraswatarishta", "Brahmi Ghrita"],
+        "home_remedies": ["ghee intake", "memory exercises", "herbal teas"],
+        "therapies": ["Shirodhara", "Nasya", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["brain nourishing foods", "nuts", "ghee"],
+        "foods_to_avoid": ["processed foods"]
+      },
+      "lifestyle": ["mental stimulation", "social engagement"],
+      "yoga_pranayama": ["Meditation", "Bhramari"],
+      "precautions": ["early management"],
+      "contraindications": ["avoid isolation"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Brahmi with sedatives"],
+      "modern_correlation": "Alzheimer’s disease"
+    },
+    {
+      "disease_name": "Epilepsy",
+      "category": "Neurological",
+      "description": "A disorder characterized by recurrent seizures.",
+      "symptoms": ["seizures", "loss of consciousness", "confusion"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "neurological imbalance",
+        "samprapti": "Vata aggravation affects brain leading to Apasmara"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Vacha", "Jatamansi", "Shankhpushpi", "Guduchi"],
+        "classical_formulations": ["Smritisagar Rasa", "Saraswatarishta"],
+        "home_remedies": ["calming herbal teas", "regular sleep routine"],
+        "therapies": ["Shirodhara", "Nasya"]
+      },
+      "diet": {
+        "recommended_foods": ["light sattvic foods"],
+        "foods_to_avoid": ["alcohol", "heavy foods"]
+      },
+      "lifestyle": ["adequate sleep", "stress management"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["avoid triggers"],
+      "contraindications": ["avoid flashing lights"],
+      "when_to_consult_doctor": ["mandatory"],
+      "herb_drug_interactions": ["Brahmi with anticonvulsants"],
+      "modern_correlation": "Epilepsy"
+    },
+    {
+      "disease_name": "Vertigo",
+      "category": "Neurological",
+      "description": "A sensation of spinning dizziness.",
+      "symptoms": ["dizziness", "loss of balance", "nausea"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "inner ear imbalance",
+        "samprapti": "Vata and Pitta disturb equilibrium (Bhrama)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Ashwagandha", "Guduchi", "Jatamansi", "Shankhpushpi"],
+        "classical_formulations": ["Saraswatarishta"],
+        "home_remedies": ["ginger tea", "hydration", "rest"],
+        "therapies": ["Nasya", "Shirodhara"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["spicy food"]
+      },
+      "lifestyle": ["avoid sudden movements"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["move slowly"],
+      "contraindications": ["avoid sudden posture changes"],
+      "when_to_consult_doctor": ["persistent dizziness"],
+      "herb_drug_interactions": ["Ginger with anticoagulants"],
+      "modern_correlation": "Vertigo"
+    },
+    {
+      "disease_name": "Trigeminal Neuralgia",
+      "category": "Neurological",
+      "description": "Chronic pain condition affecting facial nerves.",
+      "symptoms": ["sharp facial pain", "burning sensation"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "nerve irritation",
+        "samprapti": "Vata aggravation affects facial nerves"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Bala", "Dashmoola", "Guduchi"],
+        "classical_formulations": ["Yograj Guggulu"],
+        "home_remedies": ["warm oil massage", "heat therapy"],
+        "therapies": ["Nasya", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["avoid cold exposure"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["protect face from cold"],
+      "contraindications": ["avoid cold wind"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Trigeminal neuralgia"
+    },
+    {
+      "disease_name": "Peripheral Neuropathy",
+      "category": "Neurological",
+      "description": "Damage to peripheral nerves causing weakness and numbness.",
+      "symptoms": ["numbness", "tingling", "burning sensation"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "nerve damage",
+        "samprapti": "Vata imbalance affects nerve conduction"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Bala", "Guduchi", "Shatavari", "Dashmoola"],
+        "classical_formulations": ["Mahayograj Guggulu"],
+        "home_remedies": ["oil massage", "warm baths"],
+        "therapies": ["Abhyanga", "Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["nutritious diet"],
+        "foods_to_avoid": ["junk food"]
+      },
+      "lifestyle": ["regular exercise"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["avoid injury"],
+      "contraindications": ["avoid cold exposure"],
+      "when_to_consult_doctor": ["progressive symptoms"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Peripheral neuropathy"
+    },
+    {
+      "disease_name": "Bell’s Palsy",
+      "category": "Neurological",
+      "description": "Sudden weakness of facial muscles.",
+      "symptoms": ["facial drooping", "difficulty closing eye"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "nerve inflammation",
+        "samprapti": "Vata affects facial nerves (Ardita)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Dashmoola", "Ashwagandha", "Bala", "Guduchi"],
+        "classical_formulations": ["Yograj Guggulu"],
+        "home_remedies": ["facial massage", "heat therapy"],
+        "therapies": ["Nasya", "Abhyanga", "Shirodhara"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["facial exercises"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["protect from cold"],
+      "contraindications": ["avoid cold wind"],
+      "when_to_consult_doctor": ["immediate attention"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Bell’s palsy"
+    },
+    {
+      "disease_name": "Stroke (Rehabilitation Support)",
+      "category": "Neurological",
+      "description": "Loss of brain function due to interruption of blood supply.",
+      "symptoms": ["paralysis", "speech difficulty", "weakness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "blocked blood flow",
+        "samprapti": "Vata imbalance leads to Pakshaghata"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Bala", "Dashmoola", "Guduchi", "Kapikacchu"],
+        "classical_formulations": ["Mahayograj Guggulu", "Balarishta"],
+        "home_remedies": ["oil massage", "physiotherapy"],
+        "therapies": ["Basti therapy", "Abhyanga", "Shirodhara"]
+      },
+      "diet": {
+        "recommended_foods": ["nutritious diet"],
+        "foods_to_avoid": ["fatty foods"]
+      },
+      "lifestyle": ["rehabilitation exercises"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["regular monitoring"],
+      "contraindications": ["avoid stress"],
+      "when_to_consult_doctor": ["emergency"],
+      "herb_drug_interactions": ["Ashwagandha with antihypertensives"],
+      "modern_correlation": "Stroke"
+    },
+    {
+      "disease_name": "Autism (Supportive Care)",
+      "category": "Developmental",
+      "description": "A developmental disorder affecting communication and behavior.",
+      "symptoms": ["communication difficulty", "repetitive behavior"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "neurodevelopmental imbalance",
+        "samprapti": "Vata disturbance affects brain development"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Shankhpushpi", "Ashwagandha", "Guduchi"],
+        "classical_formulations": ["Brahmi Ghrita", "Saraswatarishta"],
+        "home_remedies": ["structured routines", "sensory therapies"],
+        "therapies": ["Shirodhara", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["nutritious foods"],
+        "foods_to_avoid": ["processed foods"]
+      },
+      "lifestyle": ["behavioral therapy"],
+      "yoga_pranayama": ["Meditation"],
+      "precautions": ["early intervention"],
+      "contraindications": ["avoid overstimulation"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Brahmi with sedatives"],
+      "modern_correlation": "Autism spectrum disorder"
+    },
+    {
+      "disease_name": "ADHD (Attention Deficit Hyperactivity Disorder)",
+      "category": "Mental Health",
+      "description": "A neurodevelopmental disorder affecting attention and behavior.",
+      "symptoms": ["inattention", "hyperactivity", "impulsivity"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "mental imbalance",
+        "samprapti": "Vata disturbance affects concentration"
+      },
+      "remedies": {
+        "herbal_remedies": ["Brahmi", "Shankhpushpi", "Ashwagandha", "Mandukaparni", "Guduchi"],
+        "classical_formulations": ["Saraswatarishta", "Brahmi Ghrita"],
+        "home_remedies": ["structured routine", "focus exercises", "balanced diet"],
+        "therapies": ["Shirodhara", "Nasya"]
+      },
+      "diet": {
+        "recommended_foods": ["sattvic foods"],
+        "foods_to_avoid": ["sugar", "processed foods"]
+      },
+      "lifestyle": ["routine discipline"],
+      "yoga_pranayama": ["Meditation", "Anulom Vilom"],
+      "precautions": ["reduce screen time"],
+      "contraindications": ["avoid overstimulation"],
+      "when_to_consult_doctor": ["persistent symptoms"],
+      "herb_drug_interactions": ["Brahmi with stimulants"],
+      "modern_correlation": "ADHD"
+    }
+  ]
+  [
+    {
+      "disease_name": "Tuberculosis (Supportive Care)",
+      "category": "Respiratory",
+      "description": "A bacterial infection primarily affecting the lungs.",
+      "symptoms": ["chronic cough", "weight loss", "fever", "night sweats"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "chronic infection, weak immunity",
+        "samprapti": "Vata causes tissue depletion and Pitta causes inflammation (Rajayakshma)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Guduchi", "Pippali", "Yashtimadhu", "Shatavari", "Bala"],
+        "classical_formulations": ["Chyawanprash", "Sitopaladi Churna", "Vasavaleha"],
+        "home_remedies": ["turmeric milk", "honey with black pepper", "garlic intake", "nutritive soups"],
+        "therapies": ["Rasayana therapy", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["high-protein diet", "milk", "ghee"],
+        "foods_to_avoid": ["cold foods", "processed foods"]
+      },
+      "lifestyle": ["adequate rest", "avoid exertion"],
+      "yoga_pranayama": ["Anulom Vilom", "Bhramari"],
+      "precautions": ["strict medical supervision"],
+      "contraindications": ["avoid untreated progression"],
+      "when_to_consult_doctor": ["mandatory"],
+      "herb_drug_interactions": ["Pippali with antitubercular drugs"],
+      "modern_correlation": "Tuberculosis"
+    },
+    {
+      "disease_name": "Pneumonia",
+      "category": "Respiratory",
+      "description": "Infection causing inflammation in air sacs of lungs.",
+      "symptoms": ["fever", "cough", "breathing difficulty"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Pitta"],
+        "cause": "infection",
+        "samprapti": "Kapha accumulation and Pitta inflammation affect lungs"
+      },
+      "remedies": {
+        "herbal_remedies": ["Tulsi", "Vasa", "Pippali", "Ginger", "Guduchi", "Licorice"],
+        "classical_formulations": ["Talisadi Churna", "Sitopaladi Churna", "Vasavaleha"],
+        "home_remedies": ["steam inhalation", "tulsi tea", "ginger decoction", "honey"],
+        "therapies": ["Swedana (steam therapy)", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["warm liquids", "soups"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["monitor breathing"],
+      "contraindications": ["avoid cold exposure"],
+      "when_to_consult_doctor": ["emergency"],
+      "herb_drug_interactions": ["Licorice with BP meds"],
+      "modern_correlation": "Pneumonia"
+    },
+    {
+      "disease_name": "Bronchitis",
+      "category": "Respiratory",
+      "description": "Inflammation of bronchial tubes.",
+      "symptoms": ["persistent cough", "mucus", "fatigue"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "infection, smoking",
+        "samprapti": "Kapha accumulation blocks airways"
+      },
+      "remedies": {
+        "herbal_remedies": ["Tulsi", "Pippali", "Vasa", "Ginger", "Licorice", "Guduchi"],
+        "classical_formulations": ["Sitopaladi Churna", "Talisadi Churna"],
+        "home_remedies": ["ginger tea", "honey", "steam inhalation", "turmeric milk"],
+        "therapies": ["Swedana", "Nasya"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods", "dairy"]
+      },
+      "lifestyle": ["avoid smoke"],
+      "yoga_pranayama": ["Bhastrika", "Anulom Vilom"],
+      "precautions": ["avoid allergens"],
+      "contraindications": ["avoid cold drinks"],
+      "when_to_consult_doctor": ["persistent cough"],
+      "herb_drug_interactions": ["Licorice with antihypertensives"],
+      "modern_correlation": "Bronchitis"
+    },
+    {
+      "disease_name": "COPD (Chronic Obstructive Pulmonary Disease)",
+      "category": "Respiratory",
+      "description": "Chronic inflammatory lung disease causing airflow blockage.",
+      "symptoms": ["shortness of breath", "chronic cough", "wheezing"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "smoking, pollution",
+        "samprapti": "Vata and Kapha obstruct respiratory channels"
+      },
+      "remedies": {
+        "herbal_remedies": ["Vasa", "Tulsi", "Pippali", "Guduchi", "Licorice", "Haridra"],
+        "classical_formulations": ["Vasavaleha", "Sitopaladi Churna"],
+        "home_remedies": ["steam inhalation", "tulsi tea", "honey", "ginger decoction"],
+        "therapies": ["Swedana", "Nasya", "Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["light warm foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["avoid smoking"],
+      "yoga_pranayama": ["Anulom Vilom", "Bhastrika"],
+      "precautions": ["monitor breathing"],
+      "contraindications": ["avoid pollutants"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Licorice with BP meds"],
+      "modern_correlation": "COPD"
+    },
+    {
+      "disease_name": "Allergic Rhinitis",
+      "category": "Respiratory",
+      "description": "Allergic reaction causing nasal congestion and sneezing.",
+      "symptoms": ["sneezing", "runny nose", "itchy eyes"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "allergens",
+        "samprapti": "Kapha accumulation in nasal passages (Pratishyaya)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Tulsi", "Turmeric", "Neem", "Guduchi", "Pippali"],
+        "classical_formulations": ["Sitopaladi Churna", "Talisadi Churna"],
+        "home_remedies": ["steam inhalation", "turmeric milk", "honey", "nasal saline rinse"],
+        "therapies": ["Nasya", "Jal Neti"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods", "dairy"]
+      },
+      "lifestyle": ["avoid allergens"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["maintain hygiene"],
+      "contraindications": ["avoid cold exposure"],
+      "when_to_consult_doctor": ["severe allergy"],
+      "herb_drug_interactions": ["Turmeric with anticoagulants"],
+      "modern_correlation": "Allergic rhinitis"
+    },
+    {
+      "disease_name": "Sinusitis",
+      "category": "Respiratory",
+      "description": "Inflammation of sinus cavities.",
+      "symptoms": ["facial pain", "nasal congestion", "headache"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "infection, allergies",
+        "samprapti": "Kapha blocks sinus channels"
+      },
+      "remedies": {
+        "herbal_remedies": ["Tulsi", "Ginger", "Turmeric", "Pippali", "Neem", "Guduchi"],
+        "classical_formulations": ["Sitopaladi Churna", "Talisadi Churna"],
+        "home_remedies": ["steam inhalation", "warm compress", "nasal rinse", "ginger tea"],
+        "therapies": ["Nasya", "Jal Neti", "Swedana"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods", "dairy"]
+      },
+      "lifestyle": ["avoid cold exposure"],
+      "yoga_pranayama": ["Kapalbhati", "Anulom Vilom"],
+      "precautions": ["avoid allergens"],
+      "contraindications": ["avoid cold drinks"],
+      "when_to_consult_doctor": ["chronic sinusitis"],
+      "herb_drug_interactions": ["Ginger with anticoagulants"],
+      "modern_correlation": "Sinusitis"
+    },
+    {
+      "disease_name": "Whooping Cough (Pertussis)",
+      "category": "Respiratory",
+      "description": "Highly contagious respiratory disease with severe coughing.",
+      "symptoms": ["severe coughing fits", "whooping sound"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "infection",
+        "samprapti": "Kapha causes mucus and Vata causes spasmodic cough"
+      },
+      "remedies": {
+        "herbal_remedies": ["Vasa", "Tulsi", "Pippali", "Ginger", "Licorice"],
+        "classical_formulations": ["Sitopaladi Churna", "Vasavaleha"],
+        "home_remedies": ["honey with ginger", "steam inhalation", "herbal teas"],
+        "therapies": ["Swedana", "Nasya"]
+      },
+      "diet": {
+        "recommended_foods": ["warm liquids"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["gentle breathing"],
+      "precautions": ["avoid spread"],
+      "contraindications": ["avoid cold exposure"],
+      "when_to_consult_doctor": ["mandatory"],
+      "herb_drug_interactions": ["Licorice with BP meds"],
+      "modern_correlation": "Pertussis"
+    },
+    {
+      "disease_name": "Pleural Effusion (Supportive)",
+      "category": "Respiratory",
+      "description": "Fluid accumulation around lungs.",
+      "symptoms": ["chest pain", "breathlessness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "fluid accumulation",
+        "samprapti": "Kapha accumulation in chest (Urah Kaphaja disorder)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Punarnava", "Gokshura", "Guduchi", "Pippali"],
+        "classical_formulations": ["Punarnavadi Kwath"],
+        "home_remedies": ["warm herbal decoctions", "light diet"],
+        "therapies": ["Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["light foods"],
+        "foods_to_avoid": ["heavy foods"]
+      },
+      "lifestyle": ["rest"],
+      "yoga_pranayama": ["gentle breathing"],
+      "precautions": ["medical supervision"],
+      "contraindications": ["avoid delay"],
+      "when_to_consult_doctor": ["emergency"],
+      "herb_drug_interactions": ["Punarnava with diuretics"],
+      "modern_correlation": "Pleural effusion"
+    },
+    {
+      "disease_name": "Lung Fibrosis (Supportive)",
+      "category": "Respiratory",
+      "description": "Scarring of lung tissue affecting breathing.",
+      "symptoms": ["shortness of breath", "dry cough"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Kapha"],
+        "cause": "chronic inflammation",
+        "samprapti": "Vata causes fibrosis, Kapha causes obstruction"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guduchi", "Pippali", "Vasa", "Ashwagandha", "Licorice"],
+        "classical_formulations": ["Vasavaleha", "Chyawanprash"],
+        "home_remedies": ["steam inhalation", "herbal teas", "nutritive diet"],
+        "therapies": ["Abhyanga", "Swedana"]
+      },
+      "diet": {
+        "recommended_foods": ["light nutritious foods"],
+        "foods_to_avoid": ["smoking", "processed foods"]
+      },
+      "lifestyle": ["avoid pollution"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["long-term care"],
+      "contraindications": ["avoid pollutants"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Licorice with BP meds"],
+      "modern_correlation": "Pulmonary fibrosis"
+    },
+    {
+      "disease_name": "Sleep Apnea",
+      "category": "Sleep Disorder",
+      "description": "Interrupted breathing during sleep.",
+      "symptoms": ["snoring", "daytime sleepiness", "breathing pauses"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "obesity, airway obstruction",
+        "samprapti": "Kapha blocks airway passages"
+      },
+      "remedies": {
+        "herbal_remedies": ["Triphala", "Guggulu", "Guduchi", "Pippali"],
+        "classical_formulations": ["Triphala Guggulu"],
+        "home_remedies": ["weight management", "steam inhalation", "nasal cleansing"],
+        "therapies": ["Nasya", "Udvartana"]
+      },
+      "diet": {
+        "recommended_foods": ["light diet"],
+        "foods_to_avoid": ["heavy foods"]
+      },
+      "lifestyle": ["weight loss", "sleep hygiene"],
+      "yoga_pranayama": ["Bhastrika", "Anulom Vilom"],
+      "precautions": ["avoid obesity"],
+      "contraindications": ["avoid heavy meals at night"],
+      "when_to_consult_doctor": ["severe apnea"],
+      "herb_drug_interactions": ["Guggulu with statins"],
+      "modern_correlation": "Sleep apnea"
+    }
+  ]
+  [
+    {
+      "disease_name": "Obesity",
+      "category": "Metabolic",
+      "description": "Excess accumulation of body fat affecting health.",
+      "symptoms": ["weight gain", "fatigue", "breathlessness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha"],
+        "cause": "overeating, sedentary lifestyle",
+        "samprapti": "Kapha accumulation leads to Meda dhatu increase (Sthoulya)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guggulu", "Triphala", "Garcinia", "Musta", "Haritaki", "Guduchi"],
+        "classical_formulations": ["Medohar Guggulu", "Triphala Guggulu"],
+        "home_remedies": ["warm water with honey", "lemon water", "herbal teas", "dry ginger decoction"],
+        "therapies": ["Udvartana", "Virechana", "Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["low-calorie foods", "vegetables"],
+        "foods_to_avoid": ["junk food", "sweets"]
+      },
+      "lifestyle": ["regular exercise", "active lifestyle"],
+      "yoga_pranayama": ["Kapalbhati", "Surya Namaskar"],
+      "precautions": ["avoid overeating"],
+      "contraindications": ["avoid daytime sleep"],
+      "when_to_consult_doctor": ["severe obesity"],
+      "herb_drug_interactions": ["Guggulu with statins"],
+      "modern_correlation": "Obesity"
+    },
+    {
+      "disease_name": "Hypothyroidism",
+      "category": "Endocrine",
+      "description": "Underactive thyroid gland causing metabolic slowdown.",
+      "symptoms": ["weight gain", "fatigue", "cold intolerance"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Kapha", "Vata"],
+        "cause": "hormonal imbalance",
+        "samprapti": "Kapha slows metabolism, Vata disrupts function"
+      },
+      "remedies": {
+        "herbal_remedies": ["Kanchanar", "Guggulu", "Ashwagandha", "Punarnava", "Triphala"],
+        "classical_formulations": ["Kanchanar Guggulu", "Arogyavardhini Vati"],
+        "home_remedies": ["iodine-rich foods", "warm water", "ginger tea"],
+        "therapies": ["Virechana", "Udvartana"]
+      },
+      "diet": {
+        "recommended_foods": ["light warm foods"],
+        "foods_to_avoid": ["cold foods", "processed foods"]
+      },
+      "lifestyle": ["regular exercise"],
+      "yoga_pranayama": ["Ujjayi", "Surya Namaskar"],
+      "precautions": ["regular monitoring"],
+      "contraindications": ["avoid sedentary lifestyle"],
+      "when_to_consult_doctor": ["always required"],
+      "herb_drug_interactions": ["Guggulu with thyroid medications"],
+      "modern_correlation": "Hypothyroidism"
+    },
+    {
+      "disease_name": "Hyperthyroidism",
+      "category": "Endocrine",
+      "description": "Overactive thyroid gland causing increased metabolism.",
+      "symptoms": ["weight loss", "anxiety", "palpitations"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Pitta", "Vata"],
+        "cause": "hormonal excess",
+        "samprapti": "Pitta increases metabolism and Vata causes instability"
+      },
+      "remedies": {
+        "herbal_remedies": ["Bugleweed (Ayurvedic equivalent usage varies)", "Ashwagandha", "Brahmi", "Shatavari", "Guduchi"],
+        "classical_formulations": ["Praval Pishti", "Saraswatarishta"],
+        "home_remedies": ["cooling foods", "coconut water", "amla juice"],
+        "therapies": ["Shirodhara", "Virechana"]
+      },
+      "diet": {
+        "recommended_foods": ["cooling diet"],
+        "foods_to_avoid": ["spicy food", "caffeine"]
+      },
+      "lifestyle": ["stress reduction"],
+      "yoga_pranayama": ["Sheetali", "Meditation"],
+      "precautions": ["avoid stress"],
+      "contraindications": ["avoid stimulants"],
+      "when_to_consult_doctor": ["mandatory"],
+      "herb_drug_interactions": ["Ashwagandha with thyroid meds"],
+      "modern_correlation": "Hyperthyroidism"
+    },
+    {
+      "disease_name": "Gout",
+      "category": "Joint Disorder",
+      "description": "A type of arthritis caused by uric acid buildup.",
+      "symptoms": ["joint pain", "swelling", "redness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata", "Pitta"],
+        "cause": "improper metabolism",
+        "samprapti": "Vata and Pitta cause inflammation in joints (Vatarakta)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Guduchi", "Guggulu", "Neem", "Turmeric", "Triphala", "Punarnava"],
+        "classical_formulations": ["Kaishore Guggulu", "Guduchyadi Kwath"],
+        "home_remedies": ["warm water intake", "cherry juice (modern addition)", "turmeric milk"],
+        "therapies": ["Virechana", "Raktamokshana"]
+      },
+      "diet": {
+        "recommended_foods": ["low purine diet"],
+        "foods_to_avoid": ["red meat", "alcohol"]
+      },
+      "lifestyle": ["regular exercise"],
+      "yoga_pranayama": ["Anulom Vilom"],
+      "precautions": ["avoid high purine foods"],
+      "contraindications": ["avoid alcohol"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Guggulu with statins"],
+      "modern_correlation": "Gout"
+    },
+    {
+      "disease_name": "Osteoporosis",
+      "category": "Bone Health",
+      "description": "Weakening of bones increasing fracture risk.",
+      "symptoms": ["bone pain", "fractures", "loss of height"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "aging, calcium deficiency",
+        "samprapti": "Vata aggravation leads to bone depletion (Asthi kshaya)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Shatavari", "Arjuna", "Guduchi", "Laksha"],
+        "classical_formulations": ["Lakshadi Guggulu", "Ashwagandharishta"],
+        "home_remedies": ["milk intake", "sesame seeds", "sun exposure"],
+        "therapies": ["Abhyanga", "Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["calcium-rich foods"],
+        "foods_to_avoid": ["carbonated drinks"]
+      },
+      "lifestyle": ["weight-bearing exercise"],
+      "yoga_pranayama": ["Surya Namaskar"],
+      "precautions": ["fall prevention"],
+      "contraindications": ["avoid inactivity"],
+      "when_to_consult_doctor": ["fractures"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Osteoporosis"
+    },
+    {
+      "disease_name": "Sciatica",
+      "category": "Musculoskeletal",
+      "description": "Pain radiating along the sciatic nerve.",
+      "symptoms": ["lower back pain", "leg pain", "numbness"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "nerve compression",
+        "samprapti": "Vata aggravation causes radiating pain (Gridhrasi)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Dashmoola", "Ashwagandha", "Guggulu", "Eranda", "Bala"],
+        "classical_formulations": ["Yograj Guggulu", "Mahayograj Guggulu"],
+        "home_remedies": ["warm oil massage", "castor oil intake"],
+        "therapies": ["Basti therapy", "Abhyanga", "Swedana"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["proper posture"],
+      "yoga_pranayama": ["Bhujangasana", "Anulom Vilom"],
+      "precautions": ["avoid heavy lifting"],
+      "contraindications": ["avoid sudden movements"],
+      "when_to_consult_doctor": ["severe pain"],
+      "herb_drug_interactions": ["Castor oil with laxatives"],
+      "modern_correlation": "Sciatica"
+    },
+    {
+      "disease_name": "Cervical Spondylosis",
+      "category": "Musculoskeletal",
+      "description": "Age-related wear and tear of cervical spine.",
+      "symptoms": ["neck pain", "stiffness", "headache"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "degeneration",
+        "samprapti": "Vata aggravation causes degeneration of joints"
+      },
+      "remedies": {
+        "herbal_remedies": ["Dashmoola", "Ashwagandha", "Guggulu", "Bala"],
+        "classical_formulations": ["Yograj Guggulu"],
+        "home_remedies": ["warm oil massage", "heat therapy"],
+        "therapies": ["Abhyanga", "Swedana", "Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["warm nourishing foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["proper posture"],
+      "yoga_pranayama": ["Neck exercises", "Anulom Vilom"],
+      "precautions": ["avoid strain"],
+      "contraindications": ["avoid prolonged screen time"],
+      "when_to_consult_doctor": ["persistent pain"],
+      "herb_drug_interactions": ["Guggulu with statins"],
+      "modern_correlation": "Cervical spondylosis"
+    },
+    {
+      "disease_name": "Frozen Shoulder",
+      "category": "Musculoskeletal",
+      "description": "Stiffness and pain in shoulder joint.",
+      "symptoms": ["restricted movement", "pain"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "stiffness",
+        "samprapti": "Vata causes stiffness (Avabahuka)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Dashmoola", "Ashwagandha", "Bala", "Guggulu"],
+        "classical_formulations": ["Mahayograj Guggulu"],
+        "home_remedies": ["oil massage", "heat therapy"],
+        "therapies": ["Abhyanga", "Swedana", "Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["warm foods"],
+        "foods_to_avoid": ["cold foods"]
+      },
+      "lifestyle": ["shoulder exercises"],
+      "yoga_pranayama": ["gentle stretches"],
+      "precautions": ["avoid immobility"],
+      "contraindications": ["avoid strain"],
+      "when_to_consult_doctor": ["severe stiffness"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Frozen shoulder"
+    },
+    {
+      "disease_name": "Muscle Cramps",
+      "category": "Musculoskeletal",
+      "description": "Sudden involuntary muscle contractions.",
+      "symptoms": ["painful muscle tightening"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "dehydration, electrolyte imbalance",
+        "samprapti": "Vata aggravation causes spasms"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Bala", "Dashmoola", "Guduchi"],
+        "classical_formulations": ["Ashwagandharishta"],
+        "home_remedies": ["hydration", "banana intake", "warm oil massage"],
+        "therapies": ["Abhyanga"]
+      },
+      "diet": {
+        "recommended_foods": ["electrolyte-rich foods"],
+        "foods_to_avoid": ["dehydrating foods"]
+      },
+      "lifestyle": ["stretching exercises"],
+      "yoga_pranayama": ["stretching yoga"],
+      "precautions": ["stay hydrated"],
+      "contraindications": ["avoid overexertion"],
+      "when_to_consult_doctor": ["frequent cramps"],
+      "herb_drug_interactions": ["none significant"],
+      "modern_correlation": "Muscle cramps"
+    },
+    {
+      "disease_name": "Fibromyalgia",
+      "category": "Musculoskeletal",
+      "description": "Chronic condition causing widespread pain.",
+      "symptoms": ["muscle pain", "fatigue", "sleep issues"],
+      "ayurveda_perspective": {
+        "dosha_imbalance": ["Vata"],
+        "cause": "stress, nervous system imbalance",
+        "samprapti": "Vata aggravation leads to pain (Mamsagata Vata)"
+      },
+      "remedies": {
+        "herbal_remedies": ["Ashwagandha", "Bala", "Guduchi", "Shatavari", "Jatamansi"],
+        "classical_formulations": ["Mahayograj Guggulu"],
+        "home_remedies": ["warm baths", "oil massage", "stress management"],
+        "therapies": ["Abhyanga", "Shirodhara", "Basti therapy"]
+      },
+      "diet": {
+        "recommended_foods": ["nutritious diet"],
+        "foods_to_avoid": ["processed foods"]
+      },
+      "lifestyle": ["regular sleep", "stress reduction"],
+      "yoga_pranayama": ["Meditation", "Anulom Vilom"],
+      "precautions": ["avoid stress"],
+      "contraindications": ["avoid overexertion"],
+      "when_to_consult_doctor": ["chronic pain"],
+      "herb_drug_interactions": ["Ashwagandha with sedatives"],
+      "modern_correlation": "Fibromyalgia"
+    }
+  ]

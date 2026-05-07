@@ -1,0 +1,9 @@
+7845451762
+
+
+
+# Paths (adjust to your actual merged 5‑class folder)
+TRAIN_DIR = "fiveclassdata/Training"   # should have 5 subfolders
+TEST_DIR  = "fiveclassdata/Testing"
+MODEL_PATH = "models/recently_updated_model.keras"   # load existing model or start fresh
+NEW_MODEL_PATH = "models/very_recently_updated_model.keras"

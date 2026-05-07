@@ -1,0 +1,73 @@
+# Environments
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Caches and models
+hf_cache/
+ollama-models/
+.cache/
+
+# Databases
+postgres-data/
+pg-data-v2/
+*.sql
+*.sqlite
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel
+.turbo
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Large data files (optional, but recommended if they are very large)
+# *.csv
+# *.json
+# *.jsonl
+# *.xlsx

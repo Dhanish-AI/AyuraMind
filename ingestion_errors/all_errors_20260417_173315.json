@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2026-04-17T17:33:15.143191",
+    "source_file": "./disease_data.jsonl",
+    "line_number": 1,
+    "error_type": "UndefinedColumn",
+    "error_message": "column \"severity\" of relation \"knowledge_base\" does not exist\nLINE 3: ...      (title, content, data_type, metadata, tags, severity, ...\n                                                             ^\n",
+    "line_content": "{\"disease_name\": \"Influenza (Flu)\", \"symptoms\": [\"High fever\", \"Chills\", \"Muscle aches\", \"Severe fatigue\", \"Dry cough\"], \"causes\": {\"modern\": \"Influenza viruses (Type A or B) infecting the respiratory tract.\", \"ayurvedic\": \"Vitiation of all three doshas (Sannipataja Jvara) due to weak immunity.\"}, \"treatments\": {\"modern\": [\"Antiviral drugs (Oseltamivir)\", \"Fluids\", \"Rest\"], \"ayurvedic\": [\"Laxmi Vilas Ras\", \"Tribhuvana Kirti Ras\", \"Ginger-Tulsi decoction\"]}, \"precautions\": [\"Annual vaccination\", "
+  },
+  {
+    "timestamp": "2026-04-17T17:33:15.211435",
+    "source_file": "./symptom_data.jsonl",
+    "line_number": 1,
+    "error_type": "UndefinedColumn",
+    "error_message": "column \"severity\" of relation \"knowledge_base\" does not exist\nLINE 3: ...      (title, content, data_type, metadata, tags, severity, ...\n                                                             ^\n",
+    "line_content": "{\"disease_name\": \"Diabetes Mellitus (Type 2)\", \"symptom_cluster\": [{\"symptom\": \"Polyuria\", \"detail\": \"Frequent urination, especially at night.\"}, {\"symptom\": \"Polydipsia\", \"detail\": \"Excessive, unquenchable thirst.\"}, {\"symptom\": \"Polyphagia\", \"detail\": \"Extreme hunger even after eating.\"}, {\"symptom\": \"Acanthosis Nigricans\", \"detail\": \"Darkened, velvety skin patches in neck or armpits.\"}, {\"symptom\": \"Blurred Vision\", \"detail\": \"Fluid shifts in the eye lens causing focus issues.\"}, {\"symptom\": "
+  },
+  {
+    "timestamp": "2026-04-17T17:33:15.275372",
+    "source_file": "./ayurveda_remedies1.jsonl",
+    "line_number": 1,
+    "error_type": "UndefinedColumn",
+    "error_message": "column \"severity\" of relation \"knowledge_base\" does not exist\nLINE 3: ...      (title, content, data_type, metadata, tags, severity, ...\n                                                             ^\n",
+    "line_content": "{\"disease_name\": \"Allergic Rhinitis (Vataja Pratishyaya)\", \"remedies\": {\"herbal_formula\": \"Haridra Khanda: 1 teaspoon twice daily with lukewarm milk. It is a classic anti-allergic formulation containing Turmeric and various herbs.\", \"nasal_protection\": \"Pratimarsha Nasya: Applying 2 drops of sesame oil or Anu Taila in each nostril before stepping out to create a barrier against allergens.\", \"immune_support\": \"Trikatu Churna: A blend of Ginger, Black Pepper, and Long Pepper. Take 500mg with honey"
+  },
+  {
+    "timestamp": "2026-04-17T17:33:15.339967",
+    "source_file": "./modern_medicine.jsonl",
+    "line_number": 1,
+    "error_type": "UndefinedColumn",
+    "error_message": "column \"severity\" of relation \"knowledge_base\" does not exist\nLINE 3: ...      (title, content, data_type, metadata, tags, severity, ...\n                                                             ^\n",
+    "line_content": "{\"drug_name\": \"Paracetamol (Acetaminophen)\", \"common_brand_names\": [\"Crocin\", \"Dolo 650\", \"Tylenol\", \"Panadol\"], \"primary_uses\": [\"Fever\", \"Headache\", \"Mild Body Pain\"], \"mechanism\": \"Antipyretic and Analgesic\", \"side_effects\": [\"Nausea\", \"Allergic rash\", \"Liver damage (overdose)\"], \"ayurvedic_alternatives\": {\"remedies\": [\"Maha Sudarshan Vati\", \"Amritarishta\", \"Godanti Bhasma\"], \"action_match\": \"Jvaraghna (Fever-destroying) and Pitta-shaman.\"}, \"interactions_and_cautions\": {\"chemical_interaction"
+  },
+  {
+    "timestamp": "2026-04-17T17:33:15.407810",
+    "source_file": "./women_health_qa.jsonl",
+    "line_number": 1,
+    "error_type": "UndefinedColumn",
+    "error_message": "column \"severity\" of relation \"knowledge_base\" does not exist\nLINE 3: ...      (title, content, data_type, metadata, tags, severity, ...\n                                                             ^\n",
+    "line_content": "{\"question\": \"I have extremely heavy periods (changing pads every hour). Is this just my 'normal' or should I be worried?\", \"answer\": \"Changing a pad/tampon every hour is a clinical sign of 'Menorrhagia.' It is not normal and often leads to iron-deficiency anemia. Common causes include uterine fibroids, polyps, or an imbalance between estrogen and progesterone. You should request a 'Complete Blood Count' (CBC) to check for anemia and a transvaginal ultrasound to rule out structural growths in th"
+  }
+]

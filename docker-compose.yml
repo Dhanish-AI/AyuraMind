@@ -1,0 +1,68 @@
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.2-pg18-trixie
+    container_name: ayuramind-postgres-1
+    environment:
+      POSTGRES_USER: healthuser
+      POSTGRES_PASSWORD: healthpassword
+      POSTGRES_DB: healthdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./pg-data-v2:/var/lib/postgresql
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U healthuser -d healthdb"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  ollama:
+    image: ollama/ollama
+    container_name: ayuramind-ollama-1
+    ports:
+      - "11434:11434"
+    environment:
+      - OLLAMA_HOST=0.0.0.0
+      - OLLAMA_ORIGINS=*  
+    volumes:
+      - ./ollama-models:/root/.ollama
+    command: serve
+
+  ml-service:
+    build: ./ml-service
+    container_name: ayuramind-ml-service
+    ports:
+      - "8000:8000"
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_DB: healthdb
+      POSTGRES_USER: healthuser
+      POSTGRES_PASSWORD: healthpassword
+      OLLAMA_URL: http://172.18.0.1:11434 
+      HF_TOKEN: "your_huggingface_token_here"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./ml-service:/app
+      - ./hf_cache:/root/.cache/huggingface
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    extra_hosts:
+      - "ollama:host-gateway"
+
+  frontend:
+    image: frontend
+    build:
+      context: ./frontend11
+      dockerfile: Dockerfile
+    container_name: ayuramind-frontend
+    environment:
+      NODE_ENV: production
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - ml-service

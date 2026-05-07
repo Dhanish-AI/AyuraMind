@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2026-04-17T17:45:29.952862",
+    "source_file": "./disease_data.jsonl",
+    "line_number": 29,
+    "error_type": "StringDataRightTruncation",
+    "error_message": "value too long for type character varying(20)\n",
+    "line_content": "{\"disease_name\": \"Hypercholesterolemia\", \"symptoms\": [\"Usually asymptomatic\", \"Yellow bumps around eyes (Xanthelasma)\"], \"causes\": {\"modern\": \"Genetic factors and high-saturated fat diet raising LDL levels.\", \"ayurvedic\": \"Meda-Dhatu-Vriddhi; excess fat accumulation and Kapha imbalance.\"}, \"treatments\": {\"modern\": [\"Statins\", \"Ezetimibe\", \"Lifestyle changes\"], \"ayurvedic\": [\"Guggulu\", \"Arjuna bark decoction\", \"Triphala\"]}, \"precautions\": [\"Low-cholesterol diet\", \"Regular cardio\", \"Limit smoking\""
+  },
+  {
+    "timestamp": "2026-04-17T17:49:01.167561",
+    "source_file": "./lifestyle_and_dietary.jsonl",
+    "line_number": 197,
+    "error_type": "JSONDecodeError",
+    "error_message": "Extra data: line 1 column 1055 (char 1054)",
+    "line_content": "{\"category\": \"Military_Discipline\", \"practice_name\": \"Dharma-Yuddha (Ethical Warfare Psychology)\", \"procedure_steps\": [\"Fight only from sunrise to sunset\", \"Never strike an unarmed, sleeping, or retreating enemy\", \"Acknowledge the 'Divine' in the opponent before the first strike\"], \"primary_benefits\": [\"Prevents 'Moral Injury' and long-term PTSD\", \"Maintains 'Sattva' (purity) even in violent acts\", \"Ensures the warrior remains a 'protector' rather than a 'killer'\"], \"philosophical_rationale\": \"T"
+  }
+]

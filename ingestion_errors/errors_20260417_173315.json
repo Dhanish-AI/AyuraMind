@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-04-17T17:33:15.407810",
+  "source_file": "./women_health_qa.jsonl",
+  "line_number": 1,
+  "error_type": "UndefinedColumn",
+  "error_message": "column \"severity\" of relation \"knowledge_base\" does not exist\nLINE 3: ...      (title, content, data_type, metadata, tags, severity, ...\n                                                             ^\n",
+  "line_content": "{\"question\": \"I have extremely heavy periods (changing pads every hour). Is this just my 'normal' or should I be worried?\", \"answer\": \"Changing a pad/tampon every hour is a clinical sign of 'Menorrhagia.' It is not normal and often leads to iron-deficiency anemia. Common causes include uterine fibroids, polyps, or an imbalance between estrogen and progesterone. You should request a 'Complete Blood Count' (CBC) to check for anemia and a transvaginal ultrasound to rule out structural growths in th"
+}
